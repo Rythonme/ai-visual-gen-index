@@ -1,8 +1,8 @@
 # 新资源自动收录报告
 
-生成时间：2026-11-29 15:46 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-01）
+生成时间：2026-11-30 16:46 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-02）
 
-本轮命中 **39** 个仓库：**自动收录 0 个**、护栏拒绝 23 个、已在榜 16 个；自动收录层目前共 **24** 条。
+本轮命中 **38** 个仓库：**自动收录 0 个**、护栏拒绝 22 个、已在榜 16 个；自动收录层目前共 **24** 条。
 
 > 符合护栏的候选已由 `scripts/discover.py` 自动写入 `data/auto_tools.json` 并进入榜单，带「自动收录 · 待复核」标记。**人工清单 `data/tools.json` 不会被脚本改写**。维护者可把优质条目转正（移入 tools.json）或删掉下架，方法见 CONTRIBUTING.md。
 
@@ -12,33 +12,32 @@
 |---|---|---|---|---|---|
 | — | 本轮无符合条件的新仓库 | — | — | — | — |
 
-## 被护栏拒绝（23）
+## 被护栏拒绝（22）
 
 | 仓库 | Stars | 拒绝原因 |
 |---|---|---|
-| czg86389-hub/muse2api | 1,779 | 命中排除词「逆向」 |
+| czg86389-hub/muse2api | 1,816 | 命中排除词「逆向」 |
 | wideeyededi/uncensored-nsfw-ai-video-api | 460 | 命中排除词「nsfw」 |
-| lemomo-ai/lemo-opuscar | 22,549 | 命中排除词「claude code」 |
+| lemomo-ai/lemo-opuscar | 22,981 | 命中排除词「claude code」 |
 | LynnReal-AI/LynnReal-Omni | 289 | Stars 289 低于阈值 300 |
-| Rimagination/h3lite | 529 | 命中排除词「codex skill」 |
-| gufo-org/gufo | 1,308 | 命中排除词「openai-compatible」 |
-| Noniv/abyssal-garden | 3,087 | 未命中生图 / 生视频关键词 |
-| code-video-model/CodeVideoModel | 779 | 简介过短（30 < 45 字），信息不足 |
+| Rimagination/h3lite | 532 | 命中排除词「codex skill」 |
+| gufo-org/gufo | 1,319 | 命中排除词「openai-compatible」 |
+| Noniv/abyssal-garden | 3,106 | 未命中生图 / 生视频关键词 |
+| code-video-model/CodeVideoModel | 782 | 简介过短（30 < 45 字），信息不足 |
 | iamyoki/qwen-image-2.1-skill | 216 | Stars 216 低于阈值 300 |
-| dickpy/dsh-imagegen | 213 | Stars 213 低于阈值 300 |
-| blendi-remade/prompt2rig | 626 | 命中排除词「rigged」 |
-| qianshuixia/shrimpreel | 471 | 命中排除词「saas」 |
-| cloveric/claude-drawing-skill | 458 | 命中排除词「skill for」 |
+| dickpy/dsh-imagegen | 215 | Stars 215 低于阈值 300 |
+| blendi-remade/prompt2rig | 629 | 命中排除词「rigged」 |
+| cloveric/claude-drawing-skill | 478 | 命中排除词「skill for」 |
+| qianshuixia/shrimpreel | 477 | 命中排除词「saas」 |
+| masonmosen/muse-video-prompt-skill | 404 | 命中排除词「skill for」 |
 | BMB12d3/minimax-h3-prompt-composer | 317 | 命中排除词「prompt composer」 |
-| masonmosen/muse-video-prompt-skill | 381 | 命中排除词「skill for」 |
 | apiframe-ai/seedance-2.0-api | 230 | Stars 230 低于阈值 300 |
-| patch-gg/trompe | 234 | Stars 234 低于阈值 300 |
-| TaiT-tt/tait-crt-interface-skill | 564 | 命中排除词「-skill」 |
+| patch-gg/trompe | 236 | Stars 236 低于阈值 300 |
 | NiluK/worldmodels101 | 209 | Stars 209 低于阈值 300 |
 | silverdugongenhance/PromptReel | 208 | Stars 208 低于阈值 300 |
 | fujc683/cheap-video-api | 440 | 命中排除词「-api」 |
 | fujc683/seedance-2-5-flash-api | 438 | 命中排除词「-api」 |
-| matlowai/ComfyUI-MAINodes | 263 | Stars 263 低于阈值 300 |
+| matlowai/ComfyUI-MAINodes | 266 | Stars 266 低于阈值 300 |
 
 ## 自动收录层当前条目
 
