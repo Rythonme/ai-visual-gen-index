@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30 16:47 (UTC+8)",
-  "generated_iso": "2026-11-30T16:47:46+08:00",
+  "generated": "2026-12-02 00:22 (UTC+8)",
+  "generated_iso": "2026-12-02T00:22:22+08:00",
   "week": "2026-W49",
   "project": {
     "name": "AI 视觉生成资源榜",
@@ -305,7 +305,7 @@
       "resource": 11
     },
     "new_this_week": 0,
-    "link_checked_at": "2026-11-30 16:47 (UTC+8)"
+    "link_checked_at": "2026-12-02 00:21 (UTC+8)"
   },
   "boards": {
     "overall": [
@@ -324,18 +324,18 @@
       "moneyprinterturbo",
       "runway",
       "vidu",
-      "firefly",
       "wan22",
+      "firefly",
       "pixverse",
+      "rembg",
       "hunyuan-video-platform",
       "heygen",
-      "rembg",
       "comfyui-manager",
       "wan21",
       "bfl-playground",
+      "minimax-h3",
       "hunyuan-image-platform",
       "cogview-platform",
-      "minimax-h3",
       "diffusers",
       "a1111",
       "synthesia",
@@ -351,24 +351,24 @@
       "qwen-image",
       "sdxl",
       "pika",
-      "swarmui",
       "wanwrapper",
+      "swarmui",
       "firefly-video",
-      "recraft",
       "comfyui-gguf",
+      "recraft",
       "ltx-video",
       "leonardo",
       "framepack",
-      "cogvideox",
       "hunyuanvideo",
+      "cogvideox",
       "controlnet",
-      "svd",
       "realesrgan",
+      "svd",
       "ltx2",
       "sam",
+      "sana",
       "gfpgan",
       "flux1",
-      "sana",
       "auto-wide-trace-open-higgsfield",
       "ai-toolkit",
       "flux2",
@@ -380,31 +380,31 @@
       "open-sora",
       "ip-adapter",
       "auto-alibabaresearch-sparkdiffusion",
-      "auto-sandai-org-magi-2-preview",
       "auto-qwenlm-qwen-image-2-1",
-      "glm-image",
+      "auto-sandai-org-magi-2-preview",
       "auto-minimax-ai-minimax-h3-image",
       "janus-pro",
       "auto-ukr8b3g-cmyk-comfyui-h3-continuum",
+      "glm-image",
+      "auto-lemomo-ai-lemo-animi",
       "auto-beckettharriman-openfill",
       "auto-nkxx188-comfyui-minimaxh3-easy",
-      "longcat-image",
-      "bagel",
       "kandinsky5",
+      "bagel",
+      "longcat-image",
       "hunyuan-image",
+      "auto-abrahampaulj-nightmare-mobile",
       "auto-aroralayla99-capcut-seedance-win",
-      "auto-cloudcode04-runway-ml-pro-win",
-      "auto-jiefedorov81-runway-ml-pro-win",
+      "auto-nihui-qwenimage-ncnn-vulkan",
       "auto-fujc683-seedance-2-5-flash-camera-movements",
       "auto-josephyoung28-capcut-seedance-win",
+      "auto-cloudcode04-runway-ml-pro-win",
+      "auto-jiefedorov81-runway-ml-pro-win",
       "hidream",
       "auto-haticescott326-comfyui",
       "sd35",
-      "auto-nihui-qwenimage-ncnn-vulkan",
       "auto-xmarre-comfyui-spectrum-minimax-h3",
-      "auto-lemomo-ai-lemo-animi",
       "auto-rinste-turbo-mlx",
-      "auto-abrahampaulj-nightmare-mobile",
       "auto-brave-plum-co-leonardo-ai-desktop",
       "auto-taoliveaigc-taomate",
       "auto-amap-ml-dreamx-creator",
@@ -423,9 +423,9 @@
       "seedance",
       "runway",
       "hailuo",
+      "moneyprinterturbo",
       "seedream",
       "firefly",
-      "moneyprinterturbo",
       "wanxiang-video",
       "comfyui",
       "heygen",
@@ -435,36 +435,37 @@
       "ideogram",
       "luma",
       "auto-wide-trace-open-higgsfield",
+      "minimax-h3",
+      "longcat-video",
       "synthesia",
       "grok-imagine",
-      "longcat-video",
-      "minimax-h3",
       "pika",
       "hunyuan-video-platform",
       "bfl-playground",
       "firefly-video",
       "recraft",
       "rembg",
-      "leonardo",
       "wan22",
       "ltx2",
+      "leonardo",
       "hunyuan-image-platform",
       "diffusers",
       "a1111",
       "cogview-platform",
       "svd",
-      "invokeai",
       "comfyui-manager",
-      "auto-alibabaresearch-sparkdiffusion",
+      "invokeai",
       "ltx-video",
+      "auto-alibabaresearch-sparkdiffusion",
       "ai-toolkit",
+      "sana",
+      "auto-qwenlm-qwen-image-2-1",
       "diffsynth",
       "mochi1",
       "auto-sandai-org-magi-2-preview",
-      "auto-qwenlm-qwen-image-2-1",
-      "sana",
       "auto-minimax-ai-minimax-h3-image",
       "hunyuanvideo",
+      "auto-lemomo-ai-lemo-animi",
       "auto-ukr8b3g-cmyk-comfyui-h3-continuum",
       "auto-beckettharriman-openfill",
       "stability-matrix",
@@ -474,45 +475,44 @@
       "wanwrapper",
       "wan21",
       "sdxl",
+      "auto-abrahampaulj-nightmare-mobile",
       "swarmui",
-      "z-image",
+      "auto-nihui-qwenimage-ncnn-vulkan",
       "auto-aroralayla99-capcut-seedance-win",
+      "auto-fujc683-seedance-2-5-flash-camera-movements",
+      "z-image",
       "auto-cloudcode04-runway-ml-pro-win",
       "auto-jiefedorov81-runway-ml-pro-win",
-      "auto-fujc683-seedance-2-5-flash-camera-movements",
       "auto-josephyoung28-capcut-seedance-win",
       "auto-haticescott326-comfyui",
+      "flux2",
       "qwen-image",
       "framepack",
-      "flux2",
-      "auto-nihui-qwenimage-ncnn-vulkan",
       "bagel",
       "flux1",
-      "cogvideox",
       "auto-xmarre-comfyui-spectrum-minimax-h3",
+      "auto-rinste-turbo-mlx",
+      "cogvideox",
       "comfyui-gguf",
       "hunyuan-image",
       "realesrgan",
       "sam",
       "gfpgan",
       "glm-image",
-      "auto-lemomo-ai-lemo-animi",
       "controlnet",
-      "auto-rinste-turbo-mlx",
-      "janus-pro",
       "kandinsky5",
-      "auto-abrahampaulj-nightmare-mobile",
+      "janus-pro",
       "scail",
       "auto-brave-plum-co-leonardo-ai-desktop",
-      "longcat-image",
       "auto-taoliveaigc-taomate",
+      "longcat-image",
       "auto-amap-ml-dreamx-creator",
       "pulid",
       "animatediff",
       "instantid",
       "hidream",
-      "opens2v",
       "ip-adapter",
+      "opens2v",
       "auto-zylwithxy-hrdit",
       "kolors",
       "pixart",
@@ -600,23 +600,23 @@
       "opens2v",
       "auto-wide-trace-open-higgsfield",
       "auto-alibabaresearch-sparkdiffusion",
-      "auto-sandai-org-magi-2-preview",
       "auto-qwenlm-qwen-image-2-1",
+      "auto-sandai-org-magi-2-preview",
       "auto-minimax-ai-minimax-h3-image",
       "auto-ukr8b3g-cmyk-comfyui-h3-continuum",
+      "auto-lemomo-ai-lemo-animi",
       "auto-beckettharriman-openfill",
       "auto-nkxx188-comfyui-minimaxh3-easy",
+      "auto-abrahampaulj-nightmare-mobile",
       "auto-aroralayla99-capcut-seedance-win",
-      "auto-cloudcode04-runway-ml-pro-win",
-      "auto-jiefedorov81-runway-ml-pro-win",
+      "auto-nihui-qwenimage-ncnn-vulkan",
       "auto-fujc683-seedance-2-5-flash-camera-movements",
       "auto-josephyoung28-capcut-seedance-win",
+      "auto-cloudcode04-runway-ml-pro-win",
+      "auto-jiefedorov81-runway-ml-pro-win",
       "auto-haticescott326-comfyui",
-      "auto-nihui-qwenimage-ncnn-vulkan",
       "auto-xmarre-comfyui-spectrum-minimax-h3",
-      "auto-lemomo-ai-lemo-animi",
       "auto-rinste-turbo-mlx",
-      "auto-abrahampaulj-nightmare-mobile",
       "auto-brave-plum-co-leonardo-ai-desktop",
       "auto-taoliveaigc-taomate",
       "auto-amap-ml-dreamx-creator",
@@ -629,68 +629,68 @@
       "auto-sandai-org-magi-2-preview",
       "auto-minimax-ai-minimax-h3-image",
       "auto-ukr8b3g-cmyk-comfyui-h3-continuum",
+      "auto-lemomo-ai-lemo-animi",
       "auto-beckettharriman-openfill",
       "auto-haticescott326-comfyui",
       "auto-aroralayla99-capcut-seedance-win",
+      "auto-josephyoung28-capcut-seedance-win",
       "auto-cloudcode04-runway-ml-pro-win",
       "auto-jiefedorov81-runway-ml-pro-win",
-      "auto-josephyoung28-capcut-seedance-win",
       "auto-fujc683-seedance-2-5-flash-camera-movements",
       "minimax-h3",
       "longcat-video",
       "auto-nkxx188-comfyui-minimaxh3-easy",
       "auto-qwenlm-qwen-image-2-1",
       "auto-nihui-qwenimage-ncnn-vulkan",
+      "auto-abrahampaulj-nightmare-mobile",
+      "auto-rinste-turbo-mlx",
       "moneyprinterturbo",
-      "ltx2",
       "wan22",
+      "ltx2",
       "comfyui",
-      "glm-image",
-      "auto-xmarre-comfyui-spectrum-minimax-h3",
       "ltx-video",
+      "auto-xmarre-comfyui-spectrum-minimax-h3",
       "rembg",
       "flux2",
-      "auto-lemomo-ai-lemo-animi",
-      "comfyui-gguf",
+      "glm-image",
       "sana",
-      "auto-rinste-turbo-mlx",
+      "comfyui-gguf",
       "ai-toolkit",
       "comfyui-manager",
+      "realesrgan",
       "opens2v",
       "stability-matrix",
-      "realesrgan",
-      "auto-amap-ml-dreamx-creator",
-      "diffsynth",
       "hunyuanvideo",
-      "auto-abrahampaulj-nightmare-mobile",
+      "diffsynth",
+      "auto-amap-ml-dreamx-creator",
       "wan21",
-      "longcat-image",
       "wanwrapper",
-      "z-image",
+      "qwen-image",
       "hunyuan-image",
       "invokeai",
-      "qwen-image",
+      "scail",
+      "z-image",
+      "kandinsky5",
       "sd35",
       "framepack",
-      "scail",
-      "kandinsky5",
+      "longcat-image",
       "cogvideox",
       "diffusers",
       "bagel",
       "fooocus",
       "sam",
+      "animatediff",
+      "open-sora",
       "hidream",
       "flux1",
       "pulid",
-      "animatediff",
-      "open-sora",
       "gfpgan",
-      "pixart",
       "ip-adapter",
+      "pixart",
       "a1111",
+      "sdxl",
       "swarmui",
       "janus-pro",
-      "sdxl",
       "controlnet",
       "kolors",
       "instantid",
@@ -716,21 +716,21 @@
       "invokeai",
       "qwen-image",
       "sdxl",
-      "swarmui",
       "wanwrapper",
+      "swarmui",
       "comfyui-gguf",
       "ltx-video",
       "framepack",
-      "cogvideox",
       "hunyuanvideo",
+      "cogvideox",
       "controlnet",
-      "svd",
       "realesrgan",
+      "svd",
       "ltx2",
       "sam",
+      "sana",
       "gfpgan",
       "flux1",
-      "sana",
       "auto-wide-trace-open-higgsfield",
       "ai-toolkit",
       "flux2",
@@ -742,31 +742,31 @@
       "open-sora",
       "ip-adapter",
       "auto-alibabaresearch-sparkdiffusion",
-      "auto-sandai-org-magi-2-preview",
       "auto-qwenlm-qwen-image-2-1",
-      "glm-image",
+      "auto-sandai-org-magi-2-preview",
       "auto-minimax-ai-minimax-h3-image",
       "janus-pro",
       "auto-ukr8b3g-cmyk-comfyui-h3-continuum",
+      "glm-image",
+      "auto-lemomo-ai-lemo-animi",
       "auto-beckettharriman-openfill",
       "auto-nkxx188-comfyui-minimaxh3-easy",
-      "longcat-image",
-      "bagel",
       "kandinsky5",
+      "bagel",
+      "longcat-image",
       "hunyuan-image",
+      "auto-abrahampaulj-nightmare-mobile",
       "auto-aroralayla99-capcut-seedance-win",
-      "auto-cloudcode04-runway-ml-pro-win",
-      "auto-jiefedorov81-runway-ml-pro-win",
+      "auto-nihui-qwenimage-ncnn-vulkan",
       "auto-fujc683-seedance-2-5-flash-camera-movements",
       "auto-josephyoung28-capcut-seedance-win",
+      "auto-cloudcode04-runway-ml-pro-win",
+      "auto-jiefedorov81-runway-ml-pro-win",
       "hidream",
       "auto-haticescott326-comfyui",
       "sd35",
-      "auto-nihui-qwenimage-ncnn-vulkan",
       "auto-xmarre-comfyui-spectrum-minimax-h3",
-      "auto-lemomo-ai-lemo-animi",
       "auto-rinste-turbo-mlx",
-      "auto-abrahampaulj-nightmare-mobile",
       "auto-brave-plum-co-leonardo-ai-desktop",
       "auto-taoliveaigc-taomate",
       "auto-amap-ml-dreamx-creator",
@@ -776,22 +776,22 @@
       "auto-zylwithxy-hrdit"
     ],
     "recent": [
-      "auto-haticescott326-comfyui",
       "auto-lemomo-ai-lemo-animi",
+      "auto-haticescott326-comfyui",
       "auto-rinste-turbo-mlx",
       "auto-fujc683-seedance-2-5-flash-camera-movements",
+      "auto-abrahampaulj-nightmare-mobile",
       "auto-aroralayla99-capcut-seedance-win",
+      "auto-josephyoung28-capcut-seedance-win",
       "auto-cloudcode04-runway-ml-pro-win",
       "auto-jiefedorov81-runway-ml-pro-win",
-      "auto-josephyoung28-capcut-seedance-win",
-      "auto-abrahampaulj-nightmare-mobile",
       "auto-beckettharriman-openfill",
       "auto-brave-plum-co-leonardo-ai-desktop",
       "auto-minimax-ai-minimax-h3-image",
       "auto-wide-trace-open-higgsfield",
       "auto-alibabaresearch-sparkdiffusion",
-      "auto-sandai-org-magi-2-preview",
       "auto-qwenlm-qwen-image-2-1",
+      "auto-sandai-org-magi-2-preview",
       "auto-ukr8b3g-cmyk-comfyui-h3-continuum",
       "auto-nkxx188-comfyui-minimaxh3-easy",
       "auto-nihui-qwenimage-ncnn-vulkan",
@@ -813,7 +813,7 @@
         2872,
         2888,
         2909,
-        2910
+        2914
       ],
       "flux1": [
         26060,
@@ -825,7 +825,7 @@
         8479,
         8492,
         8506,
-        8509
+        8512
       ],
       "z-image": [
         12155,
@@ -837,7 +837,7 @@
         27340,
         27345,
         27350,
-        27349
+        27350
       ],
       "sd35": [
         1540,
@@ -849,7 +849,7 @@
         3300,
         3306,
         3311,
-        3312
+        3313
       ],
       "kolors": [
         4595,
@@ -861,7 +861,7 @@
         9831,
         9864,
         9918,
-        9921
+        9943
       ],
       "hidream": [
         2508,
@@ -873,31 +873,31 @@
         1080,
         1089,
         1096,
-        1096
+        1094
       ],
       "longcat-image": [
         731,
         734,
         734,
-        734
+        733
       ],
       "bagel": [
         6218,
         6223,
         6228,
-        6229
+        6231
       ],
       "kandinsky5": [
         846,
         846,
         847,
-        848
+        849
       ],
       "janus-pro": [
         17768,
         17775,
         17778,
-        17775
+        17774
       ],
       "pixart": [
         3316,
@@ -909,43 +909,43 @@
         18656,
         18817,
         19003,
-        19037
+        19081
       ],
       "wan21": [
         17436,
         17473,
         17517,
-        17526
+        17537
       ],
       "hunyuanvideo": [
         12771,
         12819,
         12841,
-        12849
+        12856
       ],
       "ltx-video": [
         11388,
         11458,
         11527,
-        11540
+        11562
       ],
       "ltx2": [
         10240,
         10340,
         10449,
-        10455
+        10472
       ],
       "cogvideox": [
         13206,
         13222,
         13235,
-        13236
+        13239
       ],
       "open-sora": [
         29934,
         29946,
         29959,
-        29964
+        29970
       ],
       "mochi1": [
         null,
@@ -963,19 +963,19 @@
         12292,
         12300,
         12306,
-        12306
+        12307
       ],
       "framepack": [
         17356,
         17380,
         17407,
-        17407
+        17410
       ],
       "diffsynth": [
         13368,
         13426,
         13449,
-        13450
+        13455
       ],
       "opens2v": [
         232,
@@ -987,25 +987,25 @@
         9453,
         9636,
         9798,
-        9804
+        9819
       ],
       "minimax-h3": [
         11893,
         12122,
         12316,
-        12344
+        12387
       ],
       "scail": [
         1068,
         1071,
         1071,
-        1071
+        1072
       ],
       "wanwrapper": [
         6815,
         6825,
         6840,
-        6841
+        6845
       ],
       "midjourney": [
         null,
@@ -1179,67 +1179,67 @@
         146888,
         148025,
         149120,
-        149299
+        149485
       ],
       "diffusers": [
         34919,
         34963,
         34987,
-        34992
+        34994
       ],
       "a1111": [
         165317,
         165371,
         165407,
-        165409
+        165416
       ],
       "swarmui": [
         4935,
         4937,
         4938,
-        4938
+        4937
       ],
       "invokeai": [
         29093,
         29140,
         29187,
-        29196
+        29200
       ],
       "fooocus": [
         53928,
         53968,
         53997,
-        54005
+        54011
       ],
       "ai-toolkit": [
         12631,
         12686,
         12736,
-        12745
+        12757
       ],
       "comfyui-manager": [
         16834,
         16906,
         16974,
-        16979
+        16993
       ],
       "comfyui-gguf": [
         4259,
         4285,
         4293,
-        4299
+        4303
       ],
       "moneyprinterturbo": [
         143641,
         145007,
         146325,
-        146703
+        147056
       ],
       "stability-matrix": [
         9029,
         9064,
         9096,
-        9097
+        9098
       ],
       "controlnet": [
         34157,
@@ -1251,37 +1251,37 @@
         6716,
         6720,
         6721,
-        6721
+        6722
       ],
       "realesrgan": [
         37500,
         37606,
         37735,
-        37777
+        37821
       ],
       "gfpgan": [
         37701,
         37725,
         37735,
-        37734
+        37736
       ],
       "rembg": [
         25474,
         25617,
         25754,
-        25810
+        25855
       ],
       "sam": [
         55135,
         55171,
         55195,
-        55202
+        55207
       ],
       "instantid": [
         11995,
         11996,
         11991,
-        11989
+        11990
       ],
       "pulid": [
         3555,
@@ -1353,19 +1353,19 @@
         2218,
         2262,
         2284,
-        2288
+        2292
       ],
       "auto-sandai-org-magi-2-preview": [
         657,
         659,
         898,
-        917
+        932
       ],
       "auto-alibabaresearch-sparkdiffusion": [
         693,
         759,
         822,
-        829
+        840
       ],
       "auto-amap-ml-dreamx-creator": [
         319,
@@ -1377,13 +1377,13 @@
         5912,
         6564,
         7185,
-        7278
+        7421
       ],
       "auto-nihui-qwenimage-ncnn-vulkan": [
         359,
         363,
         366,
-        369
+        371
       ],
       "auto-zylwithxy-hrdit": [
         317,
@@ -1395,7 +1395,7 @@
         907,
         925,
         939,
-        939
+        941
       ],
       "auto-taoliveaigc-taomate": [
         521,
@@ -1407,13 +1407,13 @@
         621,
         622,
         622,
-        624
+        626
       ],
       "auto-xmarre-comfyui-spectrum-minimax-h3": [
         719,
         727,
         729,
-        729
+        730
       ],
       "auto-ukr8b3g-cmyk-comfyui-h3-continuum": [
         317,
@@ -1425,7 +1425,7 @@
         368,
         444,
         482,
-        485
+        491
       ],
       "auto-brave-plum-co-leonardo-ai-desktop": [
         359,
@@ -1436,11 +1436,11 @@
       "auto-beckettharriman-openfill": [
         321,
         367,
-        371
+        372
       ],
       "auto-abrahampaulj-nightmare-mobile": [
         337,
-        339
+        348
       ],
       "auto-aroralayla99-capcut-seedance-win": [
         427,
@@ -1464,7 +1464,7 @@
       ],
       "auto-rinste-turbo-mlx": [
         330,
-        333
+        338
       ],
       "auto-haticescott326-comfyui": [
         308,
@@ -1472,7 +1472,7 @@
       ],
       "auto-lemomo-ai-lemo-animi": [
         320,
-        324
+        342
       ]
     },
     "rank": {
@@ -1566,7 +1566,7 @@
           19,
           15,
           16,
-          16
+          17
         ],
         "pixverse": [
           21,
@@ -1578,13 +1578,13 @@
           24,
           18,
           19,
-          19
+          20
         ],
         "heygen": [
           25,
           19,
           20,
-          20
+          21
         ],
         "replicate": [],
         "comfyui": [
@@ -1609,20 +1609,20 @@
           30,
           25,
           25,
-          25
+          26
         ],
         "cogview-platform": [
           32,
           26,
           26,
-          26
+          27
         ],
         "vbench": [],
         "wan22": [
           16,
           20,
           17,
-          17
+          16
         ],
         "synthesia": [
           37,
@@ -1677,7 +1677,7 @@
           20,
           24,
           22,
-          21
+          19
         ],
         "sam": [
           49,
@@ -1695,7 +1695,7 @@
           51,
           57,
           58,
-          58
+          59
         ],
         "qwen-image": [
           34,
@@ -1713,7 +1713,7 @@
           53,
           56,
           55,
-          55
+          54
         ],
         "diffusers": [
           23,
@@ -1737,7 +1737,7 @@
           43,
           46,
           47,
-          47
+          46
         ],
         "framepack": [
           42,
@@ -1749,7 +1749,7 @@
           46,
           50,
           51,
-          51
+          52
         ],
         "firefly-video": [
           54,
@@ -1761,7 +1761,7 @@
           55,
           45,
           46,
-          46
+          47
         ],
         "stability-matrix": [
           29,
@@ -1773,7 +1773,7 @@
           36,
           42,
           43,
-          43
+          44
         ],
         "kolors": [
           62,
@@ -1791,7 +1791,7 @@
           50,
           58,
           59,
-          59
+          60
         ],
         "ip-adapter": [
           68,
@@ -1821,13 +1821,13 @@
           61,
           54,
           54,
-          54
+          55
         ],
         "wanwrapper": [
           39,
           43,
           44,
-          44
+          43
         ],
         "pulid": [
           64,
@@ -1845,13 +1845,13 @@
           47,
           52,
           53,
-          52
+          51
         ],
         "minimax-h3": [
           41,
           37,
           27,
-          27
+          25
         ],
         "ltx-video": [
           48,
@@ -1863,13 +1863,13 @@
           69,
           74,
           75,
-          76
+          75
         ],
         "sana": [
           58,
           62,
           60,
-          60
+          58
         ],
         "flux2": [
           65,
@@ -1887,7 +1887,7 @@
           78,
           83,
           91,
-          91
+          94
         ],
         "ltx2": [
           59,
@@ -1917,31 +1917,31 @@
           77,
           81,
           89,
-          89
+          92
         ],
         "longcat-image": [
           72,
           75,
           80,
-          80
+          83
         ],
         "kandinsky5": [
           71,
           65,
           82,
-          82
+          81
         ],
         "bagel": [
           70,
           77,
           81,
-          81
+          82
         ],
         "glm-image": [
           74,
           76,
           73,
-          74
+          77
         ],
         "pixart": [
           89,
@@ -1953,7 +1953,7 @@
           76,
           79,
           83,
-          83
+          84
         ],
         "opens2v": [
           92,
@@ -1977,13 +1977,13 @@
           79,
           78,
           76,
-          73
+          72
         ],
         "auto-nkxx188-comfyui-minimaxh3-easy": [
           80,
           80,
           79,
-          79
+          80
         ],
         "auto-alibabaresearch-sparkdiffusion": [
           81,
@@ -1995,13 +1995,13 @@
           88,
           87,
           96,
-          92
+          87
         ],
         "auto-sandai-org-magi-2-preview": [
           87,
           89,
           72,
-          72
+          73
         ],
         "auto-amap-ml-dreamx-creator": [
           90,
@@ -2019,7 +2019,7 @@
           82,
           85,
           95,
-          93
+          95
         ],
         "auto-taoliveaigc-taomate": [
           84,
@@ -2031,13 +2031,13 @@
           86,
           82,
           77,
-          77
+          76
         ],
         "auto-minimax-ai-minimax-h3-image": [
           85,
           73,
           74,
-          75
+          74
         ],
         "auto-brave-plum-co-leonardo-ai-desktop": [
           83,
@@ -2048,43 +2048,43 @@
         "auto-beckettharriman-openfill": [
           84,
           78,
-          78
+          79
         ],
         "auto-aroralayla99-capcut-seedance-win": [
           84,
-          84
+          86
         ],
         "auto-cloudcode04-runway-ml-pro-win": [
           85,
-          85
+          90
         ],
         "auto-jiefedorov81-runway-ml-pro-win": [
           86,
-          86
+          91
         ],
         "auto-josephyoung28-capcut-seedance-win": [
           88,
-          88
+          89
         ],
         "auto-abrahampaulj-nightmare-mobile": [
           93,
-          96
+          85
         ],
         "auto-fujc683-seedance-2-5-flash-camera-movements": [
           87,
-          87
+          88
         ],
         "auto-rinste-turbo-mlx": [
           94,
-          95
+          96
         ],
         "auto-haticescott326-comfyui": [
           90,
-          90
+          93
         ],
         "auto-lemomo-ai-lemo-animi": [
           92,
-          94
+          78
         ]
       },
       "heat": {
@@ -2149,13 +2149,13 @@
           12,
           10,
           10,
-          10
+          11
         ],
         "firefly": [
           13,
           11,
           11,
-          11
+          12
         ],
         "aa-video-arena": [],
         "wanxiang-video": [
@@ -2207,13 +2207,13 @@
           24,
           22,
           22,
-          22
+          24
         ],
         "grok-imagine": [
           25,
           23,
           23,
-          23
+          25
         ],
         "fal": [],
         "pika": [
@@ -2252,7 +2252,7 @@
           43,
           29,
           31,
-          32
+          34
         ],
         "hunyuan-image-platform": [
           46,
@@ -2282,13 +2282,13 @@
           55,
           43,
           46,
-          46
+          48
         ],
         "sam": [
           63,
           73,
           82,
-          80
+          83
         ],
         "a1111": [
           19,
@@ -2300,31 +2300,31 @@
           41,
           51,
           56,
-          56
+          57
         ],
         "moneyprinterturbo": [
           10,
           17,
           12,
-          12
+          10
         ],
         "gfpgan": [
           65,
           75,
           84,
-          81
+          84
         ],
         "controlnet": [
           69,
           76,
           86,
-          84
+          86
         ],
         "realesrgan": [
           67,
           74,
           81,
-          79
+          82
         ],
         "diffusers": [
           22,
@@ -2336,19 +2336,19 @@
           42,
           52,
           57,
-          57
+          58
         ],
         "flux1": [
           56,
           65,
           75,
-          74
+          76
         ],
         "wan22": [
           33,
           41,
           34,
-          33
+          32
         ],
         "rembg": [
           26,
@@ -2360,25 +2360,25 @@
           50,
           55,
           59,
-          59
+          60
         ],
         "sdxl": [
           52,
           56,
           60,
-          60
+          61
         ],
         "framepack": [
           57,
           62,
           69,
-          70
+          74
         ],
         "ip-adapter": [
           89,
           90,
           99,
-          99
+          98
         ],
         "instantid": [
           85,
@@ -2396,19 +2396,19 @@
           30,
           40,
           41,
-          41
+          40
         ],
         "cogvideox": [
           60,
           66,
           77,
-          75
+          79
         ],
         "diffsynth": [
           35,
           45,
           45,
-          45
+          47
         ],
         "hunyuanvideo": [
           38,
@@ -2420,25 +2420,25 @@
           54,
           59,
           66,
-          62
+          67
         ],
         "invokeai": [
           23,
           39,
           40,
-          40
+          41
         ],
         "ltx-video": [
           37,
           47,
           43,
-          43
+          42
         ],
         "sana": [
           44,
           49,
           49,
-          49
+          45
         ],
         "ai-toolkit": [
           34,
@@ -2450,31 +2450,31 @@
           59,
           63,
           70,
-          69
+          73
         ],
         "ltx2": [
           36,
           42,
           33,
-          34
+          33
         ],
         "stability-matrix": [
           45,
           50,
           54,
-          54
+          55
         ],
         "janus-pro": [
           72,
           78,
           87,
-          86
+          88
         ],
         "swarmui": [
           53,
           57,
           61,
-          61
+          63
         ],
         "pulid": [
           82,
@@ -2492,19 +2492,19 @@
           58,
           64,
           72,
-          73
+          75
         ],
         "wanwrapper": [
           47,
           54,
           58,
-          58
+          59
         ],
         "comfyui-gguf": [
           66,
           72,
           80,
-          77
+          80
         ],
         "kolors": [
           90,
@@ -2516,19 +2516,19 @@
           40,
           34,
           26,
-          25
+          22
         ],
         "hunyuan-image": [
           62,
           70,
           79,
-          78
+          81
         ],
         "flux2": [
           64,
           71,
           71,
-          71
+          72
         ],
         "hidream": [
           86,
@@ -2540,7 +2540,7 @@
           39,
           31,
           24,
-          24
+          23
         ],
         "sd35": [
           93,
@@ -2552,7 +2552,7 @@
           91,
           80,
           98,
-          98
+          99
         ],
         "kandinsky5": [
           73,
@@ -2564,7 +2564,7 @@
           78,
           79,
           85,
-          82
+          85
         ],
         "scail": [
           76,
@@ -2576,7 +2576,7 @@
           83,
           84,
           91,
-          91
+          92
         ],
         "auto-wide-trace-open-higgsfield": [
           51,
@@ -2588,31 +2588,31 @@
           61,
           53,
           50,
-          48
+          46
         ],
         "auto-nkxx188-comfyui-minimaxh3-easy": [
           68,
           58,
           55,
-          55
+          56
         ],
         "auto-alibabaresearch-sparkdiffusion": [
           70,
           38,
           42,
-          42
+          43
         ],
         "auto-nihui-qwenimage-ncnn-vulkan": [
           80,
           77,
           83,
-          72
+          64
         ],
         "auto-sandai-org-magi-2-preview": [
           81,
           83,
           47,
-          47
+          49
         ],
         "auto-amap-ml-dreamx-creator": [
           87,
@@ -2630,19 +2630,19 @@
           71,
           69,
           78,
-          76
+          77
         ],
         "auto-taoliveaigc-taomate": [
           75,
           85,
           92,
-          92
+          91
         ],
         "auto-ukr8b3g-cmyk-comfyui-h3-continuum": [
           79,
           61,
           52,
-          52
+          53
         ],
         "auto-minimax-ai-minimax-h3-image": [
           77,
@@ -2659,27 +2659,27 @@
         "auto-beckettharriman-openfill": [
           67,
           53,
-          53
+          54
         ],
         "auto-aroralayla99-capcut-seedance-win": [
           62,
-          63
+          65
         ],
         "auto-cloudcode04-runway-ml-pro-win": [
           63,
-          64
+          68
         ],
         "auto-jiefedorov81-runway-ml-pro-win": [
           64,
-          65
+          69
         ],
         "auto-josephyoung28-capcut-seedance-win": [
           67,
-          67
+          70
         ],
         "auto-abrahampaulj-nightmare-mobile": [
           73,
-          88
+          62
         ],
         "auto-fujc683-seedance-2-5-flash-camera-movements": [
           65,
@@ -2687,15 +2687,15 @@
         ],
         "auto-rinste-turbo-mlx": [
           76,
-          85
+          78
         ],
         "auto-haticescott326-comfyui": [
           68,
-          68
+          71
         ],
         "auto-lemomo-ai-lemo-animi": [
           74,
-          83
+          52
         ]
       },
       "practical": {
@@ -3199,13 +3199,13 @@
           81,
           83,
           84,
-          83
+          82
         ],
         "auto-nkxx188-comfyui-minimaxh3-easy": [
           82,
           84,
           87,
-          87
+          88
         ],
         "auto-alibabaresearch-sparkdiffusion": [
           83,
@@ -3217,13 +3217,13 @@
           90,
           88,
           98,
-          94
+          91
         ],
         "auto-sandai-org-magi-2-preview": [
           89,
           90,
           82,
-          82
+          83
         ],
         "auto-amap-ml-dreamx-creator": [
           91,
@@ -3241,7 +3241,7 @@
           84,
           87,
           97,
-          95
+          97
         ],
         "auto-taoliveaigc-taomate": [
           86,
@@ -3270,43 +3270,43 @@
         "auto-beckettharriman-openfill": [
           86,
           86,
-          86
+          87
         ],
         "auto-aroralayla99-capcut-seedance-win": [
           88,
-          88
+          90
         ],
         "auto-cloudcode04-runway-ml-pro-win": [
           89,
-          89
+          94
         ],
         "auto-jiefedorov81-runway-ml-pro-win": [
           90,
-          90
+          95
         ],
         "auto-josephyoung28-capcut-seedance-win": [
           92,
-          92
+          93
         ],
         "auto-abrahampaulj-nightmare-mobile": [
           95,
-          98
+          89
         ],
         "auto-fujc683-seedance-2-5-flash-camera-movements": [
           91,
-          91
+          92
         ],
         "auto-rinste-turbo-mlx": [
           96,
-          97
+          98
         ],
         "auto-haticescott326-comfyui": [
           93,
-          93
+          96
         ],
         "auto-lemomo-ai-lemo-animi": [
           94,
-          96
+          86
         ]
       },
       "momentum": {
@@ -3339,7 +3339,7 @@
           1,
           19,
           24,
-          21
+          24
         ],
         "bfl-playground": [],
         "wan21": [
@@ -3355,7 +3355,7 @@
           26,
           17,
           23,
-          20
+          22
         ],
         "synthesia": [],
         "ideogram": [],
@@ -3363,7 +3363,7 @@
           44,
           37,
           43,
-          43
+          46
         ],
         "controlnet": [
           55,
@@ -3382,7 +3382,7 @@
           3,
           26,
           32,
-          32
+          33
         ],
         "fal": [],
         "luma": [],
@@ -3390,7 +3390,7 @@
           17,
           23,
           29,
-          25
+          27
         ],
         "sam": [
           56,
@@ -3402,7 +3402,7 @@
           2,
           16,
           22,
-          18
+          21
         ],
         "gfpgan": [
           57,
@@ -3414,7 +3414,7 @@
           43,
           40,
           46,
-          46
+          42
         ],
         "a1111": [
           42,
@@ -3426,7 +3426,7 @@
           58,
           33,
           36,
-          35
+          34
         ],
         "diffusers": [
           4,
@@ -3438,20 +3438,20 @@
           46,
           58,
           67,
-          67
+          65
         ],
         "pika": [],
         "comfyui-gguf": [
           45,
           21,
           34,
-          28
+          31
         ],
         "framepack": [
           49,
           42,
           48,
-          48
+          49
         ],
         "cogvideox": [
           48,
@@ -3465,13 +3465,13 @@
           5,
           29,
           35,
-          34
+          36
         ],
         "swarmui": [
           23,
           53,
           64,
-          65
+          66
         ],
         "kolors": [
           59,
@@ -3483,19 +3483,19 @@
           6,
           27,
           38,
-          37
+          38
         ],
         "flux1": [
           50,
           51,
           57,
-          57
+          59
         ],
         "ip-adapter": [
           62,
           52,
           63,
-          63
+          62
         ],
         "leonardo": [],
         "instantid": [
@@ -3508,111 +3508,111 @@
           61,
           49,
           59,
-          59
+          56
         ],
         "svd": [],
         "wanwrapper": [
           8,
           41,
           42,
-          42
+          41
         ],
         "pulid": [
           51,
           12,
           58,
-          58
+          60
         ],
         "invokeai": [
           7,
           39,
           45,
-          45
+          44
         ],
         "hunyuanvideo": [
           25,
           30,
           39,
-          38
+          37
         ],
         "minimax-h3": [
           21,
           11,
           17,
-          13
+          14
         ],
         "ltx-video": [
           19,
           22,
           28,
-          24
+          25
         ],
         "janus-pro": [
           53,
           55,
           65,
-          66
+          67
         ],
         "sana": [
           10,
           31,
           30,
-          29
+          30
         ],
         "flux2": [
           40,
           24,
           27,
-          26
+          28
         ],
         "mochi1": [],
         "sd35": [
           54,
           35,
           47,
-          47
+          48
         ],
         "ltx2": [
           11,
           15,
           20,
-          19
+          23
         ],
         "open-sora": [
           38,
           54,
           62,
-          60
+          57
         ],
         "ai-toolkit": [
           12,
           25,
           33,
-          31
+          32
         ],
         "longcat-video": [
           9,
           10,
           16,
-          14
+          15
         ],
         "hidream": [
           52,
           56,
           55,
-          56
+          58
         ],
         "longcat-image": [
           35,
           28,
           41,
-          41
+          50
         ],
         "kandinsky5": [
           31,
           5,
           54,
-          50
+          47
         ],
         "bagel": [
           37,
@@ -3624,43 +3624,43 @@
           39,
           18,
           25,
-          22
+          29
         ],
         "pixart": [
           63,
           45,
           61,
-          62
+          63
         ],
         "hunyuan-image": [
           33,
           38,
           44,
-          44
+          43
         ],
         "opens2v": [
           34,
           6,
           31,
-          33
+          35
         ],
         "scail": [
           36,
           34,
           49,
-          49
+          45
         ],
         "auto-nihui-qwenimage-ncnn-vulkan": [
           20,
           14,
           21,
-          17
+          18
         ],
         "auto-nkxx188-comfyui-minimaxh3-easy": [
           13,
           9,
           18,
-          15
+          16
         ],
         "auto-alibabaresearch-sparkdiffusion": [
           22,
@@ -3672,7 +3672,7 @@
           24,
           8,
           19,
-          16
+          17
         ],
         "auto-wide-trace-open-higgsfield": [
           27,
@@ -3684,7 +3684,7 @@
           29,
           20,
           37,
-          36
+          39
         ],
         "auto-zylwithxy-hrdit": [
           30,
@@ -3702,7 +3702,7 @@
           14,
           13,
           26,
-          23
+          26
         ],
         "auto-ukr8b3g-cmyk-comfyui-h3-continuum": [
           18,
@@ -3731,43 +3731,43 @@
         "auto-beckettharriman-openfill": [
           4,
           6,
-          6
+          7
         ],
         "auto-aroralayla99-capcut-seedance-win": [
           7,
-          8
+          9
         ],
         "auto-cloudcode04-runway-ml-pro-win": [
           8,
-          9
+          11
         ],
         "auto-jiefedorov81-runway-ml-pro-win": [
           9,
-          10
+          12
         ],
         "auto-josephyoung28-capcut-seedance-win": [
           10,
-          11
+          10
         ],
         "auto-abrahampaulj-nightmare-mobile": [
           13,
-          39
+          19
         ],
         "auto-fujc683-seedance-2-5-flash-camera-movements": [
           14,
-          12
+          13
         ],
         "auto-rinste-turbo-mlx": [
           15,
-          30
+          20
         ],
         "auto-haticescott326-comfyui": [
           11,
-          7
+          8
         ],
         "auto-lemomo-ai-lemo-animi": [
           12,
-          27
+          6
         ]
       },
       "open_source": {
@@ -3841,13 +3841,13 @@
           27,
           29,
           30,
-          30
+          31
         ],
         "realesrgan": [
           28,
           28,
           27,
-          27
+          26
         ],
         "diffusers": [
           8,
@@ -3877,13 +3877,13 @@
           22,
           22,
           23,
-          23
+          24
         ],
         "flux1": [
           26,
           30,
           31,
-          31
+          32
         ],
         "diffsynth": [
           12,
@@ -3925,13 +3925,13 @@
           33,
           26,
           26,
-          26
+          27
         ],
         "swarmui": [
           16,
           17,
           18,
-          18
+          19
         ],
         "animatediff": [
           38,
@@ -3943,7 +3943,7 @@
           17,
           18,
           19,
-          19
+          18
         ],
         "minimax-h3": [
           18,
@@ -3961,13 +3961,13 @@
           23,
           24,
           25,
-          24
+          23
         ],
         "janus-pro": [
           41,
           46,
           47,
-          48
+          47
         ],
         "ltx-video": [
           24,
@@ -3997,7 +3997,7 @@
           30,
           34,
           32,
-          32
+          30
         ],
         "open-sora": [
           39,
@@ -4027,31 +4027,31 @@
           50,
           55,
           63,
-          63
+          66
         ],
         "bagel": [
           42,
           49,
           53,
-          53
+          54
         ],
         "hidream": [
           49,
           53,
           61,
-          61
+          64
         ],
         "longcat-image": [
           44,
           47,
           52,
-          52
+          55
         ],
         "glm-image": [
           46,
           48,
           45,
-          46
+          49
         ],
         "pixart": [
           61,
@@ -4063,13 +4063,13 @@
           43,
           37,
           54,
-          54
+          53
         ],
         "hunyuan-image": [
           48,
           51,
           55,
-          55
+          56
         ],
         "scail": [
           63,
@@ -4093,13 +4093,13 @@
           51,
           50,
           48,
-          45
+          44
         ],
         "auto-nkxx188-comfyui-minimaxh3-easy": [
           52,
           52,
           51,
-          51
+          52
         ],
         "auto-alibabaresearch-sparkdiffusion": [
           53,
@@ -4111,13 +4111,13 @@
           60,
           59,
           68,
-          64
+          59
         ],
         "auto-sandai-org-magi-2-preview": [
           59,
           61,
           44,
-          44
+          45
         ],
         "auto-amap-ml-dreamx-creator": [
           62,
@@ -4135,7 +4135,7 @@
           54,
           57,
           67,
-          65
+          67
         ],
         "auto-taoliveaigc-taomate": [
           56,
@@ -4147,13 +4147,13 @@
           58,
           54,
           49,
-          49
+          48
         ],
         "auto-minimax-ai-minimax-h3-image": [
           57,
           45,
           46,
-          47
+          46
         ],
         "auto-brave-plum-co-leonardo-ai-desktop": [
           55,
@@ -4164,43 +4164,43 @@
         "auto-beckettharriman-openfill": [
           56,
           50,
-          50
+          51
         ],
         "auto-aroralayla99-capcut-seedance-win": [
           56,
-          56
+          58
         ],
         "auto-cloudcode04-runway-ml-pro-win": [
           57,
-          57
+          62
         ],
         "auto-jiefedorov81-runway-ml-pro-win": [
           58,
-          58
+          63
         ],
         "auto-josephyoung28-capcut-seedance-win": [
           60,
-          60
+          61
         ],
         "auto-abrahampaulj-nightmare-mobile": [
           65,
-          68
+          57
         ],
         "auto-fujc683-seedance-2-5-flash-camera-movements": [
           59,
-          59
+          60
         ],
         "auto-rinste-turbo-mlx": [
           66,
-          67
+          68
         ],
         "auto-haticescott326-comfyui": [
           62,
-          62
+          65
         ],
         "auto-lemomo-ai-lemo-animi": [
           64,
-          66
+          50
         ]
       }
     }
@@ -4238,14 +4238,14 @@
         "efficiency": 2
       },
       "practical": 73.6,
-      "heat": 57.2,
+      "heat": 57.7,
       "heat_source": "GitHub API",
-      "overall": 66.2,
-      "momentum": 26.4,
-      "growth_pct": 1.32,
-      "stars": 2910,
+      "overall": 66.4,
+      "momentum": 29.2,
+      "growth_pct": 1.46,
+      "stars": 2914,
       "forks": 230,
-      "days_since_push": 262,
+      "days_since_push": 264,
       "official_description": "Official inference repo for FLUX.2 models",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -4254,13 +4254,13 @@
         2872,
         2888,
         2909,
-        2910
+        2914
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "flux1",
@@ -4300,8 +4300,8 @@
       "momentum": 2.2,
       "growth_pct": 0.11,
       "stars": 26088,
-      "forks": 1935,
-      "days_since_push": 486,
+      "forks": 1936,
+      "days_since_push": 488,
       "official_description": "Official inference repo for FLUX.1 models",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -4316,7 +4316,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "qwen-image",
@@ -4350,14 +4350,14 @@
         "efficiency": 3
       },
       "practical": 88.0,
-      "heat": 57.3,
+      "heat": 57.4,
       "heat_source": "GitHub API",
       "overall": 74.2,
-      "momentum": 7.0,
-      "growth_pct": 0.35,
-      "stars": 8509,
+      "momentum": 7.8,
+      "growth_pct": 0.39,
+      "stars": 8512,
       "forks": 571,
-      "days_since_push": 293,
+      "days_since_push": 294,
       "official_description": "Qwen-Image is a powerful image generation foundation model capable of complex text rendering and precise image editing.",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -4366,13 +4366,13 @@
         8479,
         8492,
         8506,
-        8509
+        8512
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "z-image",
@@ -4406,14 +4406,14 @@
         "efficiency": 5
       },
       "practical": 92.0,
-      "heat": 59.3,
+      "heat": 59.2,
       "heat_source": "GitHub API",
-      "overall": 77.3,
+      "overall": 77.2,
       "momentum": 7.2,
       "growth_pct": 0.36,
       "stars": 12199,
       "forks": 839,
-      "days_since_push": 293,
+      "days_since_push": 295,
       "official_description": "",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -4428,7 +4428,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "sdxl",
@@ -4465,11 +4465,11 @@
       "heat": 60.4,
       "heat_source": "GitHub API",
       "overall": 74.0,
-      "momentum": 0.6,
-      "growth_pct": 0.03,
-      "stars": 27349,
+      "momentum": 0.8,
+      "growth_pct": 0.04,
+      "stars": 27350,
       "forks": 3093,
-      "days_since_push": 349,
+      "days_since_push": 350,
       "official_description": "Generative Models by Stability AI",
       "repo_license": "MIT",
       "data_source": "api",
@@ -4478,13 +4478,13 @@
         27340,
         27345,
         27350,
-        27349
+        27350
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "sd35",
@@ -4518,14 +4518,14 @@
         "efficiency": 4
       },
       "practical": 74.0,
-      "heat": 37.1,
+      "heat": 37.0,
       "heat_source": "GitHub API",
       "overall": 57.4,
       "momentum": 6.4,
       "growth_pct": 0.32,
       "stars": 1545,
       "forks": 150,
-      "days_since_push": 690,
+      "days_since_push": 692,
       "official_description": "",
       "repo_license": "MIT",
       "data_source": "api",
@@ -4540,7 +4540,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "hunyuan-image",
@@ -4573,14 +4573,14 @@
         "efficiency": 1
       },
       "practical": 61.6,
-      "heat": 55.1,
+      "heat": 55.2,
       "heat_source": "GitHub API",
       "overall": 58.7,
-      "momentum": 7.2,
-      "growth_pct": 0.36,
-      "stars": 3312,
+      "momentum": 7.8,
+      "growth_pct": 0.39,
+      "stars": 3313,
       "forks": 194,
-      "days_since_push": 159,
+      "days_since_push": 161,
       "official_description": "HunyuanImage-3.0: A Powerful Native Multimodal Model for Image Generation",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -4589,13 +4589,13 @@
         3300,
         3306,
         3311,
-        3312
+        3313
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "kolors",
@@ -4635,7 +4635,7 @@
       "growth_pct": -0.07,
       "stars": 4592,
       "forks": 357,
-      "days_since_push": 747,
+      "days_since_push": 748,
       "official_description": "Kolors Team",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -4650,7 +4650,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "sana",
@@ -4683,13 +4683,13 @@
         "efficiency": 5
       },
       "practical": 70.4,
-      "heat": 67.7,
+      "heat": 68.6,
       "heat_source": "GitHub API",
-      "overall": 69.2,
-      "momentum": 18.4,
-      "growth_pct": 0.92,
-      "stars": 9921,
-      "forks": 816,
+      "overall": 69.6,
+      "momentum": 22.8,
+      "growth_pct": 1.14,
+      "stars": 9943,
+      "forks": 820,
       "days_since_push": 0,
       "official_description": "SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics ",
       "repo_license": "Apache-2.0",
@@ -4699,13 +4699,13 @@
         9831,
         9864,
         9918,
-        9921
+        9943
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "hidream",
@@ -4738,14 +4738,14 @@
         "efficiency": 2
       },
       "practical": 69.2,
-      "heat": 44.0,
+      "heat": 43.9,
       "heat_source": "GitHub API",
-      "overall": 57.9,
+      "overall": 57.8,
       "momentum": 2.4,
       "growth_pct": 0.12,
       "stars": 2511,
       "forks": 243,
-      "days_since_push": 501,
+      "days_since_push": 503,
       "official_description": "",
       "repo_license": "MIT",
       "data_source": "api",
@@ -4760,7 +4760,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "glm-image",
@@ -4793,14 +4793,14 @@
         "efficiency": 2
       },
       "practical": 70.4,
-      "heat": 52.0,
+      "heat": 51.2,
       "heat_source": "GitHub API",
-      "overall": 62.1,
-      "momentum": 29.6,
-      "growth_pct": 1.48,
-      "stars": 1096,
+      "overall": 61.8,
+      "momentum": 26.0,
+      "growth_pct": 1.3,
+      "stars": 1094,
       "forks": 106,
-      "days_since_push": 255,
+      "days_since_push": 256,
       "official_description": "GLM-Image: Auto-regressive for Dense-knowledge and High-fidelity Image Generation.",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -4809,13 +4809,13 @@
         1080,
         1089,
         1096,
-        1096
+        1094
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "longcat-image",
@@ -4848,14 +4848,14 @@
         "efficiency": 3
       },
       "practical": 72.8,
-      "heat": 46.9,
+      "heat": 46.3,
       "heat_source": "GitHub API",
-      "overall": 61.1,
-      "momentum": 8.2,
-      "growth_pct": 0.41,
-      "stars": 734,
+      "overall": 60.9,
+      "momentum": 5.4,
+      "growth_pct": 0.27,
+      "stars": 733,
       "forks": 63,
-      "days_since_push": 204,
+      "days_since_push": 206,
       "official_description": "",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -4864,13 +4864,13 @@
         731,
         734,
         734,
-        734
+        733
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "bagel",
@@ -4903,14 +4903,14 @@
         "efficiency": 2
       },
       "practical": 64.4,
-      "heat": 56.8,
+      "heat": 56.9,
       "heat_source": "GitHub API",
       "overall": 61.0,
-      "momentum": 3.6,
-      "growth_pct": 0.18,
-      "stars": 6229,
+      "momentum": 4.2,
+      "growth_pct": 0.21,
+      "stars": 6231,
       "forks": 540,
-      "days_since_push": 209,
+      "days_since_push": 210,
       "official_description": "Open-source unified multimodal model",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -4919,13 +4919,13 @@
         6218,
         6223,
         6228,
-        6229
+        6231
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "kandinsky5",
@@ -4958,14 +4958,14 @@
         "efficiency": 4
       },
       "practical": 70.4,
-      "heat": 49.5,
+      "heat": 49.9,
       "heat_source": "GitHub API",
-      "overall": 61.0,
-      "momentum": 4.8,
-      "growth_pct": 0.24,
-      "stars": 848,
+      "overall": 61.2,
+      "momentum": 7.0,
+      "growth_pct": 0.35,
+      "stars": 849,
       "forks": 77,
-      "days_since_push": 114,
+      "days_since_push": 116,
       "official_description": "Kandinsky 5.0: A family of diffusion models for Video & Image generation",
       "repo_license": "MIT",
       "data_source": "api",
@@ -4974,13 +4974,13 @@
         846,
         846,
         847,
-        848
+        849
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "janus-pro",
@@ -5016,11 +5016,11 @@
       "heat": 49.5,
       "heat_source": "GitHub API",
       "overall": 61.9,
-      "momentum": 0.8,
-      "growth_pct": 0.04,
-      "stars": 17775,
+      "momentum": 0.6,
+      "growth_pct": 0.03,
+      "stars": 17774,
       "forks": 2229,
-      "days_since_push": 667,
+      "days_since_push": 668,
       "official_description": "Janus-Series: Unified Multimodal Understanding and Generation Models",
       "repo_license": "MIT",
       "data_source": "api",
@@ -5029,13 +5029,13 @@
         17768,
         17775,
         17778,
-        17775
+        17774
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "pixart",
@@ -5074,8 +5074,8 @@
       "momentum": 1.8,
       "growth_pct": 0.09,
       "stars": 3319,
-      "forks": 198,
-      "days_since_push": 760,
+      "forks": 197,
+      "days_since_push": 761,
       "official_description": "PixArt-α: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5090,7 +5090,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "wan22",
@@ -5124,14 +5124,14 @@
         "efficiency": 3
       },
       "practical": 91.6,
-      "heat": 73.8,
+      "heat": 74.7,
       "heat_source": "GitHub API",
-      "overall": 83.6,
-      "momentum": 40.8,
-      "growth_pct": 2.04,
-      "stars": 19037,
-      "forks": 2579,
-      "days_since_push": 70,
+      "overall": 84.0,
+      "momentum": 45.6,
+      "growth_pct": 2.28,
+      "stars": 19081,
+      "forks": 2587,
+      "days_since_push": 71,
       "official_description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5140,13 +5140,13 @@
         18656,
         18817,
         19003,
-        19037
+        19081
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "wan21",
@@ -5179,14 +5179,14 @@
         "efficiency": 5
       },
       "practical": 95.6,
-      "heat": 63.3,
+      "heat": 63.5,
       "heat_source": "GitHub API",
-      "overall": 81.1,
-      "momentum": 10.4,
-      "growth_pct": 0.52,
-      "stars": 17526,
-      "forks": 4133,
-      "days_since_push": 269,
+      "overall": 81.2,
+      "momentum": 11.6,
+      "growth_pct": 0.58,
+      "stars": 17537,
+      "forks": 4136,
+      "days_since_push": 271,
       "official_description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5195,13 +5195,13 @@
         17436,
         17473,
         17517,
-        17526
+        17537
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "hunyuanvideo",
@@ -5234,14 +5234,14 @@
         "efficiency": 2
       },
       "practical": 74.8,
-      "heat": 67.0,
+      "heat": 67.2,
       "heat_source": "GitHub API",
-      "overall": 71.3,
-      "momentum": 12.2,
-      "growth_pct": 0.61,
-      "stars": 12849,
-      "forks": 1414,
-      "days_since_push": 52,
+      "overall": 71.4,
+      "momentum": 13.4,
+      "growth_pct": 0.67,
+      "stars": 12856,
+      "forks": 1415,
+      "days_since_push": 54,
       "official_description": "HunyuanVideo: A Systematic Framework For Large Video Generation Model",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -5250,13 +5250,13 @@
         12771,
         12819,
         12841,
-        12849
+        12856
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "ltx-video",
@@ -5289,14 +5289,14 @@
         "efficiency": 5
       },
       "practical": 74.0,
-      "heat": 70.0,
+      "heat": 70.8,
       "heat_source": "GitHub API",
-      "overall": 72.2,
-      "momentum": 26.6,
-      "growth_pct": 1.33,
-      "stars": 11540,
-      "forks": 1266,
-      "days_since_push": 27,
+      "overall": 72.6,
+      "momentum": 30.6,
+      "growth_pct": 1.53,
+      "stars": 11562,
+      "forks": 1269,
+      "days_since_push": 28,
       "official_description": "Official repository for LTX-Video",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5305,13 +5305,13 @@
         11388,
         11458,
         11527,
-        11540
+        11562
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "ltx2",
@@ -5344,14 +5344,14 @@
         "efficiency": 2
       },
       "practical": 67.6,
-      "heat": 73.6,
+      "heat": 74.3,
       "heat_source": "GitHub API",
-      "overall": 70.3,
-      "momentum": 42.0,
-      "growth_pct": 2.1,
-      "stars": 10455,
-      "forks": 1671,
-      "days_since_push": 5,
+      "overall": 70.6,
+      "momentum": 45.4,
+      "growth_pct": 2.27,
+      "stars": 10472,
+      "forks": 1674,
+      "days_since_push": 6,
       "official_description": "Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5360,13 +5360,13 @@
         10240,
         10340,
         10449,
-        10455
+        10472
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "cogvideox",
@@ -5402,11 +5402,11 @@
       "heat": 56.2,
       "heat_source": "GitHub API",
       "overall": 71.3,
-      "momentum": 4.6,
-      "growth_pct": 0.23,
-      "stars": 13236,
+      "momentum": 5.0,
+      "growth_pct": 0.25,
+      "stars": 13239,
       "forks": 1403,
-      "days_since_push": 390,
+      "days_since_push": 392,
       "official_description": "text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5415,13 +5415,13 @@
         13206,
         13222,
         13235,
-        13236
+        13239
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "open-sora",
@@ -5457,11 +5457,11 @@
       "heat": 64.2,
       "heat_source": "GitHub API",
       "overall": 63.9,
-      "momentum": 2.0,
-      "growth_pct": 0.1,
-      "stars": 29964,
-      "forks": 3109,
-      "days_since_push": 235,
+      "momentum": 2.4,
+      "growth_pct": 0.12,
+      "stars": 29970,
+      "forks": 3115,
+      "days_since_push": 236,
       "official_description": "Open-Sora: Democratizing Efficient Video Production for All",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5470,13 +5470,13 @@
         29934,
         29946,
         29959,
-        29964
+        29970
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "mochi1",
@@ -5526,7 +5526,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "svd",
@@ -5576,7 +5576,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "animatediff",
@@ -5609,14 +5609,14 @@
         "efficiency": 5
       },
       "practical": 79.2,
-      "heat": 45.7,
+      "heat": 45.8,
       "heat_source": "GitHub API",
-      "overall": 64.1,
-      "momentum": 2.2,
-      "growth_pct": 0.11,
-      "stars": 12306,
-      "forks": 1111,
-      "days_since_push": 852,
+      "overall": 64.2,
+      "momentum": 2.4,
+      "growth_pct": 0.12,
+      "stars": 12307,
+      "forks": 1113,
+      "days_since_push": 853,
       "official_description": "Official implementation of AnimateDiff.",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5625,13 +5625,13 @@
         12292,
         12300,
         12306,
-        12306
+        12307
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "framepack",
@@ -5664,14 +5664,14 @@
         "efficiency": 5
       },
       "practical": 83.6,
-      "heat": 57.2,
+      "heat": 57.3,
       "heat_source": "GitHub API",
-      "overall": 71.7,
-      "momentum": 5.8,
-      "growth_pct": 0.29,
-      "stars": 17407,
+      "overall": 71.8,
+      "momentum": 6.2,
+      "growth_pct": 0.31,
+      "stars": 17410,
       "forks": 1754,
-      "days_since_push": 410,
+      "days_since_push": 411,
       "official_description": "Lets make video diffusion practical!",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5680,13 +5680,13 @@
         17356,
         17380,
         17407,
-        17407
+        17410
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "diffsynth",
@@ -5719,13 +5719,13 @@
         "efficiency": 4
       },
       "practical": 82.4,
-      "heat": 68.3,
+      "heat": 68.5,
       "heat_source": "GitHub API",
       "overall": 76.1,
-      "momentum": 12.2,
-      "growth_pct": 0.61,
-      "stars": 13450,
-      "forks": 1347,
+      "momentum": 13.0,
+      "growth_pct": 0.65,
+      "stars": 13455,
+      "forks": 1348,
       "days_since_push": 0,
       "official_description": "Enjoy the magic of Diffusion models!",
       "repo_license": "Apache-2.0",
@@ -5735,13 +5735,13 @@
         13368,
         13426,
         13449,
-        13450
+        13455
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "opens2v",
@@ -5773,14 +5773,14 @@
         "efficiency": 2
       },
       "practical": 60.8,
-      "heat": 42.1,
+      "heat": 42.0,
       "heat_source": "GitHub API",
-      "overall": 52.4,
+      "overall": 52.3,
       "momentum": 17.2,
       "growth_pct": 0.86,
       "stars": 234,
       "forks": 9,
-      "days_since_push": 194,
+      "days_since_push": 196,
       "official_description": "[NeurIPS 2025 D&B🔥] OpenS2V-Nexus: A Detailed Benchmark and Million-Scale Dataset for Subject-to-Video Generation",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5795,7 +5795,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "longcat-video",
@@ -5828,14 +5828,14 @@
         "efficiency": 2
       },
       "practical": 70.4,
-      "heat": 79.7,
+      "heat": 80.3,
       "heat_source": "GitHub API",
-      "overall": 74.6,
-      "momentum": 74.2,
-      "growth_pct": 3.71,
-      "stars": 9804,
-      "forks": 1743,
-      "days_since_push": 15,
+      "overall": 74.9,
+      "momentum": 77.4,
+      "growth_pct": 3.87,
+      "stars": 9819,
+      "forks": 1745,
+      "days_since_push": 16,
       "official_description": "",
       "repo_license": "MIT",
       "data_source": "api",
@@ -5844,13 +5844,13 @@
         9453,
         9636,
         9798,
-        9804
+        9819
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "minimax-h3",
@@ -5884,14 +5884,14 @@
         "efficiency": 2
       },
       "practical": 78.4,
-      "heat": 79.5,
+      "heat": 80.9,
       "heat_source": "GitHub API",
-      "overall": 78.9,
-      "momentum": 75.8,
-      "growth_pct": 3.79,
-      "stars": 12344,
-      "forks": 928,
-      "days_since_push": 32,
+      "overall": 79.5,
+      "momentum": 83.0,
+      "growth_pct": 4.15,
+      "stars": 12387,
+      "forks": 935,
+      "days_since_push": 34,
       "official_description": "",
       "repo_license": "",
       "data_source": "api",
@@ -5900,13 +5900,13 @@
         11893,
         12122,
         12316,
-        12344
+        12387
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "scail",
@@ -5938,14 +5938,14 @@
         "efficiency": 2
       },
       "practical": 54.8,
-      "heat": 47.7,
+      "heat": 48.0,
       "heat_source": "GitHub API",
-      "overall": 51.6,
-      "momentum": 5.6,
-      "growth_pct": 0.28,
-      "stars": 1071,
+      "overall": 51.7,
+      "momentum": 7.4,
+      "growth_pct": 0.37,
+      "stars": 1072,
       "forks": 62,
-      "days_since_push": 207,
+      "days_since_push": 209,
       "official_description": "SCAIL: Towards Studio-Grade Character Animation via In-Context Learning of 3D-Consistent Pose Representations (CVPR 2026 Findings)",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -5954,13 +5954,13 @@
         1068,
         1071,
         1071,
-        1071
+        1072
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "wanwrapper",
@@ -5992,14 +5992,14 @@
         "efficiency": 4
       },
       "practical": 81.2,
-      "heat": 63.7,
+      "heat": 63.9,
       "heat_source": "GitHub API",
-      "overall": 73.3,
-      "momentum": 7.6,
-      "growth_pct": 0.38,
-      "stars": 6841,
+      "overall": 73.4,
+      "momentum": 8.8,
+      "growth_pct": 0.44,
+      "stars": 6845,
       "forks": 724,
-      "days_since_push": 17,
+      "days_since_push": 18,
       "official_description": "",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -6008,13 +6008,13 @@
         6815,
         6825,
         6840,
-        6841
+        6845
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "midjourney",
@@ -6063,7 +6063,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "gpt-image",
@@ -6113,7 +6113,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "gemini-image",
@@ -6163,7 +6163,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "firefly",
@@ -6212,7 +6212,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "ideogram",
@@ -6261,7 +6261,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "recraft",
@@ -6310,7 +6310,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "bfl-playground",
@@ -6359,7 +6359,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "seedream",
@@ -6408,7 +6408,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "wanxiang-image",
@@ -6457,7 +6457,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "leonardo",
@@ -6505,7 +6505,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "cogview-platform",
@@ -6554,7 +6554,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "hunyuan-image-platform",
@@ -6602,7 +6602,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "grok-imagine",
@@ -6651,7 +6651,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "sora",
@@ -6700,7 +6700,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "veo-flow",
@@ -6750,7 +6750,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "runway",
@@ -6799,7 +6799,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "kling",
@@ -6849,7 +6849,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "seedance",
@@ -6898,7 +6898,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "hailuo",
@@ -6947,7 +6947,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "vidu",
@@ -6996,7 +6996,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "pixverse",
@@ -7044,7 +7044,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "luma",
@@ -7093,7 +7093,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "pika",
@@ -7141,7 +7141,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "wanxiang-video",
@@ -7190,7 +7190,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "hunyuan-video-platform",
@@ -7238,7 +7238,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "firefly-video",
@@ -7287,7 +7287,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "heygen",
@@ -7336,7 +7336,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "synthesia",
@@ -7384,7 +7384,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "comfyui",
@@ -7418,13 +7418,13 @@
         "efficiency": 4
       },
       "practical": 90.4,
-      "heat": 85.1,
+      "heat": 85.6,
       "heat_source": "GitHub API",
-      "overall": 88.0,
-      "momentum": 32.8,
-      "growth_pct": 1.64,
-      "stars": 149299,
-      "forks": 17828,
+      "overall": 88.2,
+      "momentum": 35.4,
+      "growth_pct": 1.77,
+      "stars": 149485,
+      "forks": 17862,
       "days_since_push": 0,
       "official_description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
       "repo_license": "GPL-3.0",
@@ -7434,13 +7434,13 @@
         146888,
         148025,
         149120,
-        149299
+        149485
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "diffusers",
@@ -7478,8 +7478,8 @@
       "overall": 78.5,
       "momentum": 4.2,
       "growth_pct": 0.21,
-      "stars": 34992,
-      "forks": 7522,
+      "stars": 34994,
+      "forks": 7528,
       "days_since_push": 0,
       "official_description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
       "repo_license": "Apache-2.0",
@@ -7489,13 +7489,13 @@
         34919,
         34963,
         34987,
-        34992
+        34994
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "a1111",
@@ -7532,9 +7532,9 @@
       "overall": 78.0,
       "momentum": 1.2,
       "growth_pct": 0.06,
-      "stars": 165409,
-      "forks": 30974,
-      "days_since_push": 273,
+      "stars": 165416,
+      "forks": 30979,
+      "days_since_push": 274,
       "official_description": "Stable Diffusion web UI",
       "repo_license": "AGPL-3.0",
       "data_source": "api",
@@ -7543,13 +7543,13 @@
         165317,
         165371,
         165407,
-        165409
+        165416
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "swarmui",
@@ -7581,14 +7581,14 @@
         "efficiency": 4
       },
       "practical": 84.8,
-      "heat": 59.6,
+      "heat": 59.5,
       "heat_source": "GitHub API",
-      "overall": 73.5,
-      "momentum": 1.2,
-      "growth_pct": 0.06,
-      "stars": 4938,
+      "overall": 73.4,
+      "momentum": 0.8,
+      "growth_pct": 0.04,
+      "stars": 4937,
       "forks": 402,
-      "days_since_push": 46,
+      "days_since_push": 47,
       "official_description": "StableSwarmUI, A Modular Stable Diffusion Web-User-Interface, with an emphasis on making powertools easily accessible, high performance, and extensibility.",
       "repo_license": "MIT",
       "data_source": "api",
@@ -7597,13 +7597,13 @@
         4935,
         4937,
         4938,
-        4938
+        4937
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "invokeai",
@@ -7635,13 +7635,13 @@
         "efficiency": 3
       },
       "practical": 76.4,
-      "heat": 71.4,
+      "heat": 71.5,
       "heat_source": "GitHub API",
       "overall": 74.2,
-      "momentum": 7.0,
-      "growth_pct": 0.35,
-      "stars": 29196,
-      "forks": 3135,
+      "momentum": 7.4,
+      "growth_pct": 0.37,
+      "stars": 29200,
+      "forks": 3137,
       "days_since_push": 0,
       "official_description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
       "repo_license": "Apache-2.0",
@@ -7651,13 +7651,13 @@
         29093,
         29140,
         29187,
-        29196
+        29200
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "fooocus",
@@ -7692,11 +7692,11 @@
       "heat": 64.4,
       "heat_source": "GitHub API",
       "overall": 76.9,
-      "momentum": 2.8,
-      "growth_pct": 0.14,
-      "stars": 54005,
-      "forks": 8613,
-      "days_since_push": 363,
+      "momentum": 3.0,
+      "growth_pct": 0.15,
+      "stars": 54011,
+      "forks": 8614,
+      "days_since_push": 364,
       "official_description": "Focus on prompting and generating",
       "repo_license": "GPL-3.0",
       "data_source": "api",
@@ -7705,13 +7705,13 @@
         53928,
         53968,
         53997,
-        54005
+        54011
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "ai-toolkit",
@@ -7743,13 +7743,13 @@
         "efficiency": 2
       },
       "practical": 66.8,
-      "heat": 69.6,
+      "heat": 70.0,
       "heat_source": "GitHub API",
-      "overall": 68.1,
-      "momentum": 18.0,
-      "growth_pct": 0.9,
-      "stars": 12745,
-      "forks": 1640,
+      "overall": 68.2,
+      "momentum": 20.0,
+      "growth_pct": 1.0,
+      "stars": 12757,
+      "forks": 1641,
       "days_since_push": 0,
       "official_description": "The ultimate training toolkit for finetuning diffusion models",
       "repo_license": "MIT",
@@ -7759,13 +7759,13 @@
         12631,
         12686,
         12736,
-        12745
+        12757
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "comfyui-manager",
@@ -7797,13 +7797,13 @@
         "efficiency": 5
       },
       "practical": 89.6,
-      "heat": 71.1,
+      "heat": 71.5,
       "heat_source": "GitHub API",
-      "overall": 81.3,
-      "momentum": 17.2,
-      "growth_pct": 0.86,
-      "stars": 16979,
-      "forks": 2641,
+      "overall": 81.5,
+      "momentum": 18.8,
+      "growth_pct": 0.94,
+      "stars": 16993,
+      "forks": 2642,
       "days_since_push": 0,
       "official_description": "ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information within ComfyUI.",
       "repo_license": "GPL-3.0",
@@ -7813,13 +7813,13 @@
         16834,
         16906,
         16974,
-        16979
+        16993
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "comfyui-gguf",
@@ -7851,14 +7851,14 @@
         "efficiency": 5
       },
       "practical": 87.2,
-      "heat": 55.2,
+      "heat": 55.5,
       "heat_source": "GitHub API",
-      "overall": 72.8,
-      "momentum": 18.8,
-      "growth_pct": 0.94,
-      "stars": 4299,
-      "forks": 467,
-      "days_since_push": 321,
+      "overall": 72.9,
+      "momentum": 20.6,
+      "growth_pct": 1.03,
+      "stars": 4303,
+      "forks": 468,
+      "days_since_push": 323,
       "official_description": "GGUF Quantization support for native ComfyUI models",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -7867,13 +7867,13 @@
         4259,
         4285,
         4293,
-        4299
+        4303
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "moneyprinterturbo",
@@ -7905,13 +7905,13 @@
         "efficiency": 5
       },
       "practical": 84.0,
-      "heat": 87.4,
+      "heat": 88.4,
       "heat_source": "GitHub API",
-      "overall": 85.5,
-      "momentum": 42.6,
-      "growth_pct": 2.13,
-      "stars": 146703,
-      "forks": 23677,
+      "overall": 86.0,
+      "momentum": 47.6,
+      "growth_pct": 2.38,
+      "stars": 147056,
+      "forks": 23728,
       "days_since_push": 0,
       "official_description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "repo_license": "MIT",
@@ -7921,13 +7921,13 @@
         143641,
         145007,
         146325,
-        146703
+        147056
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "stability-matrix",
@@ -7962,11 +7962,11 @@
       "heat": 66.4,
       "heat_source": "GitHub API",
       "overall": 76.5,
-      "momentum": 15.0,
-      "growth_pct": 0.75,
-      "stars": 9097,
+      "momentum": 15.2,
+      "growth_pct": 0.76,
+      "stars": 9098,
       "forks": 629,
-      "days_since_push": 6,
+      "days_since_push": 7,
       "official_description": "Multi-Platform Package Manager for Stable Diffusion",
       "repo_license": "AGPL-3.0",
       "data_source": "api",
@@ -7975,13 +7975,13 @@
         9029,
         9064,
         9096,
-        9097
+        9098
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "controlnet",
@@ -8020,7 +8020,7 @@
       "growth_pct": 0.01,
       "stars": 34159,
       "forks": 3010,
-      "days_since_push": 1008,
+      "days_since_push": 1010,
       "official_description": "Let us control diffusion models!",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -8035,7 +8035,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "ip-adapter",
@@ -8068,14 +8068,14 @@
         "efficiency": 4
       },
       "practical": 81.2,
-      "heat": 42.0,
+      "heat": 42.1,
       "heat_source": "GitHub API",
       "overall": 63.6,
-      "momentum": 1.4,
-      "growth_pct": 0.07,
-      "stars": 6721,
+      "momentum": 1.8,
+      "growth_pct": 0.09,
+      "stars": 6722,
       "forks": 433,
-      "days_since_push": 885,
+      "days_since_push": 886,
       "official_description": "The image prompt adapter is designed to enable a pretrained text-to-image diffusion model to generate images with image prompt. ",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -8084,13 +8084,13 @@
         6716,
         6720,
         6721,
-        6721
+        6722
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "realesrgan",
@@ -8122,14 +8122,14 @@
         "efficiency": 5
       },
       "practical": 83.6,
-      "heat": 54.4,
+      "heat": 54.9,
       "heat_source": "GitHub API",
-      "overall": 70.5,
-      "momentum": 14.8,
-      "growth_pct": 0.74,
-      "stars": 37777,
-      "forks": 4574,
-      "days_since_push": 845,
+      "overall": 70.7,
+      "momentum": 17.2,
+      "growth_pct": 0.86,
+      "stars": 37821,
+      "forks": 4576,
+      "days_since_push": 847,
       "official_description": "Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.",
       "repo_license": "BSD-3-Clause",
       "data_source": "api",
@@ -8138,13 +8138,13 @@
         37500,
         37606,
         37735,
-        37777
+        37821
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "gfpgan",
@@ -8181,9 +8181,9 @@
       "overall": 69.5,
       "momentum": 1.8,
       "growth_pct": 0.09,
-      "stars": 37734,
-      "forks": 6281,
-      "days_since_push": 856,
+      "stars": 37736,
+      "forks": 6283,
+      "days_since_push": 857,
       "official_description": "GFPGAN aims at developing Practical Algorithms for Real-world Face Restoration.",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -8192,13 +8192,13 @@
         37701,
         37725,
         37735,
-        37734
+        37736
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "rembg",
@@ -8230,14 +8230,14 @@
         "efficiency": 5
       },
       "practical": 87.2,
-      "heat": 74.5,
+      "heat": 75.2,
       "heat_source": "GitHub API",
-      "overall": 81.5,
-      "momentum": 26.4,
-      "growth_pct": 1.32,
-      "stars": 25810,
-      "forks": 2532,
-      "days_since_push": 5,
+      "overall": 81.8,
+      "momentum": 30.0,
+      "growth_pct": 1.5,
+      "stars": 25855,
+      "forks": 2535,
+      "days_since_push": 7,
       "official_description": "Rembg is a tool to remove images background",
       "repo_license": "MIT",
       "data_source": "api",
@@ -8246,13 +8246,13 @@
         25474,
         25617,
         25754,
-        25810
+        25855
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "sam",
@@ -8288,11 +8288,11 @@
       "heat": 53.9,
       "heat_source": "GitHub API",
       "overall": 70.0,
-      "momentum": 2.4,
-      "growth_pct": 0.12,
-      "stars": 55202,
-      "forks": 6424,
-      "days_since_push": 802,
+      "momentum": 2.6,
+      "growth_pct": 0.13,
+      "stars": 55207,
+      "forks": 6425,
+      "days_since_push": 803,
       "official_description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -8301,13 +8301,13 @@
         55135,
         55171,
         55195,
-        55202
+        55207
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "instantid",
@@ -8344,10 +8344,10 @@
       "heat_source": "GitHub API",
       "overall": 64.9,
       "momentum": 0.0,
-      "growth_pct": -0.05,
-      "stars": 11989,
-      "forks": 887,
-      "days_since_push": 865,
+      "growth_pct": -0.04,
+      "stars": 11990,
+      "forks": 886,
+      "days_since_push": 866,
       "official_description": "InstantID: Zero-shot Identity-Preserving Generation in Seconds 🔥",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -8356,13 +8356,13 @@
         11995,
         11996,
         11991,
-        11989
+        11990
       ],
       "auto_admitted": false,
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "pulid",
@@ -8394,14 +8394,14 @@
         "efficiency": 3
       },
       "practical": 79.6,
-      "heat": 45.9,
+      "heat": 45.8,
       "heat_source": "GitHub API",
       "overall": 64.4,
       "momentum": 2.2,
       "growth_pct": 0.11,
       "stars": 3559,
       "forks": 275,
-      "days_since_push": 486,
+      "days_since_push": 487,
       "official_description": "[NeurIPS 2024] Official code for PuLID: Pure and Lightning ID Customization via Contrastive Alignment",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -8416,7 +8416,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "hf-models",
@@ -8466,7 +8466,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "civitai",
@@ -8514,7 +8514,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "modelscope",
@@ -8563,7 +8563,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "aa-image-arena",
@@ -8612,7 +8612,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "aa-video-arena",
@@ -8661,7 +8661,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "lmarena",
@@ -8710,7 +8710,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "vbench",
@@ -8760,7 +8760,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "comfy-examples",
@@ -8809,7 +8809,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "replicate",
@@ -8858,7 +8858,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "fal",
@@ -8907,7 +8907,7 @@
       "admitted_at": "",
       "review_status": "",
       "is_recent": false,
-      "recency": 66.7
+      "recency": 63.3
     },
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -8939,14 +8939,14 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 67.9,
+      "heat": 68.6,
       "heat_source": "GitHub API",
-      "overall": 62.2,
-      "momentum": 63.2,
-      "growth_pct": 3.16,
-      "stars": 2288,
-      "forks": 168,
-      "days_since_push": 46,
+      "overall": 62.5,
+      "momentum": 66.8,
+      "growth_pct": 3.34,
+      "stars": 2292,
+      "forks": 169,
+      "days_since_push": 48,
       "official_description": "Qwen's most powerful open-source image generation model",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -8955,13 +8955,13 @@
         2218,
         2262,
         2284,
-        2288
+        2292
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-11 00:42",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-sandai-org-magi-2-preview",
@@ -8997,10 +8997,10 @@
       "heat_source": "GitHub API",
       "overall": 62.3,
       "momentum": 100.0,
-      "growth_pct": 39.57,
-      "stars": 917,
-      "forks": 41,
-      "days_since_push": 115,
+      "growth_pct": 41.86,
+      "stars": 932,
+      "forks": 42,
+      "days_since_push": 117,
       "official_description": "MAGI-2-preview: Scaling Video Generation Models Efficiently",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -9009,13 +9009,13 @@
         657,
         659,
         898,
-        917
+        932
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-11 00:42",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-alibabaresearch-sparkdiffusion",
@@ -9051,10 +9051,10 @@
       "heat_source": "GitHub API",
       "overall": 63.5,
       "momentum": 100.0,
-      "growth_pct": 19.62,
-      "stars": 829,
+      "growth_pct": 21.21,
+      "stars": 840,
       "forks": 86,
-      "days_since_push": 34,
+      "days_since_push": 36,
       "official_description": "SparkDiffusion: Accelerating DiT video generation by 265× via joint Sparsity, Distillation, Quantization, etc.",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -9063,13 +9063,13 @@
         693,
         759,
         822,
-        829
+        840
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-11 00:42",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-amap-ml-dreamx-creator",
@@ -9108,7 +9108,7 @@
       "growth_pct": 0.63,
       "stars": 321,
       "forks": 16,
-      "days_since_push": 87,
+      "days_since_push": 89,
       "official_description": "Democratizing Native Audio-Video Generation at 2K Resolution",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -9123,7 +9123,7 @@
       "admitted_at": "2026-11-11 00:42",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-wide-trace-open-higgsfield",
@@ -9155,14 +9155,14 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 81.9,
+      "heat": 82.0,
       "heat_source": "GitHub API",
-      "overall": 68.5,
+      "overall": 68.6,
       "momentum": 100.0,
-      "growth_pct": 23.11,
-      "stars": 7278,
-      "forks": 1531,
-      "days_since_push": 74,
+      "growth_pct": 25.52,
+      "stars": 7421,
+      "forks": 1554,
+      "days_since_push": 75,
       "official_description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
       "repo_license": "",
       "data_source": "api",
@@ -9171,13 +9171,13 @@
         5912,
         6564,
         7185,
-        7278
+        7421
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-11 00:42",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-nihui-qwenimage-ncnn-vulkan",
@@ -9209,14 +9209,14 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 57.2,
+      "heat": 59.4,
       "heat_source": "GitHub API",
-      "overall": 57.4,
-      "momentum": 55.8,
-      "growth_pct": 2.79,
-      "stars": 369,
+      "overall": 58.4,
+      "momentum": 66.8,
+      "growth_pct": 3.34,
+      "stars": 371,
       "forks": 21,
-      "days_since_push": 28,
+      "days_since_push": 29,
       "official_description": "ncnn implementation of Qwen-Image-2.1, with text-to-image, image editing, multi-reference image input and transparent RGBA output",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -9225,13 +9225,13 @@
         359,
         363,
         366,
-        369
+        371
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-11 00:42",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-zylwithxy-hrdit",
@@ -9270,7 +9270,7 @@
       "growth_pct": -27.76,
       "stars": 229,
       "forks": 3,
-      "days_since_push": 89,
+      "days_since_push": 90,
       "official_description": "[ECCV 2026] Official implementation of \"HRDiT: Training-Free High-Resolution Image Generation with Off-the-Shelf Diffusion Transformer Models\"",
       "repo_license": "MIT",
       "data_source": "api",
@@ -9285,7 +9285,7 @@
       "admitted_at": "2026-11-11 00:42",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-nkxx188-comfyui-minimaxh3-easy",
@@ -9317,14 +9317,14 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 65.5,
+      "heat": 66.4,
       "heat_source": "GitHub API",
-      "overall": 61.2,
-      "momentum": 70.6,
-      "growth_pct": 3.53,
-      "stars": 939,
+      "overall": 61.6,
+      "momentum": 75.0,
+      "growth_pct": 3.75,
+      "stars": 941,
       "forks": 65,
-      "days_since_push": 17,
+      "days_since_push": 18,
       "official_description": "The easiest way to use MiniMax H3. One compact workflow for T2V, I2V, first/last-frame, and reference video generation, with a unified multi-media input, powerful @ references, and inline dialogue blocks. Less wiring. More creative control.",
       "repo_license": "MIT",
       "data_source": "api",
@@ -9333,13 +9333,13 @@
         907,
         925,
         939,
-        939
+        941
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-11 00:42",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-taoliveaigc-taomate",
@@ -9371,14 +9371,14 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 46.9,
+      "heat": 46.8,
       "heat_source": "GitHub API",
-      "overall": 52.8,
+      "overall": 52.7,
       "momentum": 0.0,
       "growth_pct": -0.38,
       "stars": 519,
       "forks": 46,
-      "days_since_push": 82,
+      "days_since_push": 84,
       "official_description": "a real-time digital-human model for long-form audio-video generation",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -9393,7 +9393,7 @@
       "admitted_at": "2026-11-11 00:50",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-streameval-streameval",
@@ -9425,14 +9425,14 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 48.6,
+      "heat": 49.9,
       "heat_source": "GitHub API",
-      "overall": 53.6,
-      "momentum": 9.6,
-      "growth_pct": 0.48,
-      "stars": 624,
+      "overall": 54.1,
+      "momentum": 16.2,
+      "growth_pct": 0.81,
+      "stars": 626,
       "forks": 9,
-      "days_since_push": 35,
+      "days_since_push": 37,
       "official_description": "🔥 The first-ever interactive streaming video generation benchmark.",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -9441,13 +9441,13 @@
         621,
         622,
         622,
-        624
+        626
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-11 00:50",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-xmarre-comfyui-spectrum-minimax-h3",
@@ -9479,14 +9479,14 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 55.8,
+      "heat": 56.3,
       "heat_source": "GitHub API",
-      "overall": 56.8,
-      "momentum": 27.8,
-      "growth_pct": 1.39,
-      "stars": 729,
+      "overall": 57.0,
+      "momentum": 30.6,
+      "growth_pct": 1.53,
+      "stars": 730,
       "forks": 51,
-      "days_since_push": 12,
+      "days_since_push": 13,
       "official_description": "Training-free Spectrum acceleration for ComfyUI’s native MiniMax H3 audio-video model. Uses Chebyshev ridge feature forecasting to skip selected H3 transformer evaluations, with adaptive scheduling, sampler-aware support for Euler, ER-SDE, RES, SEEDS and SA-Solver, CPU/VRAM history storage, and fail-closed native fallbacks.",
       "repo_license": "GPL-3.0",
       "data_source": "api",
@@ -9495,13 +9495,13 @@
         719,
         727,
         729,
-        729
+        730
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-11 00:50",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-ukr8b3g-cmyk-comfyui-h3-continuum",
@@ -9540,7 +9540,7 @@
       "growth_pct": 6.62,
       "stars": 338,
       "forks": 33,
-      "days_since_push": 2,
+      "days_since_push": 3,
       "official_description": "Seamless long-form MiniMax H3 video generation for ComfyUI with native AV latent continuity, chunked sampling, session resume, and Spectrum/Sage/Sol compatibility.",
       "repo_license": "MIT",
       "data_source": "api",
@@ -9555,7 +9555,7 @@
       "admitted_at": "2026-11-11 00:50",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 68.3
+      "recency": 66.7
     },
     {
       "id": "auto-minimax-ai-minimax-h3-image",
@@ -9591,10 +9591,10 @@
       "heat_source": "GitHub API",
       "overall": 62.1,
       "momentum": 100.0,
-      "growth_pct": 31.79,
-      "stars": 485,
+      "growth_pct": 33.42,
+      "stars": 491,
       "forks": 27,
-      "days_since_push": 18,
+      "days_since_push": 19,
       "official_description": "MiniMax-H3-Image, an open-weight model for 16-megapixel image generation and editing.",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -9603,13 +9603,13 @@
         368,
         444,
         482,
-        485
+        491
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-13 14:59",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 71.7
+      "recency": 70.0
     },
     {
       "id": "auto-brave-plum-co-leonardo-ai-desktop",
@@ -9648,7 +9648,7 @@
       "growth_pct": -15.6,
       "stars": 303,
       "forks": 0,
-      "days_since_push": 13,
+      "days_since_push": 15,
       "official_description": "Leonardo AI 2026 desktop setup with text-to-image generation using fine-tuned models, canvas editor with inpainting and outpainting, plus real-time generation and image-to-motion for Windows 11",
       "repo_license": "MIT",
       "data_source": "api",
@@ -9663,7 +9663,7 @@
       "admitted_at": "2026-11-15 14:52",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 75.0
+      "recency": 73.3
     },
     {
       "id": "auto-beckettharriman-openfill",
@@ -9699,10 +9699,10 @@
       "heat_source": "GitHub API",
       "overall": 61.7,
       "momentum": 100.0,
-      "growth_pct": 15.58,
-      "stars": 371,
+      "growth_pct": 15.89,
+      "stars": 372,
       "forks": 24,
-      "days_since_push": 3,
+      "days_since_push": 4,
       "official_description": "Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, on your own GPU through ComfyUI.",
       "repo_license": "Apache-2.0",
       "data_source": "api",
@@ -9710,13 +9710,13 @@
       "spark": [
         321,
         367,
-        371
+        372
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-18 15:46",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 80.0
+      "recency": 78.3
     },
     {
       "id": "auto-abrahampaulj-nightmare-mobile",
@@ -9748,13 +9748,13 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 49.2,
+      "heat": 60.0,
       "heat_source": "GitHub API",
-      "overall": 53.8,
-      "momentum": 11.8,
-      "growth_pct": 0.59,
-      "stars": 339,
-      "forks": 31,
+      "overall": 58.7,
+      "momentum": 65.2,
+      "growth_pct": 3.26,
+      "stars": 348,
+      "forks": 32,
       "days_since_push": 0,
       "official_description": "On-device, ComfyUI-style node graph for image/video diffusion on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 & MOSS Image. Inpainting, outpainting, ControlNet, LoRA, IP-Adapter & LivePortrait. Fully offline, no server, no account.",
       "repo_license": "NOASSERTION",
@@ -9762,13 +9762,13 @@
       "link_state": "unknown",
       "spark": [
         337,
-        339
+        348
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-23 15:56",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 88.3
+      "recency": 86.7
     },
     {
       "id": "auto-aroralayla99-capcut-seedance-win",
@@ -9802,11 +9802,11 @@
       "heat": 59.3,
       "heat_source": "GitHub API",
       "overall": 58.4,
-      "momentum": 99.9,
+      "momentum": 99.7,
       "growth_pct": null,
       "stars": 427,
       "forks": 0,
-      "days_since_push": 8,
+      "days_since_push": 9,
       "official_description": "CapCut Seedance - AI video generation tool for text-to-video synthesis, image animation and motion effects on Windows 10/11",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -9819,7 +9819,7 @@
       "admitted_at": "2026-11-23 15:56",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 88.3
+      "recency": 86.7
     },
     {
       "id": "auto-cloudcode04-runway-ml-pro-win",
@@ -9850,14 +9850,14 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 59.3,
+      "heat": 59.2,
       "heat_source": "GitHub API",
-      "overall": 58.4,
-      "momentum": 99.9,
+      "overall": 58.3,
+      "momentum": 99.6,
       "growth_pct": null,
       "stars": 422,
       "forks": 0,
-      "days_since_push": 8,
+      "days_since_push": 10,
       "official_description": "Runway - AI video generation platform for text-to-video synthesis, image animation and motion brush editing on Windows 10/11",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -9870,7 +9870,7 @@
       "admitted_at": "2026-11-23 15:56",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 88.3
+      "recency": 86.7
     },
     {
       "id": "auto-jiefedorov81-runway-ml-pro-win",
@@ -9901,14 +9901,14 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 59.3,
+      "heat": 59.2,
       "heat_source": "GitHub API",
-      "overall": 58.4,
-      "momentum": 99.9,
+      "overall": 58.3,
+      "momentum": 99.6,
       "growth_pct": null,
       "stars": 421,
       "forks": 0,
-      "days_since_push": 8,
+      "days_since_push": 10,
       "official_description": "Runway - AI video generation platform for text-to-video synthesis, image animation and motion brush editing on Windows 10/11",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -9921,7 +9921,7 @@
       "admitted_at": "2026-11-23 15:56",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 88.3
+      "recency": 86.7
     },
     {
       "id": "auto-josephyoung28-capcut-seedance-win",
@@ -9952,14 +9952,14 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 59.2,
+      "heat": 59.1,
       "heat_source": "GitHub API",
       "overall": 58.3,
-      "momentum": 99.9,
+      "momentum": 99.6,
       "growth_pct": null,
       "stars": 412,
       "forks": 0,
-      "days_since_push": 8,
+      "days_since_push": 10,
       "official_description": "CapCut Seedance - AI video generation tool for text-to-video synthesis, image animation and motion effects on Windows 10/11",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -9972,7 +9972,7 @@
       "admitted_at": "2026-11-23 15:56",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 88.3
+      "recency": 86.7
     },
     {
       "id": "auto-fujc683-seedance-2-5-flash-camera-movements",
@@ -10006,11 +10006,11 @@
       "heat": 59.3,
       "heat_source": "GitHub API",
       "overall": 58.4,
-      "momentum": 99.2,
+      "momentum": 98.9,
       "growth_pct": null,
       "stars": 438,
       "forks": 0,
-      "days_since_push": 13,
+      "days_since_push": 15,
       "official_description": "12 camera moves for text-to-video, with copy-paste prompt phrases.",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -10023,7 +10023,7 @@
       "admitted_at": "2026-11-24 18:10",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 91.7
+      "recency": 88.3
     },
     {
       "id": "auto-rinste-turbo-mlx",
@@ -10055,27 +10055,27 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 50.2,
+      "heat": 56.3,
       "heat_source": "GitHub API",
-      "overall": 54.3,
-      "momentum": 18.2,
-      "growth_pct": 0.91,
-      "stars": 333,
-      "forks": 40,
-      "days_since_push": 26,
+      "overall": 57.0,
+      "momentum": 48.4,
+      "growth_pct": 2.42,
+      "stars": 338,
+      "forks": 42,
+      "days_since_push": 27,
       "official_description": "Local AI image & video generation for Apple Silicon: a native macOS app with an MLX Swift engine. FLUX.2 Klein, Z-Image Turbo, Qwen-Image 2512, Ming-Image and LTX-2.3 (video with sound). Sandboxed, no Python.",
       "repo_license": "MIT",
       "data_source": "api",
       "link_state": "unknown",
       "spark": [
         330,
-        333
+        338
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-26 16:41",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 93.3
+      "recency": 91.7
     },
     {
       "id": "auto-haticescott326-comfyui",
@@ -10113,7 +10113,7 @@
       "growth_pct": null,
       "stars": 308,
       "forks": 0,
-      "days_since_push": 4,
+      "days_since_push": 6,
       "official_description": "Comfyui for Windows 10/11. Builds node-based image generation workflows by wiring together diffusion models, LoRAs and control modules in a visual graph editor, then runs them locally to produce and refine artwork on your own GPU.",
       "repo_license": "NOASSERTION",
       "data_source": "api",
@@ -10126,7 +10126,7 @@
       "admitted_at": "2026-11-27 16:51",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 96.7
+      "recency": 93.3
     },
     {
       "id": "auto-lemomo-ai-lemo-animi",
@@ -10158,27 +10158,27 @@
         "efficiency": 3
       },
       "practical": 57.6,
-      "heat": 51.7,
+      "heat": 67.0,
       "heat_source": "GitHub API",
-      "overall": 54.9,
-      "momentum": 25.0,
-      "growth_pct": 1.25,
-      "stars": 324,
-      "forks": 33,
-      "days_since_push": 7,
+      "overall": 61.8,
+      "momentum": 100.0,
+      "growth_pct": 6.88,
+      "stars": 342,
+      "forks": 35,
+      "days_since_push": 8,
       "official_description": "Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code. 一句话，用 Codex 做一支定格动画短片。",
       "repo_license": "NOASSERTION",
       "data_source": "api",
       "link_state": "unknown",
       "spark": [
         320,
-        324
+        342
       ],
       "auto_admitted": true,
       "admitted_at": "2026-11-28 16:12",
       "review_status": "pending",
       "is_recent": true,
-      "recency": 96.7
+      "recency": 95.0
     }
   ],
   "disclaimer": "本榜单为资源导航与社区热度观察，不构成对任何产品的推荐或性能背书；闭源产品的热度为人工基线，开源项目的热度由 GitHub / Hugging Face 公开 API 每日自动更新；新资源经公开护栏自动收录并标注「待复核」，可能存在误收。评分含主观判断，欢迎通过 Issue / PR 复核或下架。"
