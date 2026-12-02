@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-02 00:20 (UTC+8)",
+  "generated": "2026-12-03 05:47 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 24,
+  "count": 25,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -885,6 +885,43 @@
       "source_stars": 305,
       "source_relevance": 59.7,
       "source_created": "2026-11-16"
+    },
+    {
+      "id": "auto-orlovchinedu-adobe-firefly",
+      "name": "adobe-firefly",
+      "alias": "自动收录 · 待复核",
+      "category": "image_model",
+      "type": "open",
+      "org": "orlovchinedu",
+      "desc": "Adobe Firefly: generative AI image creation tool for Windows 10/11, with text-to-image generation, generative fill, text effects and vector recoloring for marketing and social medi",
+      "links": {
+        "home": "https://github.com/orlovchinedu/adobe-firefly",
+        "github": "https://github.com/orlovchinedu/adobe-firefly"
+      },
+      "github": "orlovchinedu/adobe-firefly",
+      "license": "详见仓库",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Rust"
+      ],
+      "added": "2026-12-03",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 322,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-03 05:47",
+      "review_status": "pending",
+      "source_query": "\"image generation\" in:description stars:>300",
+      "source_stars": 322,
+      "source_relevance": 70.2,
+      "source_created": "2026-11-25"
     }
   ]
 }
