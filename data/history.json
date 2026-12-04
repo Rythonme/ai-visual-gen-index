@@ -10,19 +10,19 @@
       2872,
       2888,
       2909,
-      2914
+      2920
     ],
     "flux1": [
       26060,
       26076,
       26088,
-      26093
+      26094
     ],
     "qwen-image": [
       8479,
       8492,
       8506,
-      8513
+      8514
     ],
     "z-image": [
       12155,
@@ -34,7 +34,7 @@
       27340,
       27345,
       27350,
-      27350
+      27353
     ],
     "sd35": [
       1540,
@@ -46,7 +46,7 @@
       3300,
       3306,
       3311,
-      3313
+      3315
     ],
     "kolors": [
       4595,
@@ -58,7 +58,7 @@
       9831,
       9864,
       9918,
-      9953
+      9959
     ],
     "hidream": [
       2508,
@@ -88,7 +88,7 @@
       846,
       846,
       847,
-      849
+      851
     ],
     "janus-pro": [
       17768,
@@ -106,43 +106,43 @@
       18656,
       18817,
       19003,
-      19125
+      19159
     ],
     "wan21": [
       17436,
       17473,
       17517,
-      17550
+      17557
     ],
     "hunyuanvideo": [
       12771,
       12819,
       12841,
-      12867
+      12872
     ],
     "ltx-video": [
       11388,
       11458,
       11527,
-      11584
+      11598
     ],
     "ltx2": [
       10240,
       10340,
       10449,
-      10490
+      10504
     ],
     "cogvideox": [
       13206,
       13222,
       13235,
-      13246
+      13245
     ],
     "open-sora": [
       29934,
       29946,
       29959,
-      29978
+      29980
     ],
     "mochi1": [
       null,
@@ -160,19 +160,19 @@
       12292,
       12300,
       12306,
-      12307
+      12309
     ],
     "framepack": [
       17356,
       17380,
       17407,
-      17413
+      17417
     ],
     "diffsynth": [
       13368,
       13426,
       13449,
-      13461
+      13462
     ],
     "opens2v": [
       232,
@@ -184,13 +184,13 @@
       9453,
       9636,
       9798,
-      9839
+      9847
     ],
     "minimax-h3": [
       11893,
       12122,
       12316,
-      12427
+      12448
     ],
     "scail": [
       1068,
@@ -202,7 +202,7 @@
       6815,
       6825,
       6840,
-      6847
+      6849
     ],
     "midjourney": [
       null,
@@ -376,19 +376,19 @@
       146888,
       148025,
       149120,
-      149651
+      149826
     ],
     "diffusers": [
       34919,
       34963,
       34987,
-      34999
+      35011
     ],
     "a1111": [
       165317,
       165371,
       165407,
-      165417
+      165424
     ],
     "swarmui": [
       4935,
@@ -400,91 +400,91 @@
       29093,
       29140,
       29187,
-      29213
+      29228
     ],
     "fooocus": [
       53928,
       53968,
       53997,
-      54020
+      54026
     ],
     "ai-toolkit": [
       12631,
       12686,
       12736,
-      12760
+      12770
     ],
     "comfyui-manager": [
       16834,
       16906,
       16974,
-      17003
+      17008
     ],
     "comfyui-gguf": [
       4259,
       4285,
       4293,
-      4307
+      4310
     ],
     "moneyprinterturbo": [
       143641,
       145007,
       146325,
-      147280
+      147463
     ],
     "stability-matrix": [
       9029,
       9064,
       9096,
-      9108
+      9110
     ],
     "controlnet": [
       34157,
       34159,
       34162,
-      34161
+      34163
     ],
     "ip-adapter": [
       6716,
       6720,
       6721,
-      6722
+      6725
     ],
     "realesrgan": [
       37500,
       37606,
       37735,
-      37857
+      37891
     ],
     "gfpgan": [
       37701,
       37725,
       37735,
-      37733
+      37732
     ],
     "rembg": [
       25474,
       25617,
       25754,
-      25894
+      25935
     ],
     "sam": [
       55135,
       55171,
       55195,
-      55212
+      55218
     ],
     "instantid": [
       11995,
       11996,
       11991,
-      11991
+      11992
     ],
     "pulid": [
       3555,
       3555,
       3559,
-      3560
+      3561
     ],
     "hf-models": [
       null,
@@ -550,19 +550,19 @@
       2218,
       2262,
       2284,
-      2301
+      2308
     ],
     "auto-sandai-org-magi-2-preview": [
       657,
       659,
       898,
-      940
+      950
     ],
     "auto-alibabaresearch-sparkdiffusion": [
       693,
       759,
       822,
-      856
+      868
     ],
     "auto-amap-ml-dreamx-creator": [
       319,
@@ -574,25 +574,25 @@
       5912,
       6564,
       7185,
-      7522
+      7598
     ],
     "auto-nihui-qwenimage-ncnn-vulkan": [
       359,
       363,
       366,
-      371
+      372
     ],
     "auto-zylwithxy-hrdit": [
       317,
       169,
       227,
-      229
+      308
     ],
     "auto-nkxx188-comfyui-minimaxh3-easy": [
       907,
       925,
       939,
-      941
+      942
     ],
     "auto-taoliveaigc-taomate": [
       521,
@@ -622,7 +622,7 @@
       368,
       444,
       482,
-      492
+      493
     ],
     "auto-brave-plum-co-leonardo-ai-desktop": [
       359,
@@ -633,11 +633,11 @@
     "auto-beckettharriman-openfill": [
       321,
       367,
-      375
+      376
     ],
     "auto-abrahampaulj-nightmare-mobile": [
       337,
-      357
+      364
     ],
     "auto-aroralayla99-capcut-seedance-win": [
       427,
@@ -661,7 +661,7 @@
     ],
     "auto-rinste-turbo-mlx": [
       330,
-      344
+      349
     ],
     "auto-haticescott326-comfyui": [
       308,
@@ -669,10 +669,10 @@
     ],
     "auto-lemomo-ai-lemo-animi": [
       320,
-      358
+      376
     ],
     "auto-orlovchinedu-adobe-firefly": [
-      322
+      329
     ]
   },
   "rank": {
@@ -714,7 +714,7 @@
         7,
         6,
         6,
-        6
+        7
       ],
       "aa-video-arena": [],
       "midjourney": [
@@ -747,19 +747,19 @@
         12,
         12,
         12,
-        12
+        13
       ],
       "runway": [
         15,
         13,
         14,
-        14
+        15
       ],
       "vidu": [
         17,
         14,
         15,
-        15
+        16
       ],
       "comfy-examples": [],
       "firefly": [
@@ -784,20 +784,20 @@
         25,
         19,
         20,
-        21
+        22
       ],
       "replicate": [],
       "comfyui": [
         5,
         11,
         7,
-        7
+        6
       ],
       "bfl-playground": [
         28,
         23,
         24,
-        24
+        25
       ],
       "wan21": [
         14,
@@ -822,7 +822,7 @@
         16,
         20,
         17,
-        16
+        14
       ],
       "synthesia": [
         37,
@@ -864,7 +864,7 @@
         18,
         22,
         21,
-        22
+        21
       ],
       "fal": [],
       "luma": [
@@ -889,7 +889,7 @@
         13,
         16,
         13,
-        13
+        12
       ],
       "gfpgan": [
         51,
@@ -901,7 +901,7 @@
         34,
         39,
         40,
-        39
+        40
       ],
       "a1111": [
         22,
@@ -955,7 +955,7 @@
         54,
         44,
         45,
-        46
+        47
       ],
       "recraft": [
         55,
@@ -997,7 +997,7 @@
         68,
         71,
         70,
-        70
+        71
       ],
       "leonardo": [
         57,
@@ -1039,7 +1039,7 @@
         35,
         40,
         39,
-        40
+        39
       ],
       "hunyuanvideo": [
         47,
@@ -1051,13 +1051,13 @@
         41,
         37,
         27,
-        25
+        24
       ],
       "ltx-video": [
         48,
         53,
         48,
-        47
+        46
       ],
       "janus-pro": [
         69,
@@ -1123,25 +1123,25 @@
         72,
         75,
         80,
-        84
+        85
       ],
       "kandinsky5": [
         71,
         65,
         82,
-        82
+        83
       ],
       "bagel": [
         70,
         77,
         81,
-        83
+        84
       ],
       "glm-image": [
         74,
         76,
         73,
-        75
+        76
       ],
       "pixart": [
         89,
@@ -1153,7 +1153,7 @@
         76,
         79,
         83,
-        86
+        87
       ],
       "opens2v": [
         92,
@@ -1177,7 +1177,7 @@
         79,
         78,
         76,
-        72
+        70
       ],
       "auto-nkxx188-comfyui-minimaxh3-easy": [
         80,
@@ -1189,13 +1189,13 @@
         81,
         72,
         71,
-        71
+        72
       ],
       "auto-nihui-qwenimage-ncnn-vulkan": [
         88,
         87,
         96,
-        87
+        86
       ],
       "auto-sandai-org-magi-2-preview": [
         87,
@@ -1256,15 +1256,15 @@
       ],
       "auto-cloudcode04-runway-ml-pro-win": [
         85,
-        90
+        89
       ],
       "auto-jiefedorov81-runway-ml-pro-win": [
         86,
-        91
+        90
       ],
       "auto-josephyoung28-capcut-seedance-win": [
         88,
-        89
+        92
       ],
       "auto-abrahampaulj-nightmare-mobile": [
         93,
@@ -1272,11 +1272,11 @@
       ],
       "auto-fujc683-seedance-2-5-flash-camera-movements": [
         87,
-        92
+        91
       ],
       "auto-rinste-turbo-mlx": [
         94,
-        85
+        82
       ],
       "auto-haticescott326-comfyui": [
         90,
@@ -1284,7 +1284,7 @@
       ],
       "auto-lemomo-ai-lemo-animi": [
         92,
-        76
+        75
       ],
       "auto-orlovchinedu-adobe-firefly": [
         94
@@ -1345,7 +1345,7 @@
         9,
         9,
         9,
-        9
+        10
       ],
       "modelscope": [],
       "seedream": [
@@ -1443,13 +1443,13 @@
         31,
         27,
         29,
-        29
+        31
       ],
       "recraft": [
         32,
         28,
         30,
-        30
+        32
       ],
       "leonardo": [
         43,
@@ -1485,7 +1485,7 @@
         55,
         43,
         46,
-        48
+        49
       ],
       "sam": [
         63,
@@ -1503,13 +1503,13 @@
         41,
         51,
         56,
-        58
+        59
       ],
       "moneyprinterturbo": [
         10,
         17,
         12,
-        10
+        9
       ],
       "gfpgan": [
         65,
@@ -1521,7 +1521,7 @@
         69,
         76,
         86,
-        87
+        88
       ],
       "realesrgan": [
         67,
@@ -1539,7 +1539,7 @@
         42,
         52,
         57,
-        59
+        60
       ],
       "flux1": [
         56,
@@ -1551,25 +1551,25 @@
         33,
         41,
         34,
-        32
+        29
       ],
       "rembg": [
         26,
         37,
         32,
-        31
+        30
       ],
       "wan21": [
         50,
         55,
         59,
-        61
+        62
       ],
       "sdxl": [
         52,
         56,
         60,
-        63
+        64
       ],
       "framepack": [
         57,
@@ -1599,7 +1599,7 @@
         30,
         40,
         41,
-        40
+        41
       ],
       "cogvideox": [
         60,
@@ -1617,7 +1617,7 @@
         38,
         48,
         51,
-        51
+        50
       ],
       "z-image": [
         54,
@@ -1629,13 +1629,13 @@
         23,
         39,
         40,
-        41
+        42
       ],
       "ltx-video": [
         37,
         47,
         43,
-        42
+        40
       ],
       "sana": [
         44,
@@ -1665,7 +1665,7 @@
         45,
         50,
         54,
-        56
+        54
       ],
       "janus-pro": [
         72,
@@ -1677,7 +1677,7 @@
         53,
         57,
         61,
-        64
+        66
       ],
       "pulid": [
         82,
@@ -1701,7 +1701,7 @@
         47,
         54,
         58,
-        60
+        61
       ],
       "comfyui-gguf": [
         66,
@@ -1731,7 +1731,7 @@
         64,
         71,
         71,
-        74
+        72
       ],
       "hidream": [
         86,
@@ -1761,7 +1761,7 @@
         73,
         60,
         88,
-        88
+        87
       ],
       "glm-image": [
         78,
@@ -1791,31 +1791,31 @@
         61,
         53,
         50,
-        44
+        43
       ],
       "auto-nkxx188-comfyui-minimaxh3-easy": [
         68,
         58,
         55,
-        57
+        58
       ],
       "auto-alibabaresearch-sparkdiffusion": [
         70,
         38,
         42,
-        43
+        44
       ],
       "auto-nihui-qwenimage-ncnn-vulkan": [
         80,
         77,
         83,
-        66
+        63
       ],
       "auto-sandai-org-magi-2-preview": [
         81,
         83,
         47,
-        49
+        48
       ],
       "auto-amap-ml-dreamx-creator": [
         87,
@@ -1845,13 +1845,13 @@
         79,
         61,
         52,
-        54
+        55
       ],
       "auto-minimax-ai-minimax-h3-image": [
         77,
         46,
         48,
-        50
+        51
       ],
       "auto-brave-plum-co-leonardo-ai-desktop": [
         74,
@@ -1862,7 +1862,7 @@
       "auto-beckettharriman-openfill": [
         67,
         53,
-        55
+        56
       ],
       "auto-aroralayla99-capcut-seedance-win": [
         62,
@@ -1890,18 +1890,18 @@
       ],
       "auto-rinste-turbo-mlx": [
         76,
-        62
+        57
       ],
       "auto-haticescott326-comfyui": [
         68,
-        73
+        74
       ],
       "auto-lemomo-ai-lemo-animi": [
         74,
         52
       ],
       "auto-orlovchinedu-adobe-firefly": [
-        72
+        73
       ]
     },
     "practical": {
@@ -2405,7 +2405,7 @@
         81,
         83,
         84,
-        82
+        81
       ],
       "auto-nkxx188-comfyui-minimaxh3-easy": [
         82,
@@ -2417,7 +2417,7 @@
         83,
         81,
         81,
-        81
+        82
       ],
       "auto-nihui-qwenimage-ncnn-vulkan": [
         90,
@@ -2484,15 +2484,15 @@
       ],
       "auto-cloudcode04-runway-ml-pro-win": [
         89,
-        94
+        93
       ],
       "auto-jiefedorov81-runway-ml-pro-win": [
         90,
-        95
+        94
       ],
       "auto-josephyoung28-capcut-seedance-win": [
         92,
-        93
+        96
       ],
       "auto-abrahampaulj-nightmare-mobile": [
         95,
@@ -2500,7 +2500,7 @@
       ],
       "auto-fujc683-seedance-2-5-flash-camera-movements": [
         91,
-        96
+        95
       ],
       "auto-rinste-turbo-mlx": [
         96,
@@ -2564,7 +2564,7 @@
         26,
         17,
         23,
-        23
+        22
       ],
       "synthesia": [],
       "ideogram": [],
@@ -2572,7 +2572,7 @@
         44,
         37,
         43,
-        43
+        46
       ],
       "controlnet": [
         55,
@@ -2591,7 +2591,7 @@
         3,
         26,
         32,
-        35
+        36
       ],
       "fal": [],
       "luma": [],
@@ -2611,7 +2611,7 @@
         2,
         16,
         22,
-        22
+        23
       ],
       "gfpgan": [
         57,
@@ -2623,7 +2623,7 @@
         43,
         40,
         46,
-        45
+        47
       ],
       "a1111": [
         42,
@@ -2635,7 +2635,7 @@
         58,
         33,
         36,
-        36
+        35
       ],
       "diffusers": [
         4,
@@ -2698,7 +2698,7 @@
         50,
         51,
         57,
-        60
+        61
       ],
       "ip-adapter": [
         62,
@@ -2717,20 +2717,20 @@
         61,
         49,
         59,
-        61
+        60
       ],
       "svd": [],
       "wanwrapper": [
         8,
         41,
         42,
-        42
+        43
       ],
       "pulid": [
         51,
         12,
         58,
-        59
+        56
       ],
       "invokeai": [
         7,
@@ -2748,7 +2748,7 @@
         21,
         11,
         17,
-        16
+        17
       ],
       "ltx-video": [
         19,
@@ -2766,20 +2766,20 @@
         10,
         31,
         30,
-        32
+        31
       ],
       "flux2": [
         40,
         24,
         27,
-        29
+        28
       ],
       "mochi1": [],
       "sd35": [
         54,
         35,
         47,
-        47
+        48
       ],
       "ltx2": [
         11,
@@ -2791,7 +2791,7 @@
         38,
         54,
         62,
-        57
+        59
       ],
       "ai-toolkit": [
         12,
@@ -2809,7 +2809,7 @@
         52,
         56,
         55,
-        56
+        57
       ],
       "longcat-image": [
         35,
@@ -2821,7 +2821,7 @@
         31,
         5,
         54,
-        49
+        42
       ],
       "bagel": [
         37,
@@ -2845,19 +2845,19 @@
         33,
         38,
         44,
-        46
+        45
       ],
       "opens2v": [
         34,
         6,
         31,
-        31
+        32
       ],
       "scail": [
         36,
         34,
         49,
-        48
+        49
       ],
       "auto-nihui-qwenimage-ncnn-vulkan": [
         20,
@@ -2869,7 +2869,7 @@
         13,
         9,
         18,
-        19
+        20
       ],
       "auto-alibabaresearch-sparkdiffusion": [
         22,
@@ -2881,7 +2881,7 @@
         24,
         8,
         19,
-        20
+        19
       ],
       "auto-wide-trace-open-higgsfield": [
         27,
@@ -2911,7 +2911,7 @@
         14,
         13,
         26,
-        28
+        29
       ],
       "auto-ukr8b3g-cmyk-comfyui-h3-continuum": [
         18,
@@ -2944,7 +2944,7 @@
       ],
       "auto-aroralayla99-capcut-seedance-win": [
         7,
-        11
+        12
       ],
       "auto-cloudcode04-runway-ml-pro-win": [
         8,
@@ -2956,7 +2956,7 @@
       ],
       "auto-josephyoung28-capcut-seedance-win": [
         10,
-        12
+        15
       ],
       "auto-abrahampaulj-nightmare-mobile": [
         13,
@@ -2964,22 +2964,22 @@
       ],
       "auto-fujc683-seedance-2-5-flash-camera-movements": [
         14,
-        15
+        16
       ],
       "auto-rinste-turbo-mlx": [
         15,
-        17
+        9
       ],
       "auto-haticescott326-comfyui": [
         11,
-        10
+        11
       ],
       "auto-lemomo-ai-lemo-animi": [
         12,
         5
       ],
       "auto-orlovchinedu-adobe-firefly": [
-        9
+        10
       ]
     },
     "open_source": {
@@ -3077,7 +3077,7 @@
         14,
         15,
         16,
-        15
+        16
       ],
       "framepack": [
         19,
@@ -3119,7 +3119,7 @@
         15,
         16,
         15,
-        16
+        15
       ],
       "instantid": [
         35,
@@ -3167,7 +3167,7 @@
         40,
         43,
         42,
-        42
+        43
       ],
       "hunyuanvideo": [
         23,
@@ -3245,7 +3245,7 @@
         42,
         49,
         53,
-        55
+        56
       ],
       "hidream": [
         49,
@@ -3257,13 +3257,13 @@
         44,
         47,
         52,
-        56
+        57
       ],
       "glm-image": [
         46,
         48,
         45,
-        47
+        48
       ],
       "pixart": [
         61,
@@ -3275,13 +3275,13 @@
         43,
         37,
         54,
-        54
+        55
       ],
       "hunyuan-image": [
         48,
         51,
         55,
-        58
+        59
       ],
       "scail": [
         63,
@@ -3305,7 +3305,7 @@
         51,
         50,
         48,
-        44
+        42
       ],
       "auto-nkxx188-comfyui-minimaxh3-easy": [
         52,
@@ -3317,13 +3317,13 @@
         53,
         44,
         43,
-        43
+        44
       ],
       "auto-nihui-qwenimage-ncnn-vulkan": [
         60,
         59,
         68,
-        59
+        58
       ],
       "auto-sandai-org-magi-2-preview": [
         59,
@@ -3384,15 +3384,15 @@
       ],
       "auto-cloudcode04-runway-ml-pro-win": [
         57,
-        62
+        61
       ],
       "auto-jiefedorov81-runway-ml-pro-win": [
         58,
-        63
+        62
       ],
       "auto-josephyoung28-capcut-seedance-win": [
         60,
-        61
+        64
       ],
       "auto-abrahampaulj-nightmare-mobile": [
         65,
@@ -3400,11 +3400,11 @@
       ],
       "auto-fujc683-seedance-2-5-flash-camera-movements": [
         59,
-        64
+        63
       ],
       "auto-rinste-turbo-mlx": [
         66,
-        57
+        54
       ],
       "auto-haticescott326-comfyui": [
         62,
@@ -3412,14 +3412,14 @@
       ],
       "auto-lemomo-ai-lemo-animi": [
         64,
-        48
+        47
       ],
       "auto-orlovchinedu-adobe-firefly": [
         66
       ]
     }
   },
-  "updated": "2026-12-03 05:49 (UTC+8)",
+  "updated": "2026-12-04 09:17 (UTC+8)",
   "prev_ids": [
     "flux2",
     "flux1",
@@ -3538,27 +3538,27 @@
     "auto-orlovchinedu-adobe-firefly"
   ],
   "prev_overall": {
-    "flux2": 66.4,
+    "flux2": 66.8,
     "flux1": 69.2,
     "qwen-image": 74.3,
     "z-image": 77.3,
     "sdxl": 74.0,
-    "sd35": 57.5,
-    "hunyuan-image": 58.7,
+    "sd35": 57.4,
+    "hunyuan-image": 58.8,
     "kolors": 65.3,
-    "sana": 69.8,
+    "sana": 69.9,
     "hidream": 57.9,
     "glm-image": 61.9,
     "longcat-image": 60.8,
-    "bagel": 61.1,
-    "kandinsky5": 61.2,
+    "bagel": 61.0,
+    "kandinsky5": 61.6,
     "janus-pro": 61.8,
     "pixart": 52.2,
-    "wan22": 84.4,
-    "wan21": 81.2,
-    "hunyuanvideo": 71.5,
-    "ltx-video": 72.9,
-    "ltx2": 70.9,
+    "wan22": 84.8,
+    "wan21": 81.3,
+    "hunyuanvideo": 71.6,
+    "ltx-video": 73.1,
+    "ltx2": 71.2,
     "cogvideox": 71.4,
     "open-sora": 63.9,
     "mochi1": 64.9,
@@ -3567,8 +3567,8 @@
     "framepack": 71.8,
     "diffsynth": 76.2,
     "opens2v": 53.1,
-    "longcat-video": 75.2,
-    "minimax-h3": 80.2,
+    "longcat-video": 75.4,
+    "minimax-h3": 80.5,
     "scail": 51.7,
     "wanwrapper": 73.5,
     "midjourney": 87.6,
@@ -3599,25 +3599,25 @@
     "firefly-video": 72.9,
     "heygen": 81.6,
     "synthesia": 78.0,
-    "comfyui": 88.5,
-    "diffusers": 78.5,
+    "comfyui": 88.7,
+    "diffusers": 78.6,
     "a1111": 78.0,
     "swarmui": 73.4,
-    "invokeai": 74.2,
+    "invokeai": 74.3,
     "fooocus": 77.0,
-    "ai-toolkit": 68.2,
-    "comfyui-manager": 81.5,
-    "comfyui-gguf": 73.1,
-    "moneyprinterturbo": 86.2,
+    "ai-toolkit": 68.4,
+    "comfyui-manager": 81.6,
+    "comfyui-gguf": 73.2,
+    "moneyprinterturbo": 86.5,
     "stability-matrix": 76.7,
     "controlnet": 71.2,
-    "ip-adapter": 63.6,
-    "realesrgan": 70.9,
+    "ip-adapter": 63.7,
+    "realesrgan": 71.0,
     "gfpgan": 69.5,
-    "rembg": 82.1,
-    "sam": 70.0,
+    "rembg": 82.3,
+    "sam": 70.1,
     "instantid": 64.9,
-    "pulid": 64.4,
+    "pulid": 64.5,
     "hf-models": 96.5,
     "civitai": 92.7,
     "modelscope": 90.2,
@@ -3628,66 +3628,66 @@
     "comfy-examples": 84.1,
     "replicate": 81.6,
     "fal": 76.2,
-    "auto-qwenlm-qwen-image-2-1": 63.2,
+    "auto-qwenlm-qwen-image-2-1": 63.8,
     "auto-sandai-org-magi-2-preview": 62.3,
     "auto-alibabaresearch-sparkdiffusion": 63.6,
     "auto-amap-ml-dreamx-creator": 52.9,
     "auto-wide-trace-open-higgsfield": 68.6,
-    "auto-nihui-qwenimage-ncnn-vulkan": 58.4,
-    "auto-zylwithxy-hrdit": 49.7,
-    "auto-nkxx188-comfyui-minimaxh3-easy": 61.5,
+    "auto-nihui-qwenimage-ncnn-vulkan": 59.0,
+    "auto-zylwithxy-hrdit": 50.2,
+    "auto-nkxx188-comfyui-minimaxh3-easy": 61.7,
     "auto-taoliveaigc-taomate": 52.7,
     "auto-streameval-streameval": 54.7,
     "auto-xmarre-comfyui-spectrum-minimax-h3": 57.0,
     "auto-ukr8b3g-cmyk-comfyui-h3-continuum": 61.8,
     "auto-minimax-ai-minimax-h3-image": 62.1,
-    "auto-brave-plum-co-leonardo-ai-desktop": 53.1,
+    "auto-brave-plum-co-leonardo-ai-desktop": 53.0,
     "auto-beckettharriman-openfill": 61.8,
     "auto-abrahampaulj-nightmare-mobile": 61.9,
     "auto-aroralayla99-capcut-seedance-win": 58.3,
     "auto-cloudcode04-runway-ml-pro-win": 58.3,
     "auto-jiefedorov81-runway-ml-pro-win": 58.3,
-    "auto-josephyoung28-capcut-seedance-win": 58.3,
+    "auto-josephyoung28-capcut-seedance-win": 58.2,
     "auto-fujc683-seedance-2-5-flash-camera-movements": 58.3,
-    "auto-rinste-turbo-mlx": 60.3,
+    "auto-rinste-turbo-mlx": 61.7,
     "auto-haticescott326-comfyui": 57.7,
-    "auto-lemomo-ai-lemo-animi": 61.9,
+    "auto-lemomo-ai-lemo-animi": 62.0,
     "auto-orlovchinedu-adobe-firefly": 57.8
   },
   "prev_stars": {
-    "flux2": 2914,
-    "flux1": 26093,
-    "qwen-image": 8513,
+    "flux2": 2920,
+    "flux1": 26094,
+    "qwen-image": 8514,
     "z-image": 12205,
-    "sdxl": 27350,
+    "sdxl": 27353,
     "sd35": 1546,
-    "hunyuan-image": 3313,
+    "hunyuan-image": 3315,
     "kolors": 4592,
-    "sana": 9953,
+    "sana": 9959,
     "hidream": 2512,
     "glm-image": 1095,
     "longcat-image": 733,
     "bagel": 6232,
-    "kandinsky5": 849,
+    "kandinsky5": 851,
     "janus-pro": 17774,
     "pixart": 3319,
-    "wan22": 19125,
-    "wan21": 17550,
-    "hunyuanvideo": 12867,
-    "ltx-video": 11584,
-    "ltx2": 10490,
-    "cogvideox": 13246,
-    "open-sora": 29978,
+    "wan22": 19159,
+    "wan21": 17557,
+    "hunyuanvideo": 12872,
+    "ltx-video": 11598,
+    "ltx2": 10504,
+    "cogvideox": 13245,
+    "open-sora": 29980,
     "mochi1": 0,
     "svd": 0,
-    "animatediff": 12307,
-    "framepack": 17413,
-    "diffsynth": 13461,
+    "animatediff": 12309,
+    "framepack": 17417,
+    "diffsynth": 13462,
     "opens2v": 235,
-    "longcat-video": 9839,
-    "minimax-h3": 12427,
+    "longcat-video": 9847,
+    "minimax-h3": 12448,
     "scail": 1072,
-    "wanwrapper": 6847,
+    "wanwrapper": 6849,
     "midjourney": 0,
     "gpt-image": 0,
     "gemini-image": 0,
@@ -3716,25 +3716,25 @@
     "firefly-video": 0,
     "heygen": 0,
     "synthesia": 0,
-    "comfyui": 149651,
-    "diffusers": 34999,
-    "a1111": 165417,
+    "comfyui": 149826,
+    "diffusers": 35011,
+    "a1111": 165424,
     "swarmui": 4937,
-    "invokeai": 29213,
-    "fooocus": 54020,
-    "ai-toolkit": 12760,
-    "comfyui-manager": 17003,
-    "comfyui-gguf": 4307,
-    "moneyprinterturbo": 147280,
-    "stability-matrix": 9108,
-    "controlnet": 34161,
-    "ip-adapter": 6722,
-    "realesrgan": 37857,
-    "gfpgan": 37733,
-    "rembg": 25894,
-    "sam": 55212,
-    "instantid": 11991,
-    "pulid": 3560,
+    "invokeai": 29228,
+    "fooocus": 54026,
+    "ai-toolkit": 12770,
+    "comfyui-manager": 17008,
+    "comfyui-gguf": 4310,
+    "moneyprinterturbo": 147463,
+    "stability-matrix": 9110,
+    "controlnet": 34163,
+    "ip-adapter": 6725,
+    "realesrgan": 37891,
+    "gfpgan": 37732,
+    "rembg": 25935,
+    "sam": 55218,
+    "instantid": 11992,
+    "pulid": 3561,
     "hf-models": 0,
     "civitai": 0,
     "modelscope": 0,
@@ -3745,30 +3745,30 @@
     "comfy-examples": 0,
     "replicate": 0,
     "fal": 0,
-    "auto-qwenlm-qwen-image-2-1": 2301,
-    "auto-sandai-org-magi-2-preview": 940,
-    "auto-alibabaresearch-sparkdiffusion": 856,
+    "auto-qwenlm-qwen-image-2-1": 2308,
+    "auto-sandai-org-magi-2-preview": 950,
+    "auto-alibabaresearch-sparkdiffusion": 868,
     "auto-amap-ml-dreamx-creator": 322,
-    "auto-wide-trace-open-higgsfield": 7522,
-    "auto-nihui-qwenimage-ncnn-vulkan": 371,
-    "auto-zylwithxy-hrdit": 229,
-    "auto-nkxx188-comfyui-minimaxh3-easy": 941,
+    "auto-wide-trace-open-higgsfield": 7598,
+    "auto-nihui-qwenimage-ncnn-vulkan": 372,
+    "auto-zylwithxy-hrdit": 308,
+    "auto-nkxx188-comfyui-minimaxh3-easy": 942,
     "auto-taoliveaigc-taomate": 519,
     "auto-streameval-streameval": 628,
     "auto-xmarre-comfyui-spectrum-minimax-h3": 730,
     "auto-ukr8b3g-cmyk-comfyui-h3-continuum": 338,
-    "auto-minimax-ai-minimax-h3-image": 492,
+    "auto-minimax-ai-minimax-h3-image": 493,
     "auto-brave-plum-co-leonardo-ai-desktop": 303,
-    "auto-beckettharriman-openfill": 375,
-    "auto-abrahampaulj-nightmare-mobile": 357,
+    "auto-beckettharriman-openfill": 376,
+    "auto-abrahampaulj-nightmare-mobile": 364,
     "auto-aroralayla99-capcut-seedance-win": 427,
     "auto-cloudcode04-runway-ml-pro-win": 422,
     "auto-jiefedorov81-runway-ml-pro-win": 421,
     "auto-josephyoung28-capcut-seedance-win": 412,
     "auto-fujc683-seedance-2-5-flash-camera-movements": 438,
-    "auto-rinste-turbo-mlx": 344,
+    "auto-rinste-turbo-mlx": 349,
     "auto-haticescott326-comfyui": 308,
-    "auto-lemomo-ai-lemo-animi": 358,
-    "auto-orlovchinedu-adobe-firefly": 322
+    "auto-lemomo-ai-lemo-animi": 376,
+    "auto-orlovchinedu-adobe-firefly": 329
   }
 }
