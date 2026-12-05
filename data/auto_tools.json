@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04 09:16 (UTC+8)",
+  "generated": "2026-12-05 16:09 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 25,
+  "count": 26,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -922,6 +922,43 @@
       "source_stars": 322,
       "source_relevance": 70.2,
       "source_created": "2026-11-25"
+    },
+    {
+      "id": "auto-steller-chen-videorsi-code",
+      "name": "VideoRSI-code",
+      "alias": "自动收录 · 待复核",
+      "category": "video_model",
+      "type": "open",
+      "org": "Steller-Chen",
+      "desc": "Code for VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+      "links": {
+        "home": "https://github.com/Steller-Chen/VideoRSI-code",
+        "github": "https://github.com/Steller-Chen/VideoRSI-code"
+      },
+      "github": "Steller-Chen/VideoRSI-code",
+      "license": "Apache-2.0",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Python"
+      ],
+      "added": "2026-12-05",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 302,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-05 16:09",
+      "review_status": "pending",
+      "source_query": "\"video generation\" in:description stars:>300",
+      "source_stars": 302,
+      "source_relevance": 67.6,
+      "source_created": "2026-11-30"
     }
   ]
 }
