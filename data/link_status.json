@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05 16:09 (UTC+8)",
+  "checked_at": "2026-12-06 15:55 (UTC+8)",
   "method": "HEAD 优先，405/403 回退 GET；超时与反爬记为 unknown 而非失效",
   "links": {
     "https://ai.google.dev/gemini-api/docs/image-generation": "ok",
@@ -112,7 +112,7 @@
     "https://huggingface.co/docs/diffusers/": "ok",
     "https://huggingface.co/docs/diffusers/index": "ok",
     "https://huggingface.co/facebook/sam-vit-huge": "ok",
-    "https://huggingface.co/genmo/mochi-1-preview": "ok",
+    "https://huggingface.co/genmo/mochi-1-preview": "unknown",
     "https://huggingface.co/guoyww/animatediff": "ok",
     "https://huggingface.co/h94/IP-Adapter": "ok",
     "https://huggingface.co/kandinskylab": "ok",
@@ -176,9 +176,9 @@
     "https://x.ai/": "ok"
   },
   "summary": {
-    "ok": 164,
+    "ok": 163,
     "fail": 0,
-    "unknown": 8
+    "unknown": 9
   },
   "failed": []
 }
