@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-06 15:54 (UTC+8)",
+  "generated": "2026-12-07 16:41 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 26,
+  "count": 27,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -959,6 +959,43 @@
       "source_stars": 302,
       "source_relevance": 67.6,
       "source_created": "2026-11-30"
+    },
+    {
+      "id": "auto-hokindeng-omni-reason",
+      "name": "omni-reason",
+      "alias": "自动收录 · 待复核",
+      "category": "video_model",
+      "type": "open",
+      "org": "hokindeng",
+      "desc": "Omni-Reason: one video model, 300+ computer vision tasks",
+      "links": {
+        "home": "https://github.com/hokindeng/omni-reason",
+        "github": "https://github.com/hokindeng/omni-reason"
+      },
+      "github": "hokindeng/omni-reason",
+      "license": "Apache-2.0",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Python"
+      ],
+      "added": "2026-12-07",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 362,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-07 16:41",
+      "review_status": "pending",
+      "source_query": "\"video model\" in:name,description stars:>200",
+      "source_stars": 362,
+      "source_relevance": 69.2,
+      "source_created": "2026-11-25"
     }
   ]
 }
