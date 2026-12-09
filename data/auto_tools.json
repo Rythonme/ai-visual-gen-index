@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08 19:03 (UTC+8)",
+  "generated": "2026-12-09 19:46 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 27,
+  "count": 28,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -996,6 +996,43 @@
       "source_stars": 362,
       "source_relevance": 69.2,
       "source_created": "2026-11-25"
+    },
+    {
+      "id": "auto-tencent-hunyuan-movieroll",
+      "name": "MovieRoll",
+      "alias": "自动收录 · 待复核",
+      "category": "video_model",
+      "type": "open",
+      "org": "Tencent-Hunyuan",
+      "desc": "MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V & I2V)",
+      "links": {
+        "home": "https://github.com/Tencent-Hunyuan/MovieRoll",
+        "github": "https://github.com/Tencent-Hunyuan/MovieRoll"
+      },
+      "github": "Tencent-Hunyuan/MovieRoll",
+      "license": "详见仓库",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Python"
+      ],
+      "added": "2026-12-09",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 695,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-09 19:46",
+      "review_status": "pending",
+      "source_query": "\"video generation\" in:description stars:>300",
+      "source_stars": 695,
+      "source_relevance": 131.9,
+      "source_created": "2026-11-11"
     }
   ]
 }
