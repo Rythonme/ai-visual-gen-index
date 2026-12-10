@@ -1,44 +1,44 @@
 # 新资源自动收录报告
 
-生成时间：2026-12-09 19:46 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-11）
+生成时间：2026-12-10 22:39 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-12）
 
-本轮命中 **38** 个仓库：**自动收录 1 个**、护栏拒绝 23 个、已在榜 14 个；自动收录层目前共 **28** 条。
+本轮命中 **37** 个仓库：**自动收录 0 个**、护栏拒绝 23 个、已在榜 14 个；自动收录层目前共 **28** 条。
 
 > 符合护栏的候选已由 `scripts/discover.py` 自动写入 `data/auto_tools.json` 并进入榜单，带「自动收录 · 待复核」标记。**人工清单 `data/tools.json` 不会被脚本改写**。维护者可把优质条目转正（移入 tools.json）或删掉下架，方法见 CONTRIBUTING.md。
 
-## 本轮自动收录（1）
+## 本轮自动收录（0）
 
 | # | 仓库 | Stars | 推断分类 | 收录时间 | 链接 |
 |---|---|---|---|---|---|
-| 1 | Tencent-Hunyuan/MovieRoll | 695 | video_model | 2026-12-09 19:46 | [GitHub](https://github.com/Tencent-Hunyuan/MovieRoll) |
+| — | 本轮无符合条件的新仓库 | — | — | — | — |
 
 ## 被护栏拒绝（23）
 
 | 仓库 | Stars | 拒绝原因 |
 |---|---|---|
-| czg86389-hub/muse2api | 2,046 | 命中排除词「逆向」 |
-| lemomo-ai/lemo-opuscar | 27,334 | 命中排除词「claude code」 |
+| czg86389-hub/muse2api | 2,082 | 命中排除词「逆向」 |
+| lemomo-ai/lemo-opuscar | 27,741 | 命中排除词「claude code」 |
 | LynnReal-AI/LynnReal-Omni | 297 | Stars 297 低于阈值 300 |
-| Rimagination/h3lite | 540 | 命中排除词「codex skill」 |
-| Noniv/abyssal-garden | 3,256 | 未命中生图 / 生视频关键词 |
-| phil-haderer/pxc | 265 | Stars 265 低于阈值 300 |
-| code-video-model/CodeVideoModel | 798 | 简介过短（30 < 45 字），信息不足 |
-| dickpy/dsh-imagegen | 224 | Stars 224 低于阈值 300 |
-| masonmosen/muse-video-prompt-skill | 696 | 命中排除词「skill for」 |
-| nihui/h3image-ncnn-vulkan | 218 | Stars 218 低于阈值 300 |
-| iamyoki/qwen-image-2.1-skill | 217 | Stars 217 低于阈值 300 |
-| blendi-remade/prompt2rig | 637 | 命中排除词「rigged」 |
-| cloveric/claude-drawing-skill | 609 | 命中排除词「skill for」 |
-| qianshuixia/shrimpreel | 491 | 命中排除词「saas」 |
+| Rimagination/h3lite | 541 | 命中排除词「codex skill」 |
+| Noniv/abyssal-garden | 3,275 | 未命中生图 / 生视频关键词 |
+| phil-haderer/pxc | 273 | Stars 273 低于阈值 300 |
+| code-video-model/CodeVideoModel | 800 | 简介过短（30 < 45 字），信息不足 |
+| masonmosen/muse-video-prompt-skill | 736 | 命中排除词「skill for」 |
+| dickpy/dsh-imagegen | 225 | Stars 225 低于阈值 300 |
+| iamyoki/qwen-image-2.1-skill | 218 | Stars 218 低于阈值 300 |
+| nihui/h3image-ncnn-vulkan | 217 | Stars 217 低于阈值 300 |
+| blendi-remade/prompt2rig | 638 | 命中排除词「rigged」 |
+| cloveric/claude-drawing-skill | 620 | 命中排除词「skill for」 |
+| qianshuixia/shrimpreel | 490 | 命中排除词「saas」 |
 | apiframe-ai/seedance-2.0-api | 229 | Stars 229 低于阈值 300 |
-| blixvip/html-anime | 277 | Stars 277 低于阈值 300 |
-| patch-gg/trompe | 256 | Stars 256 低于阈值 300 |
+| blixvip/html-anime | 279 | Stars 279 低于阈值 300 |
+| patch-gg/trompe | 257 | Stars 257 低于阈值 300 |
 | NiluK/worldmodels101 | 210 | Stars 210 低于阈值 300 |
 | silverdugongenhance/PromptReel | 208 | Stars 208 低于阈值 300 |
 | fujc683/cheap-video-api | 434 | 命中排除词「-api」 |
 | fujc683/seedance-2-5-flash-api | 432 | 命中排除词「-api」 |
-| kanaworksai-hue/effekseer-vfx-skill | 224 | Stars 224 低于阈值 300 |
-| dayuwang401/VidRouteBench | 297 | Stars 297 低于阈值 300 |
+| kanaworksai-hue/effekseer-vfx-skill | 227 | Stars 227 低于阈值 300 |
+| dayuwang401/VidRouteBench | 296 | Stars 296 低于阈值 300 |
 
 ## 自动收录层当前条目
 
