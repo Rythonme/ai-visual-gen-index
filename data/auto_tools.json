@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10 22:39 (UTC+8)",
+  "generated": "2026-12-11 23:29 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 28,
+  "count": 29,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -1033,6 +1033,43 @@
       "source_stars": 695,
       "source_relevance": 131.9,
       "source_created": "2026-11-11"
+    },
+    {
+      "id": "auto-lynnreal-ai-lynnreal-omni",
+      "name": "LynnReal-Omni",
+      "alias": "自动收录 · 待复核",
+      "category": "edit",
+      "type": "open",
+      "org": "LynnReal-AI",
+      "desc": "LynnReal-Omni brings text-to-video, image-to-video, human- and hand-pose guided generation, structural control, omni-reference generation, style transfer, video editing, degraded-v",
+      "links": {
+        "home": "https://github.com/LynnReal-AI/LynnReal-Omni",
+        "github": "https://github.com/LynnReal-AI/LynnReal-Omni"
+      },
+      "github": "LynnReal-AI/LynnReal-Omni",
+      "license": "详见仓库",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Python"
+      ],
+      "added": "2026-12-11",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 300,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-11 23:29",
+      "review_status": "pending",
+      "source_query": "\"text-to-video\" in:name,description stars:>200",
+      "source_stars": 300,
+      "source_relevance": 89.6,
+      "source_created": "2026-09-13"
     }
   ]
 }

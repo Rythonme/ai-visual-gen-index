@@ -29,7 +29,7 @@ AI 生图 / 生视频的工具、模型、平台迭代极快，信息散落在 G
 ## 二、榜单（自动生成）
 
 <!-- BEGIN AUTO-GENERATED RANKING -->
-> **榜单数据更新时间：2026-12-10 22:41 (UTC+8)** ｜ 第 2026-W50 周 ｜ 共收录 **118** 项资源，其中开源/开放权重 **79** 项、自动收录待复核 **28** 项。
+> **榜单数据更新时间：2026-12-11 23:30 (UTC+8)** ｜ 第 2026-W50 周 ｜ 共收录 **119** 项资源，其中开源/开放权重 **80** 项、自动收录待复核 **29** 项。
 > 本区块由 `scripts/build.py` 自动生成，请勿手动编辑；完整可筛选榜单见 [在线网站](https://rythonme.github.io/ai-visual-gen-index/)。
 
 ### 🏆 综合榜 Top 20（热度 45% + 实用性 55%）
@@ -40,11 +40,11 @@ AI 生图 / 生视频的工具、模型、平台迭代极快，信息散落在 G
 | 2 | **可灵 Kling** | 生视频平台 | 93.0 | 92.8 | **92.9** | [官网](https://app.klingai.com/cn/) · [文档](https://app.klingai.com/global/quickstart/klingai-video-3-model-user-guide) · [API](https://klingai.com/) |
 | 3 | **即梦 Seedance** | 生视频平台 | 92.0 | 92.8 | **92.4** | [官网](https://jimeng.jianying.com/) · [文档](https://seed.bytedance.com/) |
 | 4 | **OpenAI GPT Image** | 生图平台 | 98.0 | 86.8 | **91.8** | [官网](https://openai.com/) · [文档](https://platform.openai.com/docs/guides/image-generation) · [API](https://platform.openai.com/docs/api-reference/images) |
-| 5 | **ComfyUI** | 工具框架 | 89.1 | 90.4 | **89.8** | [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · [文档](https://docs.comfy.org/) · [示例](https://comfyanonymous.github.io/ComfyUI_examples/) |
+| 5 | **ComfyUI** | 工具框架 | 89.5 | 90.4 | **90.0** | [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · [文档](https://docs.comfy.org/) · [示例](https://comfyanonymous.github.io/ComfyUI_examples/) |
 | 6 | **海螺 Hailuo AI** | 生视频平台 | 89.0 | 89.2 | **89.1** | [官网](https://hailuoai.com/) · [文档](https://platform.minimax.io/docs/guides/video-generation) |
 | 7 | **Seedream / 即梦生图** | 生图平台 | 88.0 | 89.2 | **88.7** | [官网](https://jimeng.jianying.com/) · [文档](https://seed.bytedance.com/) |
-| 8 | **MoneyPrinterTurbo** | 工具框架 | 93.0 | 84.0 | **88.1** | [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · [官网](https://github.com/harry0703/MoneyPrinterTurbo) |
-| 9 | **Wan 2.2** | 生视频模型 | 83.9 | 91.6 | **88.1** | [GitHub](https://github.com/Wan-Video/Wan2.2) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) · [文档](https://github.com/Wan-Video/Wan2.2#readme) |
+| 8 | **Wan 2.2** | 生视频模型 | 84.5 | 91.6 | **88.4** | [GitHub](https://github.com/Wan-Video/Wan2.2) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) · [文档](https://github.com/Wan-Video/Wan2.2#readme) |
+| 9 | **MoneyPrinterTurbo** | 工具框架 | 93.3 | 84.0 | **88.2** | [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · [官网](https://github.com/harry0703/MoneyPrinterTurbo) |
 | 10 | **Midjourney** | 生图平台 | 96.0 | 80.8 | **87.6** | [官网](https://www.midjourney.com/) · [文档](https://docs.midjourney.com/) |
 | 11 | **通义万相（视频）** | 生视频平台 | 86.0 | 88.4 | **87.3** | [官网](https://tongyi.aliyun.com/wan/) · [文档](https://help.aliyun.com/zh/model-studio/) |
 | 12 | **OpenAI Sora** | 生视频平台 | 95.0 | 80.8 | **87.2** | [官网](https://openai.com/sora/) · [文档](https://platform.openai.com/docs/) |
@@ -53,9 +53,9 @@ AI 生图 / 生视频的工具、模型、平台迭代极快，信息散落在 G
 | 15 | **Runway** | 生视频平台 | 92.0 | 78.4 | **84.5** | [官网](https://runwayml.com/) · [文档](https://docs.runwayml.com/) |
 | 16 | **Vidu** | 生视频平台 | 84.0 | 84.8 | **84.4** | [官网](https://www.vidu.com/) · [文档](https://www.vidu.studio/) |
 | 17 | **Adobe Firefly** | 生图平台 | 88.0 | 80.0 | **83.6** | [官网](https://firefly.adobe.com/) · [文档](https://firefly.adobe.com/generate/images) |
-| 18 | **rembg** | 控制增强 | 78.9 | 87.2 | **83.5** | [GitHub](https://github.com/danielgatis/rembg) · [官网](https://github.com/danielgatis/rembg) |
+| 18 | **rembg** | 控制增强 | 79.2 | 87.2 | **83.6** | [GitHub](https://github.com/danielgatis/rembg) · [官网](https://github.com/danielgatis/rembg) |
 | 19 | **PixVerse** | 生视频平台 | 83.0 | 82.4 | **82.7** | [官网](https://pixverse.ai/) |
-| 20 | **ComfyUI-Manager** | 工具框架 | 73.3 | 89.6 | **82.3** | [GitHub](https://github.com/ltdrdata/ComfyUI-Manager) · [官网](https://github.com/ltdrdata/ComfyUI-Manager) |
+| 20 | **ComfyUI-Manager** | 工具框架 | 73.5 | 89.6 | **82.4** | [GitHub](https://github.com/ltdrdata/ComfyUI-Manager) · [官网](https://github.com/ltdrdata/ComfyUI-Manager) |
 
 <details><summary>🔥 热度榜 Top 10</summary>
 
@@ -66,11 +66,11 @@ AI 生图 / 生视频的工具、模型、平台迭代极快，信息散落在 G
 | 3 | **Midjourney** | 生图平台 | 96.0 | 80.8 | **87.6** | [官网](https://www.midjourney.com/) · [文档](https://docs.midjourney.com/) |
 | 4 | **OpenAI Sora** | 生视频平台 | 95.0 | 80.8 | **87.2** | [官网](https://openai.com/sora/) · [文档](https://platform.openai.com/docs/) |
 | 5 | **Google Veo / Flow** | 生视频平台 | 94.0 | 80.8 | **86.7** | [官网](https://deepmind.google/models/veo/) · [文档](https://ai.google.dev/gemini-api/docs/video) · [API](https://labs.google/flow/about) |
-| 6 | **可灵 Kling** | 生视频平台 | 93.0 | 92.8 | **92.9** | [官网](https://app.klingai.com/cn/) · [文档](https://app.klingai.com/global/quickstart/klingai-video-3-model-user-guide) · [API](https://klingai.com/) |
-| 7 | **MoneyPrinterTurbo** | 工具框架 | 93.0 | 84.0 | **88.1** | [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · [官网](https://github.com/harry0703/MoneyPrinterTurbo) |
+| 6 | **MoneyPrinterTurbo** | 工具框架 | 93.3 | 84.0 | **88.2** | [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · [官网](https://github.com/harry0703/MoneyPrinterTurbo) |
+| 7 | **可灵 Kling** | 生视频平台 | 93.0 | 92.8 | **92.9** | [官网](https://app.klingai.com/cn/) · [文档](https://app.klingai.com/global/quickstart/klingai-video-3-model-user-guide) · [API](https://klingai.com/) |
 | 8 | **即梦 Seedance** | 生视频平台 | 92.0 | 92.8 | **92.4** | [官网](https://jimeng.jianying.com/) · [文档](https://seed.bytedance.com/) |
 | 9 | **Runway** | 生视频平台 | 92.0 | 78.4 | **84.5** | [官网](https://runwayml.com/) · [文档](https://docs.runwayml.com/) |
-| 10 | **ComfyUI** | 工具框架 | 89.1 | 90.4 | **89.8** | [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · [文档](https://docs.comfy.org/) · [示例](https://comfyanonymous.github.io/ComfyUI_examples/) |
+| 10 | **ComfyUI** | 工具框架 | 89.5 | 90.4 | **90.0** | [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · [文档](https://docs.comfy.org/) · [示例](https://comfyanonymous.github.io/ComfyUI_examples/) |
 
 </details>
 
@@ -78,14 +78,14 @@ AI 生图 / 生视频的工具、模型、平台迭代极快，信息散落在 G
 
 | # | 资源 | 分类 | 热度 | 实用 | 综合 | 官方链接 |
 |---|---|---|---|---|---|---|
-| 1 | **Wan 2.1** | 生视频模型 | 64.9 | 95.6 | **81.8** | [GitHub](https://github.com/Wan-Video/Wan2.1) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B) |
+| 1 | **Wan 2.1** | 生视频模型 | 65.1 | 95.6 | **81.9** | [GitHub](https://github.com/Wan-Video/Wan2.1) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B) |
 | 2 | **可灵 Kling** | 生视频平台 | 93.0 | 92.8 | **92.9** | [官网](https://app.klingai.com/cn/) · [文档](https://app.klingai.com/global/quickstart/klingai-video-3-model-user-guide) · [API](https://klingai.com/) |
 | 3 | **即梦 Seedance** | 生视频平台 | 92.0 | 92.8 | **92.4** | [官网](https://jimeng.jianying.com/) · [文档](https://seed.bytedance.com/) |
-| 4 | **Z-Image** | 生图模型 | 59.7 | 92.0 | **77.5** | [GitHub](https://github.com/Tongyi-MAI/Z-Image) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) · [文档](https://github.com/Tongyi-MAI/Z-Image#readme) |
-| 5 | **Wan 2.2** | 生视频模型 | 83.9 | 91.6 | **88.1** | [GitHub](https://github.com/Wan-Video/Wan2.2) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) · [文档](https://github.com/Wan-Video/Wan2.2#readme) |
+| 4 | **Z-Image** | 生图模型 | 60.2 | 92.0 | **77.7** | [GitHub](https://github.com/Tongyi-MAI/Z-Image) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) · [文档](https://github.com/Tongyi-MAI/Z-Image#readme) |
+| 5 | **Wan 2.2** | 生视频模型 | 84.5 | 91.6 | **88.4** | [GitHub](https://github.com/Wan-Video/Wan2.2) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) · [文档](https://github.com/Wan-Video/Wan2.2#readme) |
 | 6 | **Google Gemini 图像** | 生图平台 | 97.0 | 90.4 | **93.4** | [官网](https://gemini.google.com/) · [文档](https://ai.google.dev/gemini-api/docs/image-generation) · [API](https://deepmind.google/models/imagen/) |
-| 7 | **ComfyUI** | 工具框架 | 89.1 | 90.4 | **89.8** | [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · [文档](https://docs.comfy.org/) · [示例](https://comfyanonymous.github.io/ComfyUI_examples/) |
-| 8 | **ComfyUI-Manager** | 工具框架 | 73.3 | 89.6 | **82.3** | [GitHub](https://github.com/ltdrdata/ComfyUI-Manager) · [官网](https://github.com/ltdrdata/ComfyUI-Manager) |
+| 7 | **ComfyUI** | 工具框架 | 89.5 | 90.4 | **90.0** | [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · [文档](https://docs.comfy.org/) · [示例](https://comfyanonymous.github.io/ComfyUI_examples/) |
+| 8 | **ComfyUI-Manager** | 工具框架 | 73.5 | 89.6 | **82.4** | [GitHub](https://github.com/ltdrdata/ComfyUI-Manager) · [官网](https://github.com/ltdrdata/ComfyUI-Manager) |
 | 9 | **海螺 Hailuo AI** | 生视频平台 | 89.0 | 89.2 | **89.1** | [官网](https://hailuoai.com/) · [文档](https://platform.minimax.io/docs/guides/video-generation) |
 | 10 | **Seedream / 即梦生图** | 生图平台 | 88.0 | 89.2 | **88.7** | [官网](https://jimeng.jianying.com/) · [文档](https://seed.bytedance.com/) |
 
@@ -99,10 +99,10 @@ AI 生图 / 生视频的工具、模型、平台迭代极快，信息散落在 G
 | 2 | **open-higgsfield** | 工具框架 | 82.1 | 57.6 | **68.6** | [GitHub](https://github.com/wide-trace/open-higgsfield) · [官网](https://github.com/wide-trace/open-higgsfield) |
 | 3 | **Qwen-Image-2.1** | 生图模型 | 75.1 | 57.6 | **65.5** | [GitHub](https://github.com/QwenLM/Qwen-Image-2.1) · [官网](https://github.com/QwenLM/Qwen-Image-2.1) |
 | 4 | **SparkDiffusion** | 生视频模型 | 72.2 | 57.6 | **64.2** | [GitHub](https://github.com/AlibabaResearch/SparkDiffusion) · [官网](https://github.com/AlibabaResearch/SparkDiffusion) |
-| 5 | **lemo-animi** | 生图模型 | 68.7 | 57.6 | **62.6** | [GitHub](https://github.com/lemomo-ai/lemo-animi) · [官网](https://github.com/lemomo-ai/lemo-animi) |
+| 5 | **lemo-animi** | 生图模型 | 68.9 | 57.6 | **62.7** | [GitHub](https://github.com/lemomo-ai/lemo-animi) · [官网](https://github.com/lemomo-ai/lemo-animi) |
 | 6 | **MAGI-2-preview** | 生视频模型 | 68.3 | 57.6 | **62.4** | [GitHub](https://github.com/SandAI-org/MAGI-2-preview) · [官网](https://github.com/SandAI-org/MAGI-2-preview) |
-| 7 | **MiniMax-H3-Image** | 生图模型 | 68.1 | 57.6 | **62.3** | [GitHub](https://github.com/MiniMax-AI/MiniMax-H3-Image) · [官网](https://github.com/MiniMax-AI/MiniMax-H3-Image) |
-| 8 | **nightmare-mobile** | 控制增强 | 68.0 | 57.6 | **62.3** | [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://github.com/AbrahamPaulJ/nightmare-mobile) |
+| 7 | **MiniMax-H3-Image** | 生图模型 | 68.2 | 57.6 | **62.4** | [GitHub](https://github.com/MiniMax-AI/MiniMax-H3-Image) · [官网](https://github.com/MiniMax-AI/MiniMax-H3-Image) |
+| 8 | **nightmare-mobile** | 控制增强 | 68.2 | 57.6 | **62.4** | [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://github.com/AbrahamPaulJ/nightmare-mobile) |
 | 9 | **ComfyUI-H3-Continuum** | 工具框架 | 66.9 | 57.6 | **61.8** | [GitHub](https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum) · [官网](https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum) |
 | 10 | **openfill** | 工具框架 | 66.8 | 57.6 | **61.7** | [GitHub](https://github.com/beckettharriman/openfill) · [官网](https://github.com/beckettharriman/openfill) |
 
@@ -112,31 +112,31 @@ AI 生图 / 生视频的工具、模型、平台迭代极快，信息散落在 G
 
 | # | 资源 | 分类 | 热度 | 实用 | 综合 | 官方链接 |
 |---|---|---|---|---|---|---|
-| 1 | **ComfyUI** | 工具框架 | 89.1 | 90.4 | **89.8** | [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · [文档](https://docs.comfy.org/) · [示例](https://comfyanonymous.github.io/ComfyUI_examples/) |
-| 2 | **MoneyPrinterTurbo** | 工具框架 | 93.0 | 84.0 | **88.1** | [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · [官网](https://github.com/harry0703/MoneyPrinterTurbo) |
-| 3 | **Wan 2.2** | 生视频模型 | 83.9 | 91.6 | **88.1** | [GitHub](https://github.com/Wan-Video/Wan2.2) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) · [文档](https://github.com/Wan-Video/Wan2.2#readme) |
-| 4 | **rembg** | 控制增强 | 78.9 | 87.2 | **83.5** | [GitHub](https://github.com/danielgatis/rembg) · [官网](https://github.com/danielgatis/rembg) |
-| 5 | **ComfyUI-Manager** | 工具框架 | 73.3 | 89.6 | **82.3** | [GitHub](https://github.com/ltdrdata/ComfyUI-Manager) · [官网](https://github.com/ltdrdata/ComfyUI-Manager) |
-| 6 | **Wan 2.1** | 生视频模型 | 64.9 | 95.6 | **81.8** | [GitHub](https://github.com/Wan-Video/Wan2.1) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B) |
+| 1 | **ComfyUI** | 工具框架 | 89.5 | 90.4 | **90.0** | [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · [文档](https://docs.comfy.org/) · [示例](https://comfyanonymous.github.io/ComfyUI_examples/) |
+| 2 | **Wan 2.2** | 生视频模型 | 84.5 | 91.6 | **88.4** | [GitHub](https://github.com/Wan-Video/Wan2.2) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) · [文档](https://github.com/Wan-Video/Wan2.2#readme) |
+| 3 | **MoneyPrinterTurbo** | 工具框架 | 93.3 | 84.0 | **88.2** | [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · [官网](https://github.com/harry0703/MoneyPrinterTurbo) |
+| 4 | **rembg** | 控制增强 | 79.2 | 87.2 | **83.6** | [GitHub](https://github.com/danielgatis/rembg) · [官网](https://github.com/danielgatis/rembg) |
+| 5 | **ComfyUI-Manager** | 工具框架 | 73.5 | 89.6 | **82.4** | [GitHub](https://github.com/ltdrdata/ComfyUI-Manager) · [官网](https://github.com/ltdrdata/ComfyUI-Manager) |
+| 6 | **Wan 2.1** | 生视频模型 | 65.1 | 95.6 | **81.9** | [GitHub](https://github.com/Wan-Video/Wan2.1) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B) |
 | 7 | **MiniMax H3** | 生视频模型 | 84.2 | 78.4 | **81.0** | [GitHub](https://github.com/MiniMax-AI/MiniMax-H3) · [官网](https://www.minimax.io/) · [模型](https://huggingface.co/MiniMaxAI) · [文档](https://platform.minimax.io/docs/guides/video-generation) |
 | 8 | **Hugging Face Diffusers** | 工具框架 | 73.8 | 83.2 | **79.0** | [GitHub](https://github.com/huggingface/diffusers) · [官网](https://huggingface.co/docs/diffusers/) · [文档](https://huggingface.co/docs/diffusers/index) |
 | 9 | **AUTOMATIC1111 WebUI** | 工具框架 | 72.0 | 82.8 | **77.9** | [GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui) · [官网](https://github.com/AUTOMATIC1111/stable-diffusion-webui) |
-| 10 | **Z-Image** | 生图模型 | 59.7 | 92.0 | **77.5** | [GitHub](https://github.com/Tongyi-MAI/Z-Image) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) · [文档](https://github.com/Tongyi-MAI/Z-Image#readme) |
+| 10 | **Z-Image** | 生图模型 | 60.2 | 92.0 | **77.7** | [GitHub](https://github.com/Tongyi-MAI/Z-Image) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) · [文档](https://github.com/Tongyi-MAI/Z-Image#readme) |
 
 ### 🆕 新收录榜 Top 10（自动发现，按收录新鲜度 / 综合分）
 
 | # | 资源 | 分类 | 热度 | 实用 | 综合 | 官方链接 |
 |---|---|---|---|---|---|---|
-| 1 | **MovieRoll** | 生视频模型 | 59.5 | 57.6 | **58.5** | [GitHub](https://github.com/Tencent-Hunyuan/MovieRoll) · [官网](https://github.com/Tencent-Hunyuan/MovieRoll) |
-| 2 | **omni-reason** | 生视频模型 | 58.6 | 57.6 | **58.1** | [GitHub](https://github.com/hokindeng/omni-reason) · [官网](https://github.com/hokindeng/omni-reason) |
-| 3 | **VideoRSI-code** | 生视频模型 | 64.7 | 57.6 | **60.8** | [GitHub](https://github.com/Steller-Chen/VideoRSI-code) · [官网](https://github.com/Steller-Chen/VideoRSI-code) |
-| 4 | **adobe-firefly** | 生图模型 | 58.0 | 57.6 | **57.8** | [GitHub](https://github.com/orlovchinedu/adobe-firefly) · [官网](https://github.com/orlovchinedu/adobe-firefly) |
-| 5 | **lemo-animi** | 生图模型 | 68.7 | 57.6 | **62.6** | [GitHub](https://github.com/lemomo-ai/lemo-animi) · [官网](https://github.com/lemomo-ai/lemo-animi) |
-| 6 | **comfyui** | 控制增强 | 57.6 | 57.6 | **57.6** | [GitHub](https://github.com/haticescott326/comfyui) · [官网](https://github.com/haticescott326/comfyui) |
-| 7 | **turbo-mlx** | 生视频模型 | 66.8 | 57.6 | **61.7** | [GitHub](https://github.com/rinste/turbo-mlx) · [官网](https://github.com/rinste/turbo-mlx) |
-| 8 | **seedance-2-5-flash-camera-movements** | 生视频模型 | 49.0 | 57.6 | **53.7** | [GitHub](https://github.com/fujc683/seedance-2-5-flash-camera-movements) · [官网](https://github.com/fujc683/seedance-2-5-flash-camera-movements) |
-| 9 | **nightmare-mobile** | 控制增强 | 68.0 | 57.6 | **62.3** | [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://github.com/AbrahamPaulJ/nightmare-mobile) |
-| 10 | **capcut-seedance-win** | 生视频模型 | 59.1 | 57.6 | **58.3** | [GitHub](https://github.com/Aroralayla99/capcut-seedance-win) · [官网](https://github.com/Aroralayla99/capcut-seedance-win) |
+| 1 | **LynnReal-Omni** | 控制增强 | 55.1 | 57.6 | **56.5** | [GitHub](https://github.com/LynnReal-AI/LynnReal-Omni) · [官网](https://github.com/LynnReal-AI/LynnReal-Omni) |
+| 2 | **MovieRoll** | 生视频模型 | 59.5 | 57.6 | **58.5** | [GitHub](https://github.com/Tencent-Hunyuan/MovieRoll) · [官网](https://github.com/Tencent-Hunyuan/MovieRoll) |
+| 3 | **omni-reason** | 生视频模型 | 58.8 | 57.6 | **58.1** | [GitHub](https://github.com/hokindeng/omni-reason) · [官网](https://github.com/hokindeng/omni-reason) |
+| 4 | **VideoRSI-code** | 生视频模型 | 64.7 | 57.6 | **60.8** | [GitHub](https://github.com/Steller-Chen/VideoRSI-code) · [官网](https://github.com/Steller-Chen/VideoRSI-code) |
+| 5 | **adobe-firefly** | 生图模型 | 58.0 | 57.6 | **57.8** | [GitHub](https://github.com/orlovchinedu/adobe-firefly) · [官网](https://github.com/orlovchinedu/adobe-firefly) |
+| 6 | **lemo-animi** | 生图模型 | 68.9 | 57.6 | **62.7** | [GitHub](https://github.com/lemomo-ai/lemo-animi) · [官网](https://github.com/lemomo-ai/lemo-animi) |
+| 7 | **comfyui** | 控制增强 | 57.5 | 57.6 | **57.6** | [GitHub](https://github.com/haticescott326/comfyui) · [官网](https://github.com/haticescott326/comfyui) |
+| 8 | **turbo-mlx** | 生视频模型 | 66.8 | 57.6 | **61.7** | [GitHub](https://github.com/rinste/turbo-mlx) · [官网](https://github.com/rinste/turbo-mlx) |
+| 9 | **seedance-2-5-flash-camera-movements** | 生视频模型 | 48.9 | 57.6 | **53.7** | [GitHub](https://github.com/fujc683/seedance-2-5-flash-camera-movements) · [官网](https://github.com/fujc683/seedance-2-5-flash-camera-movements) |
+| 10 | **nightmare-mobile** | 控制增强 | 68.2 | 57.6 | **62.4** | [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://github.com/AbrahamPaulJ/nightmare-mobile) |
 
 ### 分类速览（各类别综合分 Top 5）
 
@@ -144,10 +144,10 @@ AI 生图 / 生视频的工具、模型、平台迭代极快，信息散落在 G
 
 | # | 资源 | 分类 | 热度 | 实用 | 综合 | 官方链接 |
 |---|---|---|---|---|---|---|
-| 1 | **Z-Image** | 生图模型 | 59.7 | 92.0 | **77.5** | [GitHub](https://github.com/Tongyi-MAI/Z-Image) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) · [文档](https://github.com/Tongyi-MAI/Z-Image#readme) |
+| 1 | **Z-Image** | 生图模型 | 60.2 | 92.0 | **77.7** | [GitHub](https://github.com/Tongyi-MAI/Z-Image) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) · [文档](https://github.com/Tongyi-MAI/Z-Image#readme) |
 | 2 | **Qwen-Image** | 生图模型 | 58.2 | 88.0 | **74.6** | [GitHub](https://github.com/QwenLM/Qwen-Image) · [官网](https://qwen.ai/) · [模型](https://huggingface.co/Qwen/Qwen-Image) · [文档](https://qwenlm.github.io/blog/qwen-image/) |
 | 3 | **Stable Diffusion XL** | 生图模型 | 60.3 | 85.2 | **74.0** | [GitHub](https://github.com/Stability-AI/generative-models) · [官网](https://stability.ai/) · [模型](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) · [文档](https://github.com/Stability-AI/generative-models#readme) |
-| 4 | **SANA** | 生图模型 | 71.7 | 70.4 | **71.0** | [GitHub](https://github.com/NVlabs/Sana) · [官网](https://nvlabs.github.io/Sana/) · [模型](https://huggingface.co/Efficient-Large-Model/SANA1.6B_1024px) |
+| 4 | **SANA** | 生图模型 | 71.9 | 70.4 | **71.1** | [GitHub](https://github.com/NVlabs/Sana) · [官网](https://nvlabs.github.io/Sana/) · [模型](https://huggingface.co/Efficient-Large-Model/SANA1.6B_1024px) |
 | 5 | **FLUX.1** | 生图模型 | 56.5 | 79.6 | **69.2** | [GitHub](https://github.com/black-forest-labs/flux) · [官网](https://bfl.ai/) · [模型](https://huggingface.co/black-forest-labs/FLUX.1-dev) · [文档](https://github.com/black-forest-labs/flux#readme) |
 
 </details>
@@ -156,11 +156,11 @@ AI 生图 / 生视频的工具、模型、平台迭代极快，信息散落在 G
 
 | # | 资源 | 分类 | 热度 | 实用 | 综合 | 官方链接 |
 |---|---|---|---|---|---|---|
-| 1 | **Wan 2.2** | 生视频模型 | 83.9 | 91.6 | **88.1** | [GitHub](https://github.com/Wan-Video/Wan2.2) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) · [文档](https://github.com/Wan-Video/Wan2.2#readme) |
-| 2 | **Wan 2.1** | 生视频模型 | 64.9 | 95.6 | **81.8** | [GitHub](https://github.com/Wan-Video/Wan2.1) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B) |
+| 1 | **Wan 2.2** | 生视频模型 | 84.5 | 91.6 | **88.4** | [GitHub](https://github.com/Wan-Video/Wan2.2) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) · [文档](https://github.com/Wan-Video/Wan2.2#readme) |
+| 2 | **Wan 2.1** | 生视频模型 | 65.1 | 95.6 | **81.9** | [GitHub](https://github.com/Wan-Video/Wan2.1) · [官网](https://tongyi.aliyun.com/wan/) · [模型](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B) |
 | 3 | **MiniMax H3** | 生视频模型 | 84.2 | 78.4 | **81.0** | [GitHub](https://github.com/MiniMax-AI/MiniMax-H3) · [官网](https://www.minimax.io/) · [模型](https://huggingface.co/MiniMaxAI) · [文档](https://platform.minimax.io/docs/guides/video-generation) |
-| 4 | **DiffSynth-Studio** | 生视频模型 | 69.4 | 82.4 | **76.6** | [GitHub](https://github.com/modelscope/DiffSynth-Studio) · [官网](https://modelscope.cn/) · [文档](https://github.com/modelscope/DiffSynth-Studio#readme) |
-| 5 | **LongCat-Video** | 生视频模型 | 83.7 | 70.4 | **76.4** | [GitHub](https://github.com/meituan-longcat/LongCat-Video) · [官网](https://github.com/meituan-longcat) · [模型](https://huggingface.co/meituan-longcat) |
+| 4 | **DiffSynth-Studio** | 生视频模型 | 69.5 | 82.4 | **76.6** | [GitHub](https://github.com/modelscope/DiffSynth-Studio) · [官网](https://modelscope.cn/) · [文档](https://github.com/modelscope/DiffSynth-Studio#readme) |
+| 5 | **LongCat-Video** | 生视频模型 | 84.0 | 70.4 | **76.5** | [GitHub](https://github.com/meituan-longcat/LongCat-Video) · [官网](https://github.com/meituan-longcat) · [模型](https://huggingface.co/meituan-longcat) |
 
 </details>
 
@@ -192,21 +192,21 @@ AI 生图 / 生视频的工具、模型、平台迭代极快，信息散落在 G
 
 | # | 资源 | 分类 | 热度 | 实用 | 综合 | 官方链接 |
 |---|---|---|---|---|---|---|
-| 1 | **ComfyUI** | 工具框架 | 89.1 | 90.4 | **89.8** | [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · [文档](https://docs.comfy.org/) · [示例](https://comfyanonymous.github.io/ComfyUI_examples/) |
-| 2 | **MoneyPrinterTurbo** | 工具框架 | 93.0 | 84.0 | **88.1** | [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · [官网](https://github.com/harry0703/MoneyPrinterTurbo) |
-| 3 | **ComfyUI-Manager** | 工具框架 | 73.3 | 89.6 | **82.3** | [GitHub](https://github.com/ltdrdata/ComfyUI-Manager) · [官网](https://github.com/ltdrdata/ComfyUI-Manager) |
+| 1 | **ComfyUI** | 工具框架 | 89.5 | 90.4 | **90.0** | [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · [文档](https://docs.comfy.org/) · [示例](https://comfyanonymous.github.io/ComfyUI_examples/) |
+| 2 | **MoneyPrinterTurbo** | 工具框架 | 93.3 | 84.0 | **88.2** | [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · [官网](https://github.com/harry0703/MoneyPrinterTurbo) |
+| 3 | **ComfyUI-Manager** | 工具框架 | 73.5 | 89.6 | **82.4** | [GitHub](https://github.com/ltdrdata/ComfyUI-Manager) · [官网](https://github.com/ltdrdata/ComfyUI-Manager) |
 | 4 | **Hugging Face Diffusers** | 工具框架 | 73.8 | 83.2 | **79.0** | [GitHub](https://github.com/huggingface/diffusers) · [官网](https://huggingface.co/docs/diffusers/) · [文档](https://huggingface.co/docs/diffusers/index) |
 | 5 | **AUTOMATIC1111 WebUI** | 工具框架 | 72.0 | 82.8 | **77.9** | [GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui) · [官网](https://github.com/AUTOMATIC1111/stable-diffusion-webui) |
 
 </details>
 
-<details><summary>控制增强（12 项）</summary>
+<details><summary>控制增强（13 项）</summary>
 
 | # | 资源 | 分类 | 热度 | 实用 | 综合 | 官方链接 |
 |---|---|---|---|---|---|---|
-| 1 | **rembg** | 控制增强 | 78.9 | 87.2 | **83.5** | [GitHub](https://github.com/danielgatis/rembg) · [官网](https://github.com/danielgatis/rembg) |
-| 2 | **Real-ESRGAN** | 控制增强 | 57.7 | 83.6 | **71.9** | [GitHub](https://github.com/xinntao/Real-ESRGAN) · [官网](https://github.com/xinntao/Real-ESRGAN) |
-| 3 | **ControlNet** | 控制增强 | 50.7 | 88.0 | **71.2** | [GitHub](https://github.com/lllyasviel/ControlNet) · [官网](https://github.com/lllyasviel/ControlNet) |
+| 1 | **rembg** | 控制增强 | 79.2 | 87.2 | **83.6** | [GitHub](https://github.com/danielgatis/rembg) · [官网](https://github.com/danielgatis/rembg) |
+| 2 | **Real-ESRGAN** | 控制增强 | 57.8 | 83.6 | **72.0** | [GitHub](https://github.com/xinntao/Real-ESRGAN) · [官网](https://github.com/xinntao/Real-ESRGAN) |
+| 3 | **ControlNet** | 控制增强 | 50.8 | 88.0 | **71.3** | [GitHub](https://github.com/lllyasviel/ControlNet) · [官网](https://github.com/lllyasviel/ControlNet) |
 | 4 | **Segment Anything** | 控制增强 | 54.1 | 83.2 | **70.1** | [GitHub](https://github.com/facebookresearch/segment-anything) · [官网](https://github.com/facebookresearch/segment-anything) · [模型](https://huggingface.co/facebook/sam-vit-huge) |
 | 5 | **GFPGAN** | 控制增强 | 52.2 | 83.6 | **69.5** | [GitHub](https://github.com/TencentARC/GFPGAN) · [官网](https://github.com/TencentARC/GFPGAN) |
 
