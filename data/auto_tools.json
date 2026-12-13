@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-12 22:57 (UTC+8)",
+  "generated": "2026-12-13 21:40 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 29,
+  "count": 30,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -1070,6 +1070,43 @@
       "source_stars": 300,
       "source_relevance": 89.6,
       "source_created": "2026-09-13"
+    },
+    {
+      "id": "auto-ideogram-oss-ideogram4-6",
+      "name": "ideogram4.6",
+      "alias": "自动收录 · 待复核",
+      "category": "image_model",
+      "type": "open",
+      "org": "ideogram-oss",
+      "desc": "Ideogram 4.6 dev: Open image model at the frontier of precise editing",
+      "links": {
+        "home": "https://github.com/ideogram-oss/ideogram4.6",
+        "github": "https://github.com/ideogram-oss/ideogram4.6"
+      },
+      "github": "ideogram-oss/ideogram4.6",
+      "license": "Apache-2.0",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Python"
+      ],
+      "added": "2026-12-13",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 310,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-13 21:40",
+      "review_status": "pending",
+      "source_query": "\"image model\" in:name,description stars:>200",
+      "source_stars": 310,
+      "source_relevance": 67.9,
+      "source_created": "2026-12-02"
     }
   ]
 }

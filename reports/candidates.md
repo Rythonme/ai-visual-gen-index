@@ -1,48 +1,46 @@
 # 新资源自动收录报告
 
-生成时间：2026-12-12 22:57 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-14）
+生成时间：2026-12-13 21:40 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-15）
 
-本轮命中 **36** 个仓库：**自动收录 0 个**、护栏拒绝 22 个、已在榜 14 个；自动收录层目前共 **29** 条。
+本轮命中 **34** 个仓库：**自动收录 1 个**、护栏拒绝 19 个、已在榜 14 个；自动收录层目前共 **30** 条。
 
 > 符合护栏的候选已由 `scripts/discover.py` 自动写入 `data/auto_tools.json` 并进入榜单，带「自动收录 · 待复核」标记。**人工清单 `data/tools.json` 不会被脚本改写**。维护者可把优质条目转正（移入 tools.json）或删掉下架，方法见 CONTRIBUTING.md。
 
-## 本轮自动收录（0）
+## 本轮自动收录（1）
 
 | # | 仓库 | Stars | 推断分类 | 收录时间 | 链接 |
 |---|---|---|---|---|---|
-| — | 本轮无符合条件的新仓库 | — | — | — | — |
+| 1 | ideogram-oss/ideogram4.6 | 310 | image_model | 2026-12-13 21:40 | [GitHub](https://github.com/ideogram-oss/ideogram4.6) |
 
-## 被护栏拒绝（22）
+## 被护栏拒绝（19）
 
 | 仓库 | Stars | 拒绝原因 |
 |---|---|---|
-| czg86389-hub/muse2api | 2,140 | 命中排除词「逆向」 |
-| lemomo-ai/lemo-opuscar | 28,780 | 命中排除词「claude code」 |
+| czg86389-hub/muse2api | 2,174 | 命中排除词「逆向」 |
+| lemomo-ai/lemo-opuscar | 29,153 | 命中排除词「claude code」 |
 | vipeak/vipeak-ai-intro | 297 | Stars 297 低于阈值 300 |
-| Noniv/abyssal-garden | 3,295 | 未命中生图 / 生视频关键词 |
-| phil-haderer/pxc | 290 | Stars 290 低于阈值 300 |
-| code-video-model/CodeVideoModel | 803 | 简介过短（30 < 45 字），信息不足 |
-| masonmosen/muse-video-prompt-skill | 779 | 命中排除词「skill for」 |
-| dickpy/dsh-imagegen | 228 | Stars 228 低于阈值 300 |
-| nihui/h3image-ncnn-vulkan | 219 | Stars 219 低于阈值 300 |
+| Noniv/abyssal-garden | 3,321 | 未命中生图 / 生视频关键词 |
+| phil-haderer/pxc | 295 | Stars 295 低于阈值 300 |
+| code-video-model/CodeVideoModel | 805 | 简介过短（30 < 45 字），信息不足 |
+| masonmosen/muse-video-prompt-skill | 800 | 命中排除词「skill for」 |
+| nihui/h3image-ncnn-vulkan | 220 | Stars 220 低于阈值 300 |
 | iamyoki/qwen-image-2.1-skill | 218 | Stars 218 低于阈值 300 |
-| cloveric/claude-drawing-skill | 657 | 命中排除词「skill for」 |
+| cloveric/claude-drawing-skill | 663 | 命中排除词「skill for」 |
 | blendi-remade/prompt2rig | 641 | 命中排除词「rigged」 |
-| qianshuixia/shrimpreel | 494 | 命中排除词「saas」 |
-| ideogram-oss/ideogram4.6 | 293 | Stars 293 低于阈值 300 |
-| blixvip/html-anime | 283 | Stars 283 低于阈值 300 |
-| patch-gg/trompe | 258 | Stars 258 低于阈值 300 |
-| NiluK/worldmodels101 | 211 | Stars 211 低于阈值 300 |
+| qianshuixia/shrimpreel | 495 | 命中排除词「saas」 |
+| blixvip/html-anime | 284 | Stars 284 低于阈值 300 |
+| patch-gg/trompe | 259 | Stars 259 低于阈值 300 |
 | silverdugongenhance/PromptReel | 208 | Stars 208 低于阈值 300 |
 | fujc683/cheap-video-api | 434 | 命中排除词「-api」 |
 | fujc683/seedance-2-5-flash-api | 432 | 命中排除词「-api」 |
-| kanaworksai-hue/effekseer-vfx-skill | 231 | Stars 231 低于阈值 300 |
+| kanaworksai-hue/effekseer-vfx-skill | 236 | Stars 236 低于阈值 300 |
 | dayuwang401/VidRouteBench | 298 | Stars 298 低于阈值 300 |
 
 ## 自动收录层当前条目
 
 | 仓库 | Stars | 分类 | 收录时间 |
 |---|---|---|---|
+| ideogram-oss/ideogram4.6 | 310 | image_model | 2026-12-13 21:40 |
 | LynnReal-AI/LynnReal-Omni | 300 | edit | 2026-12-11 23:29 |
 | Tencent-Hunyuan/MovieRoll | 695 | video_model | 2026-12-09 19:46 |
 | hokindeng/omni-reason | 362 | video_model | 2026-12-07 16:41 |
