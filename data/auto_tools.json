@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-13 21:40 (UTC+8)",
+  "generated": "2026-12-14 22:37 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 30,
+  "count": 31,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -1106,6 +1106,43 @@
       "source_query": "\"image model\" in:name,description stars:>200",
       "source_stars": 310,
       "source_relevance": 67.9,
+      "source_created": "2026-12-02"
+    },
+    {
+      "id": "auto-opensensenova-sensenova-realita",
+      "name": "SenseNova-Realita",
+      "alias": "自动收录 · 待复核",
+      "category": "video_model",
+      "type": "open",
+      "org": "OpenSenseNova",
+      "desc": "Real-Time Streaming Audio-Video Generation for Interactive Digital Humans",
+      "links": {
+        "home": "https://github.com/OpenSenseNova/SenseNova-Realita",
+        "github": "https://github.com/OpenSenseNova/SenseNova-Realita"
+      },
+      "github": "OpenSenseNova/SenseNova-Realita",
+      "license": "Apache-2.0",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Python"
+      ],
+      "added": "2026-12-14",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 365,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-14 22:37",
+      "review_status": "pending",
+      "source_query": "\"video generation\" in:description stars:>300",
+      "source_stars": 365,
+      "source_relevance": 79.3,
       "source_created": "2026-12-02"
     }
   ]
