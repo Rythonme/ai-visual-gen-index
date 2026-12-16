@@ -2,10 +2,10 @@
   "repos": {
     "Comfy-Org/ComfyUI": {
       "full_name": "Comfy-Org/ComfyUI",
-      "stars": 151463,
-      "forks": 18210,
-      "open_issues": 5855,
-      "pushed_at": "2026-12-15T18:56:35Z",
+      "stars": 151554,
+      "forks": 18228,
+      "open_issues": 5874,
+      "pushed_at": "2026-12-16T11:38:46Z",
       "created_at": "2023-01-17T03:15:56Z",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
       "license": "GPL-3.0",
@@ -13,13 +13,13 @@
       "archived": false,
       "html_url": "https://github.com/Comfy-Org/ComfyUI",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:12+08:00"
+      "fetched_at": "2026-12-16T19:50:45+08:00"
     },
     "facebookresearch/segment-anything": {
       "full_name": "facebookresearch/segment-anything",
       "stars": 55255,
       "forks": 6420,
-      "open_issues": 607,
+      "open_issues": 608,
       "pushed_at": "2024-09-18T17:46:55Z",
       "created_at": "2023-03-23T17:03:03Z",
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
@@ -28,12 +28,12 @@
       "archived": false,
       "html_url": "https://github.com/facebookresearch/segment-anything",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:12+08:00"
+      "fetched_at": "2026-12-16T19:50:45+08:00"
     },
     "AUTOMATIC1111/stable-diffusion-webui": {
       "full_name": "AUTOMATIC1111/stable-diffusion-webui",
-      "stars": 165440,
-      "forks": 30760,
+      "stars": 165431,
+      "forks": 30758,
       "open_issues": 2512,
       "pushed_at": "2026-03-02T07:00:53Z",
       "created_at": "2022-08-22T14:05:26Z",
@@ -43,12 +43,12 @@
       "archived": false,
       "html_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:12+08:00"
+      "fetched_at": "2026-12-16T19:50:45+08:00"
     },
     "lllyasviel/Fooocus": {
       "full_name": "lllyasviel/Fooocus",
-      "stars": 54111,
-      "forks": 8583,
+      "stars": 54118,
+      "forks": 8582,
       "open_issues": 318,
       "pushed_at": "2025-12-01T19:17:07Z",
       "created_at": "2023-08-09T18:43:40Z",
@@ -58,14 +58,14 @@
       "archived": false,
       "html_url": "https://github.com/lllyasviel/Fooocus",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:13+08:00"
+      "fetched_at": "2026-12-16T19:50:46+08:00"
     },
     "harry0703/MoneyPrinterTurbo": {
       "full_name": "harry0703/MoneyPrinterTurbo",
-      "stars": 149283,
-      "forks": 24102,
+      "stars": 149356,
+      "forks": 24117,
       "open_issues": 106,
-      "pushed_at": "2026-12-15T08:32:11Z",
+      "pushed_at": "2026-12-16T04:41:06Z",
       "created_at": "2024-03-11T02:57:34Z",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "license": "MIT",
@@ -73,11 +73,11 @@
       "archived": false,
       "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:13+08:00"
+      "fetched_at": "2026-12-16T19:50:46+08:00"
     },
     "TencentARC/GFPGAN": {
       "full_name": "TencentARC/GFPGAN",
-      "stars": 37729,
+      "stars": 37727,
       "forks": 6283,
       "open_issues": 406,
       "pushed_at": "2024-07-26T18:44:02Z",
@@ -88,11 +88,11 @@
       "archived": false,
       "html_url": "https://github.com/TencentARC/GFPGAN",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:14+08:00"
+      "fetched_at": "2026-12-16T19:50:46+08:00"
     },
     "lllyasviel/ControlNet": {
       "full_name": "lllyasviel/ControlNet",
-      "stars": 34180,
+      "stars": 34179,
       "forks": 3006,
       "open_issues": 462,
       "pushed_at": "2024-02-25T09:49:39Z",
@@ -103,14 +103,14 @@
       "archived": false,
       "html_url": "https://github.com/lllyasviel/ControlNet",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:14+08:00"
+      "fetched_at": "2026-12-16T19:50:46+08:00"
     },
     "huggingface/diffusers": {
       "full_name": "huggingface/diffusers",
-      "stars": 35111,
-      "forks": 7574,
-      "open_issues": 1758,
-      "pushed_at": "2026-12-15T19:24:31Z",
+      "stars": 35117,
+      "forks": 7580,
+      "open_issues": 1765,
+      "pushed_at": "2026-12-16T11:08:14Z",
       "created_at": "2022-05-30T16:04:02Z",
       "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
       "license": "Apache-2.0",
@@ -118,13 +118,13 @@
       "archived": false,
       "html_url": "https://github.com/huggingface/diffusers",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:14+08:00"
+      "fetched_at": "2026-12-16T19:50:47+08:00"
     },
     "xinntao/Real-ESRGAN": {
       "full_name": "xinntao/Real-ESRGAN",
-      "stars": 38179,
-      "forks": 4622,
-      "open_issues": 649,
+      "stars": 38195,
+      "forks": 4627,
+      "open_issues": 650,
       "pushed_at": "2024-08-06T13:15:18Z",
       "created_at": "2021-07-19T03:23:30Z",
       "description": "Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.",
@@ -133,11 +133,11 @@
       "archived": false,
       "html_url": "https://github.com/xinntao/Real-ESRGAN",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:15+08:00"
+      "fetched_at": "2026-12-16T19:50:47+08:00"
     },
     "hpcaitech/Open-Sora": {
       "full_name": "hpcaitech/Open-Sora",
-      "stars": 29983,
+      "stars": 29985,
       "forks": 3119,
       "open_issues": 16,
       "pushed_at": "2026-04-09T01:52:40Z",
@@ -148,11 +148,11 @@
       "archived": false,
       "html_url": "https://github.com/hpcaitech/Open-Sora",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:15+08:00"
+      "fetched_at": "2026-12-16T19:50:47+08:00"
     },
     "black-forest-labs/flux": {
       "full_name": "black-forest-labs/flux",
-      "stars": 26108,
+      "stars": 26110,
       "forks": 1942,
       "open_issues": 223,
       "pushed_at": "2025-07-31T13:58:55Z",
@@ -163,12 +163,12 @@
       "archived": false,
       "html_url": "https://github.com/black-forest-labs/flux",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:16+08:00"
+      "fetched_at": "2026-12-16T19:50:48+08:00"
     },
     "Wan-Video/Wan2.2": {
       "full_name": "Wan-Video/Wan2.2",
-      "stars": 20005,
-      "forks": 2789,
+      "stars": 20045,
+      "forks": 2811,
       "open_issues": 386,
       "pushed_at": "2026-09-21T06:16:22Z",
       "created_at": "2025-07-28T08:17:01Z",
@@ -178,11 +178,11 @@
       "archived": false,
       "html_url": "https://github.com/Wan-Video/Wan2.2",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:16+08:00"
+      "fetched_at": "2026-12-16T19:50:48+08:00"
     },
     "danielgatis/rembg": {
       "full_name": "danielgatis/rembg",
-      "stars": 26201,
+      "stars": 26208,
       "forks": 2583,
       "open_issues": 2,
       "pushed_at": "2026-12-15T15:17:05Z",
@@ -193,12 +193,12 @@
       "archived": false,
       "html_url": "https://github.com/danielgatis/rembg",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:17+08:00"
+      "fetched_at": "2026-12-16T19:50:48+08:00"
     },
     "Wan-Video/Wan2.1": {
       "full_name": "Wan-Video/Wan2.1",
-      "stars": 17648,
-      "forks": 4258,
+      "stars": 17655,
+      "forks": 4270,
       "open_issues": 402,
       "pushed_at": "2026-03-05T09:38:07Z",
       "created_at": "2025-02-25T11:49:33Z",
@@ -208,12 +208,12 @@
       "archived": false,
       "html_url": "https://github.com/Wan-Video/Wan2.1",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:17+08:00"
+      "fetched_at": "2026-12-16T19:50:48+08:00"
     },
     "Stability-AI/generative-models": {
       "full_name": "Stability-AI/generative-models",
-      "stars": 27364,
-      "forks": 3092,
+      "stars": 27363,
+      "forks": 3091,
       "open_issues": 337,
       "pushed_at": "2025-12-16T08:36:18Z",
       "created_at": "2023-06-22T00:36:35Z",
@@ -223,12 +223,12 @@
       "archived": false,
       "html_url": "https://github.com/Stability-AI/generative-models",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:17+08:00"
+      "fetched_at": "2026-12-16T19:50:49+08:00"
     },
     "lllyasviel/FramePack": {
       "full_name": "lllyasviel/FramePack",
       "stars": 17456,
-      "forks": 1770,
+      "forks": 1769,
       "open_issues": 503,
       "pushed_at": "2025-10-16T01:28:50Z",
       "created_at": "2025-04-12T14:45:22Z",
@@ -238,12 +238,12 @@
       "archived": false,
       "html_url": "https://github.com/lllyasviel/FramePack",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:18+08:00"
+      "fetched_at": "2026-12-16T19:50:49+08:00"
     },
     "guoyww/AnimateDiff": {
       "full_name": "guoyww/AnimateDiff",
-      "stars": 12308,
-      "forks": 1117,
+      "stars": 12307,
+      "forks": 1116,
       "open_issues": 320,
       "pushed_at": "2024-07-31T01:14:15Z",
       "created_at": "2023-06-17T11:14:28Z",
@@ -253,14 +253,14 @@
       "archived": false,
       "html_url": "https://github.com/guoyww/AnimateDiff",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:19+08:00"
+      "fetched_at": "2026-12-16T19:50:50+08:00"
     },
     "ltdrdata/ComfyUI-Manager": {
       "full_name": "Comfy-Org/ComfyUI-Manager",
-      "stars": 17106,
-      "forks": 2676,
-      "open_issues": 249,
-      "pushed_at": "2026-12-15T19:19:55Z",
+      "stars": 17105,
+      "forks": 2677,
+      "open_issues": 247,
+      "pushed_at": "2026-12-16T10:52:12Z",
       "created_at": "2023-04-23T14:36:09Z",
       "description": "ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information within ComfyUI.",
       "license": "GPL-3.0",
@@ -268,12 +268,12 @@
       "archived": false,
       "html_url": "https://github.com/Comfy-Org/ComfyUI-Manager",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:20+08:00"
+      "fetched_at": "2026-12-16T19:50:51+08:00"
     },
     "zai-org/CogVideo": {
       "full_name": "zai-org/CogVideo",
-      "stars": 13386,
-      "forks": 1426,
+      "stars": 13385,
+      "forks": 1424,
       "open_issues": 120,
       "pushed_at": "2025-11-04T11:19:04Z",
       "created_at": "2022-05-29T06:46:18Z",
@@ -283,14 +283,14 @@
       "archived": false,
       "html_url": "https://github.com/zai-org/CogVideo",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:20+08:00"
+      "fetched_at": "2026-12-16T19:50:51+08:00"
     },
     "modelscope/DiffSynth-Studio": {
       "full_name": "modelscope/DiffSynth-Studio",
-      "stars": 13507,
-      "forks": 1361,
-      "open_issues": 593,
-      "pushed_at": "2026-12-15T14:29:41Z",
+      "stars": 13506,
+      "forks": 1360,
+      "open_issues": 591,
+      "pushed_at": "2026-12-16T05:59:34Z",
       "created_at": "2023-12-07T16:52:15Z",
       "description": "Enjoy the magic of Diffusion models!",
       "license": "Apache-2.0",
@@ -298,12 +298,12 @@
       "archived": false,
       "html_url": "https://github.com/modelscope/DiffSynth-Studio",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:21+08:00"
+      "fetched_at": "2026-12-16T19:50:51+08:00"
     },
     "Tencent-Hunyuan/HunyuanVideo": {
       "full_name": "Tencent-Hunyuan/HunyuanVideo",
-      "stars": 12906,
-      "forks": 1433,
+      "stars": 12911,
+      "forks": 1434,
       "open_issues": 191,
       "pushed_at": "2026-10-08T08:57:37Z",
       "created_at": "2024-11-28T08:38:31Z",
@@ -313,13 +313,13 @@
       "archived": false,
       "html_url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:21+08:00"
+      "fetched_at": "2026-12-16T19:50:51+08:00"
     },
     "Tongyi-MAI/Z-Image": {
       "full_name": "Tongyi-MAI/Z-Image",
-      "stars": 12261,
-      "forks": 852,
-      "open_issues": 116,
+      "stars": 12265,
+      "forks": 853,
+      "open_issues": 117,
       "pushed_at": "2026-02-09T12:49:43Z",
       "created_at": "2025-11-26T09:18:10Z",
       "description": "",
@@ -328,14 +328,14 @@
       "archived": false,
       "html_url": "https://github.com/Tongyi-MAI/Z-Image",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:21+08:00"
+      "fetched_at": "2026-12-16T19:50:52+08:00"
     },
     "invoke-ai/InvokeAI": {
       "full_name": "invoke-ai/InvokeAI",
-      "stars": 29354,
+      "stars": 29362,
       "forks": 3167,
-      "open_issues": 341,
-      "pushed_at": "2026-12-15T19:36:51Z",
+      "open_issues": 346,
+      "pushed_at": "2026-12-15T22:02:59Z",
       "created_at": "2022-08-17T01:04:27Z",
       "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
       "license": "Apache-2.0",
@@ -343,12 +343,12 @@
       "archived": false,
       "html_url": "https://github.com/invoke-ai/InvokeAI",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:22+08:00"
+      "fetched_at": "2026-12-16T19:50:52+08:00"
     },
     "Lightricks/LTX-Video": {
       "full_name": "Lightricks/LTX-Video",
-      "stars": 11708,
-      "forks": 1296,
+      "stars": 11716,
+      "forks": 1299,
       "open_issues": 111,
       "pushed_at": "2026-11-02T19:25:43Z",
       "created_at": "2024-11-20T20:06:28Z",
@@ -358,12 +358,12 @@
       "archived": false,
       "html_url": "https://github.com/Lightricks/LTX-Video",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:22+08:00"
+      "fetched_at": "2026-12-16T19:50:52+08:00"
     },
     "NVlabs/Sana": {
       "full_name": "NVlabs/Sana",
-      "stars": 10039,
-      "forks": 832,
+      "stars": 10042,
+      "forks": 831,
       "open_issues": 147,
       "pushed_at": "2026-12-11T03:05:46Z",
       "created_at": "2024-10-11T20:19:45Z",
@@ -373,14 +373,14 @@
       "archived": false,
       "html_url": "https://github.com/NVlabs/Sana",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:23+08:00"
+      "fetched_at": "2026-12-16T19:50:53+08:00"
     },
     "ostris/ai-toolkit": {
       "full_name": "ostris/ai-toolkit",
-      "stars": 12858,
-      "forks": 1670,
-      "open_issues": 85,
-      "pushed_at": "2026-12-11T20:27:28Z",
+      "stars": 12869,
+      "forks": 1672,
+      "open_issues": 84,
+      "pushed_at": "2026-12-15T21:21:12Z",
       "created_at": "2023-07-05T18:45:11Z",
       "description": "The ultimate training toolkit for finetuning diffusion models",
       "license": "MIT",
@@ -388,11 +388,11 @@
       "archived": false,
       "html_url": "https://github.com/ostris/ai-toolkit",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:23+08:00"
+      "fetched_at": "2026-12-16T19:50:53+08:00"
     },
     "QwenLM/Qwen-Image": {
       "full_name": "QwenLM/Qwen-Image",
-      "stars": 8539,
+      "stars": 8540,
       "forks": 582,
       "open_issues": 243,
       "pushed_at": "2026-02-10T07:37:37Z",
@@ -403,13 +403,13 @@
       "archived": false,
       "html_url": "https://github.com/QwenLM/Qwen-Image",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:24+08:00"
+      "fetched_at": "2026-12-16T19:50:53+08:00"
     },
     "Lightricks/LTX-2": {
       "full_name": "Lightricks/LTX-2",
-      "stars": 10663,
-      "forks": 1719,
-      "open_issues": 29,
+      "stars": 10675,
+      "forks": 1721,
+      "open_issues": 30,
       "pushed_at": "2026-11-24T17:23:51Z",
       "created_at": "2026-01-03T13:16:29Z",
       "description": "Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.",
@@ -418,11 +418,11 @@
       "archived": false,
       "html_url": "https://github.com/Lightricks/LTX-2",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:24+08:00"
+      "fetched_at": "2026-12-16T19:50:53+08:00"
     },
     "deepseek-ai/Janus": {
       "full_name": "deepseek-ai/Janus",
-      "stars": 17772,
+      "stars": 17773,
       "forks": 2233,
       "open_issues": 184,
       "pushed_at": "2025-02-01T07:58:29Z",
@@ -433,11 +433,11 @@
       "archived": false,
       "html_url": "https://github.com/deepseek-ai/Janus",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:24+08:00"
+      "fetched_at": "2026-12-16T19:50:54+08:00"
     },
     "LykosAI/StabilityMatrix": {
       "full_name": "LykosAI/StabilityMatrix",
-      "stars": 9138,
+      "stars": 9141,
       "forks": 636,
       "open_issues": 183,
       "pushed_at": "2026-12-12T02:58:29Z",
@@ -448,7 +448,7 @@
       "archived": false,
       "html_url": "https://github.com/LykosAI/StabilityMatrix",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:25+08:00"
+      "fetched_at": "2026-12-16T19:50:54+08:00"
     },
     "ToTheBeginning/PuLID": {
       "full_name": "ToTheBeginning/PuLID",
@@ -463,7 +463,7 @@
       "archived": false,
       "html_url": "https://github.com/ToTheBeginning/PuLID",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:25+08:00"
+      "fetched_at": "2026-12-16T19:50:55+08:00"
     },
     "PixArt-alpha/PixArt": {
       "full_name": "PixArt-alpha/PixArt-alpha",
@@ -478,7 +478,7 @@
       "archived": false,
       "html_url": "https://github.com/PixArt-alpha/PixArt-alpha",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:26+08:00"
+      "fetched_at": "2026-12-16T19:50:55+08:00"
     },
     "ByteDance-Seed/Bagel": {
       "full_name": "ByteDance-Seed/Bagel",
@@ -493,7 +493,7 @@
       "archived": false,
       "html_url": "https://github.com/ByteDance-Seed/Bagel",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:27+08:00"
+      "fetched_at": "2026-12-16T19:50:55+08:00"
     },
     "kijai/ComfyUI-WanVideoWrapper": {
       "full_name": "kijai/ComfyUI-WanVideoWrapper",
@@ -508,11 +508,11 @@
       "archived": false,
       "html_url": "https://github.com/kijai/ComfyUI-WanVideoWrapper",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:27+08:00"
+      "fetched_at": "2026-12-16T19:50:56+08:00"
     },
     "city96/ComfyUI-GGUF": {
       "full_name": "city96/ComfyUI-GGUF",
-      "stars": 4344,
+      "stars": 4346,
       "forks": 474,
       "open_issues": 256,
       "pushed_at": "2026-01-12T13:02:18Z",
@@ -523,11 +523,11 @@
       "archived": false,
       "html_url": "https://github.com/city96/ComfyUI-GGUF",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:28+08:00"
+      "fetched_at": "2026-12-16T19:50:56+08:00"
     },
     "Kwai-Kolors/Kolors": {
       "full_name": "Kwai-Kolors/Kolors",
-      "stars": 4591,
+      "stars": 4590,
       "forks": 357,
       "open_issues": 146,
       "pushed_at": "2024-11-13T05:17:23Z",
@@ -538,12 +538,12 @@
       "archived": false,
       "html_url": "https://github.com/Kwai-Kolors/Kolors",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:28+08:00"
+      "fetched_at": "2026-12-16T19:50:57+08:00"
     },
     "MiniMax-AI/MiniMax-H3": {
       "full_name": "MiniMax-AI/MiniMax-H3",
-      "stars": 12727,
-      "forks": 981,
+      "stars": 12754,
+      "forks": 984,
       "open_issues": 57,
       "pushed_at": "2026-10-28T10:13:58Z",
       "created_at": "2026-07-30T08:41:09Z",
@@ -553,11 +553,11 @@
       "archived": false,
       "html_url": "https://github.com/MiniMax-AI/MiniMax-H3",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:28+08:00"
+      "fetched_at": "2026-12-16T19:50:57+08:00"
     },
     "Tencent-Hunyuan/HunyuanImage-3.0": {
       "full_name": "Tencent-Hunyuan/HunyuanImage-3.0",
-      "stars": 3319,
+      "stars": 3320,
       "forks": 197,
       "open_issues": 56,
       "pushed_at": "2026-06-23T13:12:44Z",
@@ -568,7 +568,7 @@
       "archived": false,
       "html_url": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:29+08:00"
+      "fetched_at": "2026-12-16T19:50:57+08:00"
     },
     "black-forest-labs/flux2": {
       "full_name": "black-forest-labs/flux2",
@@ -583,12 +583,12 @@
       "archived": false,
       "html_url": "https://github.com/black-forest-labs/flux2",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:29+08:00"
+      "fetched_at": "2026-12-16T19:50:58+08:00"
     },
     "HiDream-ai/HiDream-I1": {
       "full_name": "HiDream-ai/HiDream-I1",
       "stars": 2514,
-      "forks": 243,
+      "forks": 244,
       "open_issues": 57,
       "pushed_at": "2025-07-16T14:38:13Z",
       "created_at": "2025-04-06T07:18:20Z",
@@ -598,12 +598,12 @@
       "archived": false,
       "html_url": "https://github.com/HiDream-ai/HiDream-I1",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:30+08:00"
+      "fetched_at": "2026-12-16T19:50:58+08:00"
     },
     "meituan-longcat/LongCat-Video": {
       "full_name": "meituan-longcat/LongCat-Video",
-      "stars": 9940,
-      "forks": 1773,
+      "stars": 9945,
+      "forks": 1774,
       "open_issues": 98,
       "pushed_at": "2026-11-15T02:57:51Z",
       "created_at": "2025-10-25T06:49:49Z",
@@ -613,7 +613,7 @@
       "archived": false,
       "html_url": "https://github.com/meituan-longcat/LongCat-Video",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:31+08:00"
+      "fetched_at": "2026-12-16T19:50:59+08:00"
     },
     "Stability-AI/sd3.5": {
       "full_name": "Stability-AI/sd3.5",
@@ -628,7 +628,7 @@
       "archived": false,
       "html_url": "https://github.com/Stability-AI/sd3.5",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:31+08:00"
+      "fetched_at": "2026-12-16T19:50:59+08:00"
     },
     "PKU-YuanGroup/OpenS2V-Nexus": {
       "full_name": "PKU-YuanGroup/OpenS2V-Nexus",
@@ -643,7 +643,7 @@
       "archived": false,
       "html_url": "https://github.com/PKU-YuanGroup/OpenS2V-Nexus",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:31+08:00"
+      "fetched_at": "2026-12-16T19:50:59+08:00"
     },
     "kandinskylab/kandinsky-5": {
       "full_name": "kandinskylab/kandinsky-5",
@@ -658,7 +658,7 @@
       "archived": false,
       "html_url": "https://github.com/kandinskylab/kandinsky-5",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:32+08:00"
+      "fetched_at": "2026-12-16T19:51:00+08:00"
     },
     "zai-org/GLM-Image": {
       "full_name": "zai-org/GLM-Image",
@@ -673,12 +673,12 @@
       "archived": false,
       "html_url": "https://github.com/zai-org/GLM-Image",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:32+08:00"
+      "fetched_at": "2026-12-16T19:51:00+08:00"
     },
     "zai-org/SCAIL": {
       "full_name": "zai-org/SCAIL",
-      "stars": 1073,
-      "forks": 63,
+      "stars": 1072,
+      "forks": 62,
       "open_issues": 7,
       "pushed_at": "2026-05-06T14:59:54Z",
       "created_at": "2025-12-01T06:42:54Z",
@@ -688,7 +688,7 @@
       "archived": false,
       "html_url": "https://github.com/zai-org/SCAIL",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:32+08:00"
+      "fetched_at": "2026-12-16T19:51:00+08:00"
     },
     "meituan-longcat/LongCat-Image": {
       "full_name": "meituan-longcat/LongCat-Image",
@@ -703,11 +703,11 @@
       "archived": false,
       "html_url": "https://github.com/meituan-longcat/LongCat-Image",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:33+08:00"
+      "fetched_at": "2026-12-16T19:51:01+08:00"
     },
     "tencent-ailab/IP-Adapter": {
       "full_name": "tencent-ailab/IP-Adapter",
-      "stars": 6733,
+      "stars": 6734,
       "forks": 434,
       "open_issues": 301,
       "pushed_at": "2024-06-28T02:47:03Z",
@@ -718,12 +718,12 @@
       "archived": false,
       "html_url": "https://github.com/tencent-ailab/IP-Adapter",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:18+08:00"
+      "fetched_at": "2026-12-16T19:50:49+08:00"
     },
     "instantX-research/InstantID": {
       "full_name": "instantX-research/InstantID",
-      "stars": 11990,
-      "forks": 883,
+      "stars": 11987,
+      "forks": 882,
       "open_issues": 187,
       "pushed_at": "2024-07-18T04:12:48Z",
       "created_at": "2023-12-11T13:16:04Z",
@@ -733,11 +733,11 @@
       "archived": false,
       "html_url": "https://github.com/instantX-research/InstantID",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:19+08:00"
+      "fetched_at": "2026-12-16T19:50:50+08:00"
     },
     "Stability-AI/StableSwarmUI": {
       "full_name": "Stability-AI/StableSwarmUI",
-      "stars": 4938,
+      "stars": 4939,
       "forks": 403,
       "open_issues": 67,
       "pushed_at": "2026-10-15T03:59:33Z",
@@ -748,13 +748,13 @@
       "archived": false,
       "html_url": "https://github.com/Stability-AI/StableSwarmUI",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:25+08:00"
+      "fetched_at": "2026-12-16T19:50:54+08:00"
     },
     "wide-trace/open-higgsfield": {
       "full_name": "wide-trace/open-higgsfield",
-      "stars": 10310,
-      "forks": 1773,
-      "open_issues": 58,
+      "stars": 10549,
+      "forks": 1785,
+      "open_issues": 59,
       "pushed_at": "2026-09-17T01:53:26Z",
       "created_at": "2026-08-26T06:09:58Z",
       "description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
@@ -763,11 +763,11 @@
       "archived": false,
       "html_url": "https://github.com/wide-trace/open-higgsfield",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:27+08:00"
+      "fetched_at": "2026-12-16T19:50:56+08:00"
     },
     "QwenLM/Qwen-Image-2.1": {
       "full_name": "QwenLM/Qwen-Image-2.1",
-      "stars": 2356,
+      "stars": 2364,
       "forks": 177,
       "open_issues": 26,
       "pushed_at": "2026-12-14T06:08:18Z",
@@ -778,7 +778,7 @@
       "archived": false,
       "html_url": "https://github.com/QwenLM/Qwen-Image-2.1",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:30+08:00"
+      "fetched_at": "2026-12-16T19:50:58+08:00"
     },
     "nkxx188/ComfyUI-MiniMaxH3-Easy": {
       "full_name": "nkxx188/ComfyUI-MiniMaxH3-Easy",
@@ -793,11 +793,11 @@
       "archived": false,
       "html_url": "https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:33+08:00"
+      "fetched_at": "2026-12-16T19:51:01+08:00"
     },
     "SandAI-org/MAGI-2-preview": {
       "full_name": "SandAI-org/MAGI-2-preview",
-      "stars": 998,
+      "stars": 1000,
       "forks": 54,
       "open_issues": 9,
       "pushed_at": "2026-08-06T11:44:20Z",
@@ -808,7 +808,7 @@
       "archived": false,
       "html_url": "https://github.com/SandAI-org/MAGI-2-preview",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:34+08:00"
+      "fetched_at": "2026-12-16T19:51:02+08:00"
     },
     "AlibabaResearch/SparkDiffusion": {
       "full_name": "AlibabaResearch/SparkDiffusion",
@@ -827,7 +827,7 @@
     },
     "nihui/qwenimage-ncnn-vulkan": {
       "full_name": "nihui/qwenimage-ncnn-vulkan",
-      "stars": 377,
+      "stars": 378,
       "forks": 24,
       "open_issues": 12,
       "pushed_at": "2026-12-14T11:55:03Z",
@@ -838,7 +838,7 @@
       "archived": false,
       "html_url": "https://github.com/nihui/qwenimage-ncnn-vulkan",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:38+08:00"
+      "fetched_at": "2026-12-16T19:51:04+08:00"
     },
     "AMAP-ML/DreamX-Creator": {
       "full_name": "AMAP-ML/DreamX-Creator",
@@ -853,7 +853,7 @@
       "archived": false,
       "html_url": "https://github.com/AMAP-ML/DreamX-Creator",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:39+08:00"
+      "fetched_at": "2026-12-16T19:51:05+08:00"
     },
     "zylwithxy/HRDiT": {
       "full_name": "zylwithxy/HRDiT",
@@ -868,13 +868,13 @@
       "archived": false,
       "html_url": "https://github.com/zylwithxy/HRDiT",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:40+08:00"
+      "fetched_at": "2026-12-16T19:51:05+08:00"
     },
     "xmarre/ComfyUI-Spectrum-MiniMax-H3": {
       "full_name": "xmarre/ComfyUI-Spectrum-MiniMax-H3",
       "stars": 732,
       "forks": 51,
-      "open_issues": 19,
+      "open_issues": 20,
       "pushed_at": "2026-11-17T21:58:37Z",
       "created_at": "2026-08-03T20:51:37Z",
       "description": "Training-free Spectrum acceleration for ComfyUI’s native MiniMax H3 audio-video model. Uses Chebyshev ridge feature forecasting to skip selected H3 transformer evaluations, with adaptive scheduling, sampler-aware support for Euler, ER-SDE, RES, SEEDS and SA-Solver, CPU/VRAM history storage, and fail-closed native fallbacks.",
@@ -883,11 +883,11 @@
       "archived": false,
       "html_url": "https://github.com/xmarre/ComfyUI-Spectrum-MiniMax-H3",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:34+08:00"
+      "fetched_at": "2026-12-16T19:51:01+08:00"
     },
     "StreamEval/StreamEval": {
       "full_name": "StreamEval/StreamEval",
-      "stars": 586,
+      "stars": 587,
       "forks": 9,
       "open_issues": 0,
       "pushed_at": "2026-10-25T10:35:22Z",
@@ -898,7 +898,7 @@
       "archived": false,
       "html_url": "https://github.com/StreamEval/StreamEval",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:35+08:00"
+      "fetched_at": "2026-12-16T19:51:02+08:00"
     },
     "TaoLiveAIGC/TaoMate": {
       "full_name": "TaoLiveAIGC/TaoMate",
@@ -913,7 +913,7 @@
       "archived": false,
       "html_url": "https://github.com/TaoLiveAIGC/TaoMate",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:36+08:00"
+      "fetched_at": "2026-12-16T19:51:03+08:00"
     },
     "ukr8b3g-cmyk/ComfyUI-H3-Continuum": {
       "full_name": "ukr8b3g-cmyk/ComfyUI-H3-Continuum",
@@ -928,13 +928,13 @@
       "archived": false,
       "html_url": "https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:41+08:00"
+      "fetched_at": "2026-12-16T19:51:06+08:00"
     },
     "MiniMax-AI/MiniMax-H3-Image": {
       "full_name": "MiniMax-AI/MiniMax-H3-Image",
-      "stars": 570,
-      "forks": 33,
-      "open_issues": 5,
+      "stars": 571,
+      "forks": 34,
+      "open_issues": 8,
       "pushed_at": "2026-11-11T18:48:54Z",
       "created_at": "2026-11-09T17:11:00Z",
       "description": "MiniMax-H3-Image, an open-weight model for 16-megapixel image generation and editing.",
@@ -943,7 +943,7 @@
       "archived": false,
       "html_url": "https://github.com/MiniMax-AI/MiniMax-H3-Image",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:39+08:00"
+      "fetched_at": "2026-12-16T19:51:05+08:00"
     },
     "brave-plum-co/leonardo-ai-desktop": {
       "full_name": "brave-plum-co/leonardo-ai-desktop",
@@ -962,7 +962,7 @@
     },
     "beckettharriman/openfill": {
       "full_name": "beckettharriman/openfill",
-      "stars": 393,
+      "stars": 397,
       "forks": 27,
       "open_issues": 12,
       "pushed_at": "2026-11-26T20:05:02Z",
@@ -973,7 +973,7 @@
       "archived": false,
       "html_url": "https://github.com/beckettharriman/openfill",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:43+08:00"
+      "fetched_at": "2026-12-16T19:51:07+08:00"
     },
     "Aroralayla99/capcut-seedance-win": {
       "full_name": "Aroralayla99/capcut-seedance-win",
@@ -1037,9 +1037,9 @@
     },
     "AbrahamPaulJ/nightmare-mobile": {
       "full_name": "AbrahamPaulJ/nightmare-mobile",
-      "stars": 459,
-      "forks": 47,
-      "open_issues": 10,
+      "stars": 463,
+      "forks": 48,
+      "open_issues": 11,
       "pushed_at": "2026-12-14T06:00:53Z",
       "created_at": "2026-09-07T10:08:28Z",
       "description": "On-device, ComfyUI-style node graph for image/video/music generation on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 & MOSS Image. Inpainting, outpainting, ControlNet, LoRA, IP-Adapter, LivePortrait, music models. Fully offline, no server, no account.",
@@ -1048,7 +1048,7 @@
       "archived": false,
       "html_url": "https://github.com/AbrahamPaulJ/nightmare-mobile",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:41+08:00"
+      "fetched_at": "2026-12-16T19:51:06+08:00"
     },
     "fujc683/seedance-2-5-flash-camera-movements": {
       "full_name": "fujc683/seedance-2-5-flash-camera-movements",
@@ -1063,11 +1063,11 @@
       "archived": false,
       "html_url": "https://github.com/fujc683/seedance-2-5-flash-camera-movements",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:36+08:00"
+      "fetched_at": "2026-12-16T19:51:03+08:00"
     },
     "rinste/turbo-mlx": {
       "full_name": "rinste/turbo-mlx",
-      "stars": 365,
+      "stars": 366,
       "forks": 48,
       "open_issues": 6,
       "pushed_at": "2026-12-13T16:28:10Z",
@@ -1078,7 +1078,7 @@
       "archived": false,
       "html_url": "https://github.com/rinste/turbo-mlx",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:43+08:00"
+      "fetched_at": "2026-12-16T19:51:08+08:00"
     },
     "haticescott326/comfyui": {
       "full_name": "haticescott326/comfyui",
@@ -1097,8 +1097,8 @@
     },
     "lemomo-ai/lemo-animi": {
       "full_name": "lemomo-ai/lemo-animi",
-      "stars": 612,
-      "forks": 65,
+      "stars": 618,
+      "forks": 66,
       "open_issues": 0,
       "pushed_at": "2026-11-23T04:53:46Z",
       "created_at": "2026-11-16T05:03:11Z",
@@ -1108,7 +1108,7 @@
       "archived": false,
       "html_url": "https://github.com/lemomo-ai/lemo-animi",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:42+08:00"
+      "fetched_at": "2026-12-16T19:51:07+08:00"
     },
     "orlovchinedu/adobe-firefly": {
       "full_name": "orlovchinedu/adobe-firefly",
@@ -1138,11 +1138,11 @@
       "archived": false,
       "html_url": "https://github.com/Steller-Chen/VideoRSI-code",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:42+08:00"
+      "fetched_at": "2026-12-16T19:51:07+08:00"
     },
     "hokindeng/omni-reason": {
       "full_name": "hokindeng/omni-reason",
-      "stars": 674,
+      "stars": 677,
       "forks": 26,
       "open_issues": 1,
       "pushed_at": "2026-12-09T12:12:30Z",
@@ -1153,12 +1153,12 @@
       "archived": false,
       "html_url": "https://github.com/hokindeng/omni-reason",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:38+08:00"
+      "fetched_at": "2026-12-16T19:51:04+08:00"
     },
     "Tencent-Hunyuan/MovieRoll": {
       "full_name": "Tencent-Hunyuan/MovieRoll",
-      "stars": 792,
-      "forks": 37,
+      "stars": 807,
+      "forks": 38,
       "open_issues": 7,
       "pushed_at": "2026-12-14T19:07:17Z",
       "created_at": "2026-11-11T07:35:36Z",
@@ -1168,7 +1168,7 @@
       "archived": false,
       "html_url": "https://github.com/Tencent-Hunyuan/MovieRoll",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:34+08:00"
+      "fetched_at": "2026-12-16T19:51:01+08:00"
     },
     "LynnReal-AI/LynnReal-Omni": {
       "full_name": "LynnReal-AI/LynnReal-Omni",
@@ -1183,11 +1183,11 @@
       "archived": false,
       "html_url": "https://github.com/LynnReal-AI/LynnReal-Omni",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:44+08:00"
+      "fetched_at": "2026-12-16T19:51:08+08:00"
     },
     "ideogram-oss/ideogram4.6": {
       "full_name": "ideogram-oss/ideogram4.6",
-      "stars": 346,
+      "stars": 353,
       "forks": 29,
       "open_issues": 18,
       "pushed_at": "2026-12-09T18:28:12Z",
@@ -1198,13 +1198,13 @@
       "archived": false,
       "html_url": "https://github.com/ideogram-oss/ideogram4.6",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:40+08:00"
+      "fetched_at": "2026-12-16T19:51:06+08:00"
     },
     "OpenSenseNova/SenseNova-Realita": {
       "full_name": "OpenSenseNova/SenseNova-Realita",
-      "stars": 397,
-      "forks": 34,
-      "open_issues": 1,
+      "stars": 425,
+      "forks": 38,
+      "open_issues": 0,
       "pushed_at": "2026-12-11T06:41:38Z",
       "created_at": "2026-12-02T07:39:21Z",
       "description": "Real-Time Streaming Audio-Video Generation for Interactive Digital Humans",
@@ -1213,7 +1213,7 @@
       "archived": false,
       "html_url": "https://github.com/OpenSenseNova/SenseNova-Realita",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:37+08:00"
+      "fetched_at": "2026-12-16T19:51:03+08:00"
     },
     "dayuwang401/VidRouteBench": {
       "full_name": "dayuwang401/VidRouteBench",
@@ -1228,45 +1228,60 @@
       "archived": false,
       "html_url": "https://github.com/dayuwang401/VidRouteBench",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:43+08:00"
+      "fetched_at": "2026-12-16T19:51:08+08:00"
+    },
+    "phil-haderer/pxc": {
+      "full_name": "phil-haderer/pxc",
+      "stars": 304,
+      "forks": 25,
+      "open_issues": 1,
+      "pushed_at": "2026-12-16T11:45:50Z",
+      "created_at": "2026-11-17T11:03:38Z",
+      "description": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows, Linux and now also on macOS (beta)",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "archived": false,
+      "html_url": "https://github.com/phil-haderer/pxc",
+      "source": "api",
+      "fetched_at": "2026-12-16T19:51:07+08:00"
     }
   },
   "hf": {
     "black-forest-labs/FLUX.2-dev": {
-      "likes": 2677,
-      "downloads": 310779,
+      "likes": 2682,
+      "downloads": 310110,
       "last_modified": "2026-11-19T14:20:59.000Z",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:44+08:00"
+      "fetched_at": "2026-12-16T19:51:08+08:00"
     },
     "black-forest-labs/FLUX.1-dev": {
-      "likes": 16268,
-      "downloads": 285771,
+      "likes": 16276,
+      "downloads": 293657,
       "last_modified": "2026-11-19T14:41:01.000Z",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:44+08:00"
+      "fetched_at": "2026-12-16T19:51:08+08:00"
     },
     "Qwen/Qwen-Image": {
-      "likes": 2700,
-      "downloads": 395823,
+      "likes": 2701,
+      "downloads": 390201,
       "last_modified": "2025-08-18T02:42:19.000Z",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:44+08:00"
+      "fetched_at": "2026-12-16T19:51:08+08:00"
     },
     "Tongyi-MAI/Z-Image-Turbo": {
-      "likes": 5414,
-      "downloads": 849041,
+      "likes": 5417,
+      "downloads": 847699,
       "last_modified": "2026-01-30T16:58:07.000Z",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:44+08:00"
+      "fetched_at": "2026-12-16T19:51:09+08:00"
     },
     "Wan-AI/Wan2.2-T2V-A14B": {
       "likes": 667,
-      "downloads": 7782,
+      "downloads": 7777,
       "last_modified": "2025-08-07T09:43:34.000Z",
       "source": "api",
-      "fetched_at": "2026-12-16T03:43:44+08:00"
+      "fetched_at": "2026-12-16T19:51:09+08:00"
     }
   },
-  "generated": "2026-12-16 03:43 (UTC+8)"
+  "generated": "2026-12-16 19:51 (UTC+8)"
 }

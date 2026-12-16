@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16 03:42 (UTC+8)",
+  "generated": "2026-12-16 19:50 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 32,
+  "count": 33,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -1180,6 +1180,43 @@
       "source_query": "\"text-to-video\" in:name,description stars:>200",
       "source_stars": 301,
       "source_relevance": 52.6,
+      "source_created": "2026-11-17"
+    },
+    {
+      "id": "auto-phil-haderer-pxc",
+      "name": "pxc",
+      "alias": "自动收录 · 待复核",
+      "category": "edit",
+      "type": "open",
+      "org": "phil-haderer",
+      "desc": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows, Linux and now also ",
+      "links": {
+        "home": "https://github.com/phil-haderer/pxc",
+        "github": "https://github.com/phil-haderer/pxc"
+      },
+      "github": "phil-haderer/pxc",
+      "license": "Apache-2.0",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Python"
+      ],
+      "added": "2026-12-16",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 304,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-16 19:50",
+      "review_status": "pending",
+      "source_query": "\"text-to-image\" in:name,description stars:>200",
+      "source_stars": 304,
+      "source_relevance": 77.7,
       "source_created": "2026-11-17"
     }
   ]
