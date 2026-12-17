@@ -1,8 +1,8 @@
 # 新资源自动收录报告
 
-生成时间：2026-12-16 19:50 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-18）
+生成时间：2026-12-17 14:16 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-19）
 
-本轮命中 **33** 个仓库：**自动收录 1 个**、护栏拒绝 17 个、已在榜 15 个；自动收录层目前共 **33** 条。
+本轮命中 **34** 个仓库：**自动收录 1 个**、护栏拒绝 17 个、已在榜 16 个；自动收录层目前共 **34** 条。
 
 > 符合护栏的候选已由 `scripts/discover.py` 自动写入 `data/auto_tools.json` 并进入榜单，带「自动收录 · 待复核」标记。**人工清单 `data/tools.json` 不会被脚本改写**。维护者可把优质条目转正（移入 tools.json）或删掉下架，方法见 CONTRIBUTING.md。
 
@@ -10,23 +10,23 @@
 
 | # | 仓库 | Stars | 推断分类 | 收录时间 | 链接 |
 |---|---|---|---|---|---|
-| 1 | phil-haderer/pxc | 304 | edit | 2026-12-16 19:50 | [GitHub](https://github.com/phil-haderer/pxc) |
+| 1 | MassLab-SII/WorldAAKit | 306 | video_model | 2026-12-17 14:16 | [GitHub](https://github.com/MassLab-SII/WorldAAKit) |
 
 ## 被护栏拒绝（17）
 
 | 仓库 | Stars | 拒绝原因 |
 |---|---|---|
-| czg86389-hub/muse2api | 2,283 | 命中排除词「逆向」 |
-| lemomo-ai/lemo-opuscar | 30,186 | 命中排除词「claude code」 |
-| Noniv/abyssal-garden | 3,359 | 未命中生图 / 生视频关键词 |
-| masonmosen/muse-video-prompt-skill | 847 | 命中排除词「skill for」 |
-| code-video-model/CodeVideoModel | 811 | 简介过短（30 < 45 字），信息不足 |
+| czg86389-hub/muse2api | 2,313 | 命中排除词「逆向」 |
+| lemomo-ai/lemo-opuscar | 30,395 | 命中排除词「claude code」 |
+| Noniv/abyssal-garden | 3,363 | 未命中生图 / 生视频关键词 |
+| masonmosen/muse-video-prompt-skill | 871 | 命中排除词「skill for」 |
+| code-video-model/CodeVideoModel | 814 | 简介过短（30 < 45 字），信息不足 |
 | nihui/h3image-ncnn-vulkan | 220 | Stars 220 低于阈值 300 |
 | iamyoki/qwen-image-2.1-skill | 220 | Stars 220 低于阈值 300 |
-| cloveric/claude-drawing-skill | 678 | 命中排除词「skill for」 |
-| blendi-remade/prompt2rig | 643 | 命中排除词「rigged」 |
+| cloveric/claude-drawing-skill | 683 | 命中排除词「skill for」 |
+| blendi-remade/prompt2rig | 644 | 命中排除词「rigged」 |
 | qianshuixia/shrimpreel | 499 | 命中排除词「saas」 |
-| glincker/awesome-selfhosted-ai | 303 | 命中排除词「awesome-」 |
+| glincker/awesome-selfhosted-ai | 321 | 命中排除词「awesome-」 |
 | blixvip/html-anime | 285 | Stars 285 低于阈值 300 |
 | patch-gg/trompe | 260 | Stars 260 低于阈值 300 |
 | silverdugongenhance/PromptReel | 208 | Stars 208 低于阈值 300 |
@@ -38,6 +38,7 @@
 
 | 仓库 | Stars | 分类 | 收录时间 |
 |---|---|---|---|
+| MassLab-SII/WorldAAKit | 306 | video_model | 2026-12-17 14:16 |
 | phil-haderer/pxc | 304 | edit | 2026-12-16 19:50 |
 | dayuwang401/VidRouteBench | 301 | resource | 2026-12-16 03:42 |
 | OpenSenseNova/SenseNova-Realita | 365 | video_model | 2026-12-14 22:37 |

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16 19:50 (UTC+8)",
+  "generated": "2026-12-17 14:16 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 33,
+  "count": 34,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -1218,6 +1218,43 @@
       "source_stars": 304,
       "source_relevance": 77.7,
       "source_created": "2026-11-17"
+    },
+    {
+      "id": "auto-masslab-sii-worldaakit",
+      "name": "WorldAAKit",
+      "alias": "自动收录 · 待复核",
+      "category": "video_model",
+      "type": "open",
+      "org": "MassLab-SII",
+      "desc": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
+      "links": {
+        "home": "https://github.com/MassLab-SII/WorldAAKit",
+        "github": "https://github.com/MassLab-SII/WorldAAKit"
+      },
+      "github": "MassLab-SII/WorldAAKit",
+      "license": "Apache-2.0",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Python"
+      ],
+      "added": "2026-12-17",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 306,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-17 14:16",
+      "review_status": "pending",
+      "source_query": "\"video generation\" in:description stars:>300",
+      "source_stars": 306,
+      "source_relevance": 67.7,
+      "source_created": "2026-12-08"
     }
   ]
 }
