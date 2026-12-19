@@ -1,34 +1,36 @@
 # 新资源自动收录报告
 
-生成时间：2026-12-18 13:41 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-20）
+生成时间：2026-12-19 13:30 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-21）
 
-本轮命中 **33** 个仓库：**自动收录 0 个**、护栏拒绝 17 个、已在榜 16 个；自动收录层目前共 **34** 条。
+本轮命中 **37** 个仓库：**自动收录 1 个**、护栏拒绝 19 个、已在榜 17 个；自动收录层目前共 **35** 条。
 
 > 符合护栏的候选已由 `scripts/discover.py` 自动写入 `data/auto_tools.json` 并进入榜单，带「自动收录 · 待复核」标记。**人工清单 `data/tools.json` 不会被脚本改写**。维护者可把优质条目转正（移入 tools.json）或删掉下架，方法见 CONTRIBUTING.md。
 
-## 本轮自动收录（0）
+## 本轮自动收录（1）
 
 | # | 仓库 | Stars | 推断分类 | 收录时间 | 链接 |
 |---|---|---|---|---|---|
-| — | 本轮无符合条件的新仓库 | — | — | — | — |
+| 1 | inclusionAI/CodeWorldModel | 549 | video_model | 2026-12-19 13:30 | [GitHub](https://github.com/inclusionAI/CodeWorldModel) |
 
-## 被护栏拒绝（17）
+## 被护栏拒绝（19）
 
 | 仓库 | Stars | 拒绝原因 |
 |---|---|---|
-| czg86389-hub/muse2api | 2,365 | 命中排除词「逆向」 |
-| lemomo-ai/lemo-opuscar | 30,675 | 命中排除词「claude code」 |
-| Noniv/abyssal-garden | 3,372 | 未命中生图 / 生视频关键词 |
-| masonmosen/muse-video-prompt-skill | 900 | 命中排除词「skill for」 |
-| code-video-model/CodeVideoModel | 815 | 简介过短（30 < 45 字），信息不足 |
-| nihui/h3image-ncnn-vulkan | 222 | Stars 222 低于阈值 300 |
+| czg86389-hub/muse2api | 2,429 | 命中排除词「逆向」 |
+| vipeak/vipeak-ai-intro | 436 | 命中排除词「nsfw」 |
+| lemomo-ai/lemo-opuscar | 30,907 | 命中排除词「claude code」 |
+| Noniv/abyssal-garden | 3,384 | 未命中生图 / 生视频关键词 |
+| masonmosen/muse-video-prompt-skill | 933 | 命中排除词「skill for」 |
+| code-video-model/CodeVideoModel | 814 | 简介过短（30 < 45 字），信息不足 |
+| nihui/h3image-ncnn-vulkan | 223 | Stars 223 低于阈值 300 |
+| cloveric/claude-drawing-skill | 702 | 命中排除词「skill for」 |
 | iamyoki/qwen-image-2.1-skill | 220 | Stars 220 低于阈值 300 |
-| cloveric/claude-drawing-skill | 696 | 命中排除词「skill for」 |
 | blendi-remade/prompt2rig | 644 | 命中排除词「rigged」 |
-| qianshuixia/shrimpreel | 499 | 命中排除词「saas」 |
-| glincker/awesome-selfhosted-ai | 326 | 命中排除词「awesome-」 |
-| blixvip/html-anime | 286 | Stars 286 低于阈值 300 |
-| patch-gg/trompe | 260 | Stars 260 低于阈值 300 |
+| qianshuixia/shrimpreel | 500 | 命中排除词「saas」 |
+| glincker/awesome-selfhosted-ai | 332 | 命中排除词「awesome-」 |
+| blixvip/html-anime | 287 | Stars 287 低于阈值 300 |
+| patch-gg/trompe | 261 | Stars 261 低于阈值 300 |
+| aisite209-dev/ai-model | 525 | 命中排除词「porn」 |
 | silverdugongenhance/PromptReel | 208 | Stars 208 低于阈值 300 |
 | fujc683/cheap-video-api | 434 | 命中排除词「-api」 |
 | fujc683/seedance-2-5-flash-api | 432 | 命中排除词「-api」 |
@@ -38,6 +40,7 @@
 
 | 仓库 | Stars | 分类 | 收录时间 |
 |---|---|---|---|
+| inclusionAI/CodeWorldModel | 549 | video_model | 2026-12-19 13:30 |
 | MassLab-SII/WorldAAKit | 306 | video_model | 2026-12-17 14:16 |
 | phil-haderer/pxc | 304 | edit | 2026-12-16 19:50 |
 | dayuwang401/VidRouteBench | 301 | resource | 2026-12-16 03:42 |

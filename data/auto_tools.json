@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18 13:41 (UTC+8)",
+  "generated": "2026-12-19 13:30 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 34,
+  "count": 35,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -1255,6 +1255,43 @@
       "source_stars": 306,
       "source_relevance": 67.7,
       "source_created": "2026-12-08"
+    },
+    {
+      "id": "auto-inclusionai-codeworldmodel",
+      "name": "CodeWorldModel",
+      "alias": "自动收录 · 待复核",
+      "category": "video_model",
+      "type": "open",
+      "org": "inclusionAI",
+      "desc": "Towards Infinite Controllable Video Generation",
+      "links": {
+        "home": "https://github.com/inclusionAI/CodeWorldModel",
+        "github": "https://github.com/inclusionAI/CodeWorldModel"
+      },
+      "github": "inclusionAI/CodeWorldModel",
+      "license": "Apache-2.0",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Python"
+      ],
+      "added": "2026-12-19",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 549,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-19 13:30",
+      "review_status": "pending",
+      "source_query": "\"video generation\" in:description stars:>300",
+      "source_stars": 549,
+      "source_relevance": 72.8,
+      "source_created": "2026-11-11"
     }
   ]
 }
