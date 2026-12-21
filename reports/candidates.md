@@ -1,6 +1,6 @@
 # 新资源自动收录报告
 
-生成时间：2026-12-20 13:25 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-22）
+生成时间：2026-12-21 13:58 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-23）
 
 本轮命中 **37** 个仓库：**自动收录 0 个**、护栏拒绝 19 个、已在榜 18 个；自动收录层目前共 **35** 条。
 
@@ -16,25 +16,25 @@
 
 | 仓库 | Stars | 拒绝原因 |
 |---|---|---|
-| czg86389-hub/muse2api | 2,472 | 命中排除词「逆向」 |
+| czg86389-hub/muse2api | 2,512 | 命中排除词「逆向」 |
 | vipeak/vipeak-ai-intro | 436 | 命中排除词「nsfw」 |
-| lemomo-ai/lemo-opuscar | 31,162 | 命中排除词「claude code」 |
-| Noniv/abyssal-garden | 3,390 | 未命中生图 / 生视频关键词 |
-| masonmosen/muse-video-prompt-skill | 966 | 命中排除词「skill for」 |
-| code-video-model/CodeVideoModel | 814 | 简介过短（30 < 45 字），信息不足 |
-| nihui/h3image-ncnn-vulkan | 223 | Stars 223 低于阈值 300 |
-| cloveric/claude-drawing-skill | 707 | 命中排除词「skill for」 |
-| iamyoki/qwen-image-2.1-skill | 220 | Stars 220 低于阈值 300 |
-| blendi-remade/prompt2rig | 644 | 命中排除词「rigged」 |
-| qianshuixia/shrimpreel | 500 | 命中排除词「saas」 |
-| glincker/awesome-selfhosted-ai | 334 | 命中排除词「awesome-」 |
-| blixvip/html-anime | 288 | Stars 288 低于阈值 300 |
+| lemomo-ai/lemo-opuscar | 31,425 | 命中排除词「claude code」 |
+| Noniv/abyssal-garden | 3,392 | 未命中生图 / 生视频关键词 |
+| masonmosen/muse-video-prompt-skill | 995 | 命中排除词「skill for」 |
+| code-video-model/CodeVideoModel | 815 | 简介过短（30 < 45 字），信息不足 |
+| cloveric/claude-drawing-skill | 714 | 命中排除词「skill for」 |
+| nihui/h3image-ncnn-vulkan | 225 | Stars 225 低于阈值 300 |
+| iamyoki/qwen-image-2.1-skill | 222 | Stars 222 低于阈值 300 |
+| blendi-remade/prompt2rig | 645 | 命中排除词「rigged」 |
+| qianshuixia/shrimpreel | 503 | 命中排除词「saas」 |
+| glincker/awesome-selfhosted-ai | 337 | 命中排除词「awesome-」 |
+| blixvip/html-anime | 290 | Stars 290 低于阈值 300 |
 | patch-gg/trompe | 261 | Stars 261 低于阈值 300 |
-| aisite209-dev/ai-model | 642 | 命中排除词「porn」 |
+| aisite209-dev/ai-model | 639 | 命中排除词「porn」 |
 | silverdugongenhance/PromptReel | 208 | Stars 208 低于阈值 300 |
 | fujc683/cheap-video-api | 434 | 命中排除词「-api」 |
 | fujc683/seedance-2-5-flash-api | 432 | 命中排除词「-api」 |
-| kanaworksai-hue/effekseer-vfx-skill | 252 | Stars 252 低于阈值 300 |
+| kanaworksai-hue/effekseer-vfx-skill | 257 | Stars 257 低于阈值 300 |
 
 ## 自动收录层当前条目
 
