@@ -1,8 +1,8 @@
 # 新资源自动收录报告
 
-生成时间：2026-12-23 14:20 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-25）
+生成时间：2026-12-24 14:29 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-26）
 
-本轮命中 **38** 个仓库：**自动收录 0 个**、护栏拒绝 20 个、已在榜 18 个；自动收录层目前共 **35** 条。
+本轮命中 **38** 个仓库：**自动收录 0 个**、护栏拒绝 21 个、已在榜 17 个；自动收录层目前共 **35** 条。
 
 > 符合护栏的候选已由 `scripts/discover.py` 自动写入 `data/auto_tools.json` 并进入榜单，带「自动收录 · 待复核」标记。**人工清单 `data/tools.json` 不会被脚本改写**。维护者可把优质条目转正（移入 tools.json）或删掉下架，方法见 CONTRIBUTING.md。
 
@@ -12,30 +12,31 @@
 |---|---|---|---|---|---|
 | — | 本轮无符合条件的新仓库 | — | — | — | — |
 
-## 被护栏拒绝（20）
+## 被护栏拒绝（21）
 
 | 仓库 | Stars | 拒绝原因 |
 |---|---|---|
-| czg86389-hub/muse2api | 2,595 | 命中排除词「逆向」 |
-| vipeak/vipeak-ai-intro | 437 | 命中排除词「nsfw」 |
-| lemomo-ai/lemo-opuscar | 32,223 | 命中排除词「claude code」 |
-| Noniv/abyssal-garden | 3,402 | 未命中生图 / 生视频关键词 |
-| masonmosen/muse-video-prompt-skill | 1,038 | 命中排除词「skill for」 |
-| code-video-model/CodeVideoModel | 820 | 简介过短（30 < 45 字），信息不足 |
-| cloveric/claude-drawing-skill | 732 | 命中排除词「skill for」 |
+| czg86389-hub/muse2api | 2,646 | 命中排除词「逆向」 |
+| vipeak/vipeak-ai-intro | 439 | 命中排除词「nsfw」 |
+| lemomo-ai/lemo-opuscar | 32,664 | 命中排除词「claude code」 |
+| Noniv/abyssal-garden | 3,417 | 未命中生图 / 生视频关键词 |
+| masonmosen/muse-video-prompt-skill | 1,067 | 命中排除词「skill for」 |
+| code-video-model/CodeVideoModel | 822 | 简介过短（30 < 45 字），信息不足 |
+| cloveric/claude-drawing-skill | 739 | 命中排除词「skill for」 |
 | nihui/h3image-ncnn-vulkan | 226 | Stars 226 低于阈值 300 |
 | iamyoki/qwen-image-2.1-skill | 223 | Stars 223 低于阈值 300 |
-| blendi-remade/prompt2rig | 645 | 命中排除词「rigged」 |
+| blendi-remade/prompt2rig | 646 | 命中排除词「rigged」 |
 | qianshuixia/shrimpreel | 503 | 命中排除词「saas」 |
-| glincker/awesome-selfhosted-ai | 345 | 命中排除词「awesome-」 |
-| blixvip/html-anime | 292 | Stars 292 低于阈值 300 |
-| patch-gg/trompe | 266 | Stars 266 低于阈值 300 |
-| aisite209-dev/ai-model | 635 | 命中排除词「adult」 |
+| glincker/awesome-selfhosted-ai | 347 | 命中排除词「awesome-」 |
+| blixvip/html-anime | 293 | Stars 293 低于阈值 300 |
+| patch-gg/trompe | 269 | Stars 269 低于阈值 300 |
+| aisite209-dev/ai-model | 634 | 命中排除词「porn」 |
+| jzx05/PaperHarness | 211 | Stars 211 低于阈值 300 |
 | silverdugongenhance/PromptReel | 209 | Stars 209 低于阈值 300 |
 | fujc683/cheap-video-api | 434 | 命中排除词「-api」 |
 | fujc683/seedance-2-5-flash-api | 432 | 命中排除词「-api」 |
-| kanaworksai-hue/effekseer-vfx-skill | 265 | Stars 265 低于阈值 300 |
-| GenRender-Hub/Awesome-Generative-Renderers | 201 | Stars 201 低于阈值 300 |
+| kanaworksai-hue/effekseer-vfx-skill | 272 | Stars 272 低于阈值 300 |
+| GenRender-Hub/Awesome-Generative-Renderers | 202 | Stars 202 低于阈值 300 |
 
 ## 自动收录层当前条目
 
