@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26 14:21 (UTC+8)",
-  "window": "近 120 天新建（created:>2026-08-28）",
+  "generated": "2026-12-27 14:09 (UTC+8)",
+  "window": "近 120 天新建（created:>2026-08-29）",
   "queries": [
     "\"image generation\" in:description stars:>300",
     "\"video generation\" in:description stars:>300",
@@ -12,39 +12,41 @@
   ],
   "note": "符合护栏的候选已自动收录进 data/auto_tools.json 并进入榜单；本文件保留被拒原因供复核。",
   "stats": {
-    "hit": 40,
-    "admitted_this_run": 0,
-    "rejected": 21,
+    "hit": 39,
+    "admitted_this_run": 1,
+    "rejected": 19,
     "already_known": 19,
     "deferred": 0,
     "retired": 0,
-    "total_auto": 36
+    "total_auto": 37
   },
-  "admitted": [],
+  "admitted": [
+    {
+      "repo": "jzx05/PaperHarness",
+      "stars": 308,
+      "category": "image_model",
+      "admitted_at": "2026-12-27 14:09",
+      "url": "https://github.com/jzx05/PaperHarness"
+    }
+  ],
   "rejected": [
     {
       "repo": "czg86389-hub/muse2api",
-      "stars": 2726,
+      "stars": 2752,
       "reason": "命中排除词「逆向」",
       "description": "把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与 48h 自动续期。OpenAI-compatible API for Muse.ai with Chat, Image & Video generation."
     },
     {
       "repo": "vipeak/vipeak-ai-intro",
-      "stars": 442,
+      "stars": 444,
       "reason": "命中排除词「nsfw」",
       "description": "Uncensored NSFW AI video generation API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-vid"
     },
     {
       "repo": "lemomo-ai/lemo-opuscar",
-      "stars": 33374,
+      "stars": 33662,
       "reason": "命中排除词「claude code」",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Cla"
-    },
-    {
-      "repo": "masonmosen/muse-video-prompt-skill",
-      "stars": 1099,
-      "reason": "命中排除词「skill for」",
-      "description": "Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame veri"
     },
     {
       "repo": "Noniv/abyssal-garden",
@@ -60,63 +62,57 @@
     },
     {
       "repo": "cloveric/claude-drawing-skill",
-      "stars": 769,
+      "stars": 783,
       "reason": "命中排除词「skill for」",
       "description": "Claude paints with code: a Claude Code skill for procedural illustration in 83 styles, from ink wash (水墨), watercolour and ukiyo-e to stained glass, Roman mosai"
     },
     {
       "repo": "nihui/h3image-ncnn-vulkan",
-      "stars": 227,
-      "reason": "Stars 227 低于阈值 300",
+      "stars": 226,
+      "reason": "Stars 226 低于阈值 300",
       "description": "ncnn implementation of MiniMax-H3-Image, with text-to-image and multi-reference image editing"
     },
     {
       "repo": "iamyoki/qwen-image-2.1-skill",
-      "stars": 223,
-      "reason": "Stars 223 低于阈值 300",
+      "stars": 224,
+      "reason": "Stars 224 低于阈值 300",
       "description": "🎨 Agentic skill for Qwen-Image-2.1: Rewrites and optimizes text-to-image and multi-image editing prompts using official Alibaba specifications. Compatible with "
     },
     {
       "repo": "blendi-remade/prompt2rig",
-      "stars": 646,
+      "stars": 647,
       "reason": "命中排除词「rigged」",
       "description": "Type a motion, watch a rigged character perform it: fast video model + GVHMR + live Mixamo retargeting, by Patch"
     },
     {
       "repo": "qianshuixia/shrimpreel",
-      "stars": 506,
+      "stars": 508,
       "reason": "命中排除词「saas」",
       "description": "Open-source template for \"one photo → AI video that follows a viral template\" SaaS sites, one site per trending keyword. Cloudflare Workers + D1/R2/KV/Queues, T"
     },
     {
       "repo": "glincker/awesome-selfhosted-ai",
-      "stars": 352,
+      "stars": 355,
       "reason": "命中排除词「awesome-」",
       "description": "Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects re"
     },
     {
       "repo": "blixvip/html-anime",
-      "stars": 295,
-      "reason": "Stars 295 低于阈值 300",
+      "stars": 296,
+      "reason": "Stars 296 低于阈值 300",
       "description": "Turn a scene prompt into a shot sheet, then have a coding agent draw the film in HTML. No video model."
     },
     {
       "repo": "patch-gg/trompe",
-      "stars": 269,
-      "reason": "Stars 269 低于阈值 300",
+      "stars": 268,
+      "reason": "Stars 268 低于阈值 300",
       "description": "Texture a whole game level from a gray blockout with image models: plan cameras, paint, project, bake. Real shadows, glTF out."
-    },
-    {
-      "repo": "jzx05/PaperHarness",
-      "stars": 259,
-      "reason": "Stars 259 低于阈值 300",
-      "description": "Turns a paper (arXiv, LaTeX, PDF) or an idea into an editable SVG method figure: an image model draws the blueprint you pick, a coding agent in pi rebuilds it a"
     },
     {
       "repo": "aisite209-dev/ai-model",
       "stars": 635,
       "reason": "命中排除词「porn」",
-      "description": "Best Free AI Image And Realistic Video Generation. https://huggingface.co/ai-undresser. https://huggingface.co/porn-ai-sites."
+      "description": "Best Free AI Image And Realistic Video Generation. https://huggingface.co/free-undress-app. https://huggingface.co/sites-for-ai-porn. https://huggingface.co/und"
     },
     {
       "repo": "silverdugongenhance/PromptReel",
@@ -138,14 +134,14 @@
     },
     {
       "repo": "kanaworksai-hue/effekseer-vfx-skill",
-      "stars": 299,
-      "reason": "Stars 299 低于阈值 300",
+      "stars": 311,
+      "reason": "未命中生图 / 生视频关键词",
       "description": "Agent skills that make real-time game VFX: procedural Effekseer effects, video-model flipbooks, or both, played in Godot and Unity (Claude Code, Codex and other"
     },
     {
       "repo": "GenRender-Hub/Awesome-Generative-Renderers",
-      "stars": 203,
-      "reason": "Stars 203 低于阈值 300",
+      "stars": 204,
+      "reason": "Stars 204 低于阈值 300",
       "description": "Awesome Generative Renderers & Living Survey Hub — Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond"
     }
   ],
@@ -154,7 +150,7 @@
     {
       "repo": "czg86389-hub/muse2api",
       "url": "https://github.com/czg86389-hub/muse2api",
-      "stars": 2726,
+      "stars": 2752,
       "description": "把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与 48h 自动续期。OpenAI-compatible API for Muse.ai with Chat, Image & Video generation.",
       "language": "Python",
       "license": "MIT",
@@ -164,7 +160,7 @@
     {
       "repo": "Tencent-Hunyuan/MovieRoll",
       "url": "https://github.com/Tencent-Hunyuan/MovieRoll",
-      "stars": 1021,
+      "stars": 1032,
       "description": "MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V & I2V)",
       "language": "Python",
       "license": "NOASSERTION",
@@ -174,7 +170,7 @@
     {
       "repo": "QwenLM/Qwen-Image-2.1",
       "url": "https://github.com/QwenLM/Qwen-Image-2.1",
-      "stars": 2405,
+      "stars": 2406,
       "description": "Qwen's most powerful open-source image generation model",
       "language": "Python",
       "license": "NOASSERTION",
@@ -184,7 +180,7 @@
     {
       "repo": "vipeak/vipeak-ai-intro",
       "url": "https://github.com/vipeak/vipeak-ai-intro",
-      "stars": 442,
+      "stars": 444,
       "description": "Uncensored NSFW AI video generation API & generator for adults — Seedance Spicy (2.5 & 3.0 NSFW), Wan NSFW, HappyWan, MAGI 2.0, 18+ text-to-video / image-to-video, AI character & companion video, async tasks, webhooks, c",
       "language": "",
       "license": "MIT",
@@ -204,17 +200,17 @@
     {
       "repo": "AbrahamPaulJ/nightmare-mobile",
       "url": "https://github.com/AbrahamPaulJ/nightmare-mobile",
-      "stars": 529,
+      "stars": 543,
       "description": "Free Android app that makes AI images, video and music on the phone itself, offline after the model download, no account. ComfyUI-style nodes on the Snapdragon NPU. FLUX.2 Klein, Z-Image, Qwen Image 2.1, Krea 2, SDXL, St",
       "language": "Kotlin",
       "license": "NOASSERTION",
       "created_at": "2026-09-07",
-      "pushed_at": "2026-12-26"
+      "pushed_at": "2026-12-27"
     },
     {
       "repo": "lemomo-ai/lemo-opuscar",
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "stars": 33374,
+      "stars": 33662,
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具",
       "language": "JavaScript",
       "license": "NOASSERTION",
@@ -224,7 +220,7 @@
     {
       "repo": "LynnReal-AI/LynnReal-Omni",
       "url": "https://github.com/LynnReal-AI/LynnReal-Omni",
-      "stars": 305,
+      "stars": 306,
       "description": "LynnReal-Omni brings text-to-video, image-to-video, human- and hand-pose guided generation, structural control, omni-reference generation, style transfer, video editing, degraded-video restoration and streaming long-vide",
       "language": "Python",
       "license": "NOASSERTION",
@@ -234,7 +230,7 @@
     {
       "repo": "OpenSenseNova/SenseNova-Realita",
       "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
-      "stars": 577,
+      "stars": 578,
       "description": "Real-Time Streaming Audio-Video Generation for Interactive Digital Humans",
       "language": "Python",
       "license": "Apache-2.0",
@@ -244,7 +240,7 @@
     {
       "repo": "beckettharriman/openfill",
       "url": "https://github.com/beckettharriman/openfill",
-      "stars": 445,
+      "stars": 448,
       "description": "Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, on your own GPU through ComfyUI.",
       "language": "Python",
       "license": "Apache-2.0",
@@ -262,16 +258,6 @@
       "pushed_at": "2026-12-14"
     },
     {
-      "repo": "masonmosen/muse-video-prompt-skill",
-      "url": "https://github.com/masonmosen/muse-video-prompt-skill",
-      "stars": 1099,
-      "description": "Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片 → 抽帧验证。",
-      "language": "Python",
-      "license": "MIT",
-      "created_at": "2026-10-05",
-      "pushed_at": "2026-12-26"
-    },
-    {
       "repo": "Noniv/abyssal-garden",
       "url": "https://github.com/Noniv/abyssal-garden",
       "stars": 3424,
@@ -284,7 +270,7 @@
     {
       "repo": "phil-haderer/pxc",
       "url": "https://github.com/phil-haderer/pxc",
-      "stars": 328,
+      "stars": 332,
       "description": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows, Linux and now also on macOS (beta)",
       "language": "Python",
       "license": "Apache-2.0",
@@ -302,19 +288,9 @@
       "pushed_at": "2026-10-13"
     },
     {
-      "repo": "cloveric/claude-drawing-skill",
-      "url": "https://github.com/cloveric/claude-drawing-skill",
-      "stars": 769,
-      "description": "Claude paints with code: a Claude Code skill for procedural illustration in 83 styles, from ink wash (水墨), watercolour and ukiyo-e to stained glass, Roman mosaic, Art Deco, shadow puppets, pastel UI, sketchbook doodles, ",
-      "language": "Python",
-      "license": "MIT",
-      "created_at": "2026-09-26",
-      "pushed_at": "2026-11-08"
-    },
-    {
       "repo": "MassLab-SII/WorldAAKit",
       "url": "https://github.com/MassLab-SII/WorldAAKit",
-      "stars": 765,
+      "stars": 819,
       "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
       "language": "Python",
       "license": "Apache-2.0",
@@ -322,9 +298,19 @@
       "pushed_at": "2026-12-14"
     },
     {
+      "repo": "cloveric/claude-drawing-skill",
+      "url": "https://github.com/cloveric/claude-drawing-skill",
+      "stars": 783,
+      "description": "Claude paints with code: a Claude Code skill for procedural illustration in 83 styles, from ink wash (水墨), watercolour and ukiyo-e to stained glass, Roman mosaic, Art Deco, shadow puppets, pastel UI, sketchbook doodles, ",
+      "language": "Python",
+      "license": "MIT",
+      "created_at": "2026-09-26",
+      "pushed_at": "2026-11-08"
+    },
+    {
       "repo": "nihui/h3image-ncnn-vulkan",
       "url": "https://github.com/nihui/h3image-ncnn-vulkan",
-      "stars": 227,
+      "stars": 226,
       "description": "ncnn implementation of MiniMax-H3-Image, with text-to-image and multi-reference image editing",
       "language": "C++",
       "license": "Apache-2.0",
@@ -334,7 +320,7 @@
     {
       "repo": "iamyoki/qwen-image-2.1-skill",
       "url": "https://github.com/iamyoki/qwen-image-2.1-skill",
-      "stars": 223,
+      "stars": 224,
       "description": "🎨 Agentic skill for Qwen-Image-2.1: Rewrites and optimizes text-to-image and multi-image editing prompts using official Alibaba specifications. Compatible with skills.sh and all AI agents.",
       "language": "Python",
       "license": "Apache-2.0",
@@ -344,7 +330,7 @@
     {
       "repo": "hokindeng/omni-reason",
       "url": "https://github.com/hokindeng/omni-reason",
-      "stars": 694,
+      "stars": 696,
       "description": "Omni-Reason: one video model, 300+ computer vision tasks",
       "language": "Python",
       "license": "Apache-2.0",
@@ -354,7 +340,7 @@
     {
       "repo": "blendi-remade/prompt2rig",
       "url": "https://github.com/blendi-remade/prompt2rig",
-      "stars": 646,
+      "stars": 647,
       "description": "Type a motion, watch a rigged character perform it: fast video model + GVHMR + live Mixamo retargeting, by Patch",
       "language": "JavaScript",
       "license": "Apache-2.0",
@@ -364,7 +350,7 @@
     {
       "repo": "inclusionAI/CodeWorldModel",
       "url": "https://github.com/inclusionAI/CodeWorldModel",
-      "stars": 554,
+      "stars": 556,
       "description": "Towards Infinite Controllable Video Generation",
       "language": "Python",
       "license": "Apache-2.0",
@@ -374,7 +360,7 @@
     {
       "repo": "qianshuixia/shrimpreel",
       "url": "https://github.com/qianshuixia/shrimpreel",
-      "stars": 506,
+      "stars": 508,
       "description": "Open-source template for \"one photo → AI video that follows a viral template\" SaaS sites, one site per trending keyword. Cloudflare Workers + D1/R2/KV/Queues, TanStack Start + Hono, Google sign-in, credit packs (Waffo/Do",
       "language": "TypeScript",
       "license": "MIT",
@@ -384,7 +370,7 @@
     {
       "repo": "ideogram-oss/ideogram4.6",
       "url": "https://github.com/ideogram-oss/ideogram4.6",
-      "stars": 396,
+      "stars": 400,
       "description": "Ideogram 4.6 dev: Open image model at the frontier of precise editing",
       "language": "Python",
       "license": "Apache-2.0",
@@ -404,7 +390,7 @@
     {
       "repo": "glincker/awesome-selfhosted-ai",
       "url": "https://github.com/glincker/awesome-selfhosted-ai",
-      "stars": 352,
+      "stars": 355,
       "description": "Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects removed automatically.",
       "language": "JavaScript",
       "license": "CC0-1.0",
@@ -412,19 +398,29 @@
       "pushed_at": "2026-12-21"
     },
     {
+      "repo": "jzx05/PaperHarness",
+      "url": "https://github.com/jzx05/PaperHarness",
+      "stars": 308,
+      "description": "Turns a paper (arXiv, LaTeX, PDF) or an idea into an editable SVG method figure: an image model draws the blueprint you pick, a coding agent in pi rebuilds it as SVG, and a hard gate on the result decides success.",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "created_at": "2026-11-08",
+      "pushed_at": "2026-12-24"
+    },
+    {
       "repo": "501NoClue/magpie-gemini-web",
       "url": "https://github.com/501NoClue/magpie-gemini-web",
-      "stars": 302,
+      "stars": 306,
       "description": "Google AI Studio and Gemini Web provider for Magpie (Gemini 4 Carbon / Hydrogen / Argon, Nano Banana image generation, Deep Research), backed by AIStudio2API and gemini-web2api-go",
       "language": "JavaScript",
       "license": "MIT",
       "created_at": "2026-10-14",
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-26"
     },
     {
       "repo": "blixvip/html-anime",
       "url": "https://github.com/blixvip/html-anime",
-      "stars": 295,
+      "stars": 296,
       "description": "Turn a scene prompt into a shot sheet, then have a coding agent draw the film in HTML. No video model.",
       "language": "JavaScript",
       "license": "MIT",
@@ -434,7 +430,7 @@
     {
       "repo": "lemomo-ai/lemo-animi",
       "url": "https://github.com/lemomo-ai/lemo-animi",
-      "stars": 737,
+      "stars": 741,
       "description": "Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code. 一句话，用 Codex 做一支定格动画短片。",
       "language": "Python",
       "license": "NOASSERTION",
@@ -444,7 +440,7 @@
     {
       "repo": "patch-gg/trompe",
       "url": "https://github.com/patch-gg/trompe",
-      "stars": 269,
+      "stars": 268,
       "description": "Texture a whole game level from a gray blockout with image models: plan cameras, paint, project, bake. Real shadows, glTF out.",
       "language": "TypeScript",
       "license": "Apache-2.0",
@@ -452,20 +448,10 @@
       "pushed_at": "2026-11-13"
     },
     {
-      "repo": "jzx05/PaperHarness",
-      "url": "https://github.com/jzx05/PaperHarness",
-      "stars": 259,
-      "description": "Turns a paper (arXiv, LaTeX, PDF) or an idea into an editable SVG method figure: an image model draws the blueprint you pick, a coding agent in pi rebuilds it as SVG, and a hard gate on the result decides success.",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "created_at": "2026-11-08",
-      "pushed_at": "2026-12-24"
-    },
-    {
       "repo": "aisite209-dev/ai-model",
       "url": "https://github.com/aisite209-dev/ai-model",
       "stars": 635,
-      "description": "Best Free AI Image And Realistic Video Generation. https://huggingface.co/ai-undresser. https://huggingface.co/porn-ai-sites.",
+      "description": "Best Free AI Image And Realistic Video Generation. https://huggingface.co/free-undress-app. https://huggingface.co/sites-for-ai-porn. https://huggingface.co/under-ai-maker.",
       "language": "",
       "license": "",
       "created_at": "2026-12-08",
@@ -524,7 +510,7 @@
     {
       "repo": "kanaworksai-hue/effekseer-vfx-skill",
       "url": "https://github.com/kanaworksai-hue/effekseer-vfx-skill",
-      "stars": 299,
+      "stars": 311,
       "description": "Agent skills that make real-time game VFX: procedural Effekseer effects, video-model flipbooks, or both, played in Godot and Unity (Claude Code, Codex and other Agent Skills hosts).",
       "language": "Python",
       "license": "MIT",
@@ -534,7 +520,7 @@
     {
       "repo": "GenRender-Hub/Awesome-Generative-Renderers",
       "url": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
-      "stars": 203,
+      "stars": 204,
       "description": "Awesome Generative Renderers & Living Survey Hub — Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
       "language": "TeX",
       "license": "",
