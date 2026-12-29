@@ -1,45 +1,48 @@
 # 新资源自动收录报告
 
-生成时间：2026-12-28 15:05 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-30）
+生成时间：2026-12-29 15:30 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-08-31）
 
-本轮命中 **39** 个仓库：**自动收录 0 个**、护栏拒绝 19 个、已在榜 20 个；自动收录层目前共 **37** 条。
+本轮命中 **41** 个仓库：**自动收录 2 个**、护栏拒绝 19 个、已在榜 20 个；自动收录层目前共 **39** 条。
 
 > 符合护栏的候选已由 `scripts/discover.py` 自动写入 `data/auto_tools.json` 并进入榜单，带「自动收录 · 待复核」标记。**人工清单 `data/tools.json` 不会被脚本改写**。维护者可把优质条目转正（移入 tools.json）或删掉下架，方法见 CONTRIBUTING.md。
 
-## 本轮自动收录（0）
+## 本轮自动收录（2）
 
 | # | 仓库 | Stars | 推断分类 | 收录时间 | 链接 |
 |---|---|---|---|---|---|
-| — | 本轮无符合条件的新仓库 | — | — | — | — |
+| 1 | SandAI-org/MAGI-2 | 480 | video_model | 2026-12-29 15:30 | [GitHub](https://github.com/SandAI-org/MAGI-2) |
+| 2 | aisite209-dev/ai-model | 636 | video_model | 2026-12-29 15:30 | [GitHub](https://github.com/aisite209-dev/ai-model) |
 
 ## 被护栏拒绝（19）
 
 | 仓库 | Stars | 拒绝原因 |
 |---|---|---|
-| czg86389-hub/muse2api | 2,797 | 命中排除词「逆向」 |
-| vipeak/vipeak-ai-intro | 448 | 命中排除词「nsfw」 |
-| lemomo-ai/lemo-opuscar | 33,953 | 命中排除词「claude code」 |
-| Noniv/abyssal-garden | 3,428 | 未命中生图 / 生视频关键词 |
-| code-video-model/CodeVideoModel | 823 | 简介过短（30 < 45 字），信息不足 |
-| cloveric/claude-drawing-skill | 793 | 命中排除词「skill for」 |
+| czg86389-hub/muse2api | 2,842 | 命中排除词「逆向」 |
+| vipeak/vipeak-ai-intro | 450 | 命中排除词「nsfw」 |
+| lemomo-ai/lemo-opuscar | 34,251 | 命中排除词「claude code」 |
+| Noniv/abyssal-garden | 3,431 | 未命中生图 / 生视频关键词 |
+| code-video-model/CodeVideoModel | 825 | 简介过短（30 < 45 字），信息不足 |
+| cloveric/claude-drawing-skill | 809 | 命中排除词「skill for」 |
 | nihui/h3image-ncnn-vulkan | 226 | Stars 226 低于阈值 300 |
-| iamyoki/qwen-image-2.1-skill | 225 | Stars 225 低于阈值 300 |
+| iamyoki/qwen-image-2.1-skill | 226 | Stars 226 低于阈值 300 |
+| keen9955/AINFTGenerator | 219 | Stars 219 低于阈值 300 |
 | blendi-remade/prompt2rig | 650 | 命中排除词「rigged」 |
-| qianshuixia/shrimpreel | 508 | 命中排除词「saas」 |
-| glincker/awesome-selfhosted-ai | 357 | 命中排除词「awesome-」 |
-| blixvip/html-anime | 297 | Stars 297 低于阈值 300 |
-| patch-gg/trompe | 268 | Stars 268 低于阈值 300 |
-| aisite209-dev/ai-model | 636 | 命中排除词「nsfw」 |
-| silverdugongenhance/PromptReel | 208 | Stars 208 低于阈值 300 |
+| qianshuixia/shrimpreel | 511 | 命中排除词「saas」 |
+| glincker/awesome-selfhosted-ai | 359 | 命中排除词「awesome-」 |
+| blixvip/html-anime | 301 | 命中排除词「no video model」 |
+| patch-gg/trompe | 269 | Stars 269 低于阈值 300 |
+| silverdugongenhance/PromptReel | 209 | Stars 209 低于阈值 300 |
 | fujc683/cheap-video-api | 434 | 命中排除词「-api」 |
 | fujc683/seedance-2-5-flash-api | 432 | 命中排除词「-api」 |
-| kanaworksai-hue/effekseer-vfx-skill | 317 | 未命中生图 / 生视频关键词 |
+| kanaworksai-hue/effekseer-vfx-skill | 326 | 未命中生图 / 生视频关键词 |
 | GenRender-Hub/Awesome-Generative-Renderers | 206 | Stars 206 低于阈值 300 |
 
 ## 自动收录层当前条目
 
 | 仓库 | Stars | 分类 | 收录时间 |
 |---|---|---|---|
+| SandAI-org/MAGI-2 | 480 | video_model | 2026-12-29 15:30 |
+| aisite209-dev/ai-model | 636 | video_model | 2026-12-29 15:30 |
 | jzx05/PaperHarness | 308 | image_model | 2026-12-27 14:09 |
 | 501NoClue/magpie-gemini-web | 301 | tool | 2026-12-25 14:37 |
 | inclusionAI/CodeWorldModel | 549 | video_model | 2026-12-19 13:30 |

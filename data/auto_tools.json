@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-28 15:05 (UTC+8)",
+  "generated": "2026-12-29 15:30 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 37,
+  "count": 39,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -1366,6 +1366,79 @@
       "source_stars": 308,
       "source_relevance": 67.8,
       "source_created": "2026-11-08"
+    },
+    {
+      "id": "auto-sandai-org-magi-2",
+      "name": "MAGI-2",
+      "alias": "自动收录 · 待复核",
+      "category": "video_model",
+      "type": "open",
+      "org": "SandAI-org",
+      "desc": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+      "links": {
+        "home": "https://github.com/SandAI-org/MAGI-2",
+        "github": "https://github.com/SandAI-org/MAGI-2"
+      },
+      "github": "SandAI-org/MAGI-2",
+      "license": "详见仓库",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "Python"
+      ],
+      "added": "2026-12-29",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 480,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-29 15:30",
+      "review_status": "pending",
+      "source_query": "\"video generation\" in:description stars:>300",
+      "source_stars": 480,
+      "source_relevance": 128.6,
+      "source_created": "2026-12-28"
+    },
+    {
+      "id": "auto-aisite209-dev-ai-model",
+      "name": "ai-model",
+      "alias": "自动收录 · 待复核",
+      "category": "video_model",
+      "type": "open",
+      "org": "aisite209-dev",
+      "desc": "Best Free AI Image And Realistic Video Generation. https://huggingface.co/AIRev324-Updated. https://huggingface.co/updated-undress-ai.",
+      "links": {
+        "home": "https://github.com/aisite209-dev/ai-model",
+        "github": "https://github.com/aisite209-dev/ai-model"
+      },
+      "github": "aisite209-dev/ai-model",
+      "license": "详见仓库",
+      "tags": [
+        "自动收录",
+        "待复核"
+      ],
+      "added": "2026-12-29",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 636,
+      "auto_admitted": true,
+      "admitted_at": "2026-12-29 15:30",
+      "review_status": "pending",
+      "source_query": "\"video generation\" in:description stars:>300",
+      "source_stars": 636,
+      "source_relevance": 66.1,
+      "source_created": "2026-12-08"
     }
   ]
 }
