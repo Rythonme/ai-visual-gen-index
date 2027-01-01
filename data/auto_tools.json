@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-31 14:58 (UTC+8)",
+  "generated": "2027-01-01 15:22 (UTC+8)",
   "note": "本文件由 scripts/discover.py 自动维护；人工核实后可把条目移入 data/tools.json 转正，或直接删掉下架。",
   "config_version": "2.0",
-  "count": 39,
+  "count": 40,
   "tools": [
     {
       "id": "auto-qwenlm-qwen-image-2-1",
@@ -1439,6 +1439,43 @@
       "source_stars": 636,
       "source_relevance": 66.1,
       "source_created": "2026-12-08"
+    },
+    {
+      "id": "auto-indahcajames65-wan-video-cost-comparison",
+      "name": "wan-video-cost-comparison",
+      "alias": "自动收录 · 待复核",
+      "category": "video_model",
+      "type": "open",
+      "org": "indahcajames65",
+      "desc": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second.",
+      "links": {
+        "home": "https://github.com/indahcajames65/wan-video-cost-comparison",
+        "github": "https://github.com/indahcajames65/wan-video-cost-comparison"
+      },
+      "github": "indahcajames65/wan-video-cost-comparison",
+      "license": "详见仓库",
+      "tags": [
+        "自动收录",
+        "待复核",
+        "HTML"
+      ],
+      "added": "2027-01-01",
+      "scores": {
+        "ease": 3,
+        "cost": 4,
+        "quality": 3,
+        "cn": 2,
+        "ecosystem": 2,
+        "efficiency": 3
+      },
+      "seed_stars": 863,
+      "auto_admitted": true,
+      "admitted_at": "2027-01-01 15:22",
+      "review_status": "pending",
+      "source_query": "\"text-to-video\" in:name,description stars:>200",
+      "source_stars": 863,
+      "source_relevance": 78.7,
+      "source_created": "2026-12-31"
     }
   ]
 }
