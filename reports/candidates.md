@@ -1,41 +1,41 @@
 # 新资源自动收录报告
 
-生成时间：2027-01-01 15:22 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-09-03）
+生成时间：2027-01-02 14:52 (UTC+8) ｜ 检索窗口：近 120 天新建（created:>2026-09-04）
 
-本轮命中 **44** 个仓库：**自动收录 1 个**、护栏拒绝 21 个、已在榜 22 个；自动收录层目前共 **40** 条。
+本轮命中 **44** 个仓库：**自动收录 0 个**、护栏拒绝 21 个、已在榜 23 个；自动收录层目前共 **40** 条。
 
 > 符合护栏的候选已由 `scripts/discover.py` 自动写入 `data/auto_tools.json` 并进入榜单，带「自动收录 · 待复核」标记。**人工清单 `data/tools.json` 不会被脚本改写**。维护者可把优质条目转正（移入 tools.json）或删掉下架，方法见 CONTRIBUTING.md。
 
-## 本轮自动收录（1）
+## 本轮自动收录（0）
 
 | # | 仓库 | Stars | 推断分类 | 收录时间 | 链接 |
 |---|---|---|---|---|---|
-| 1 | indahcajames65/wan-video-cost-comparison | 863 | video_model | 2027-01-01 15:22 | [GitHub](https://github.com/indahcajames65/wan-video-cost-comparison) |
+| — | 本轮无符合条件的新仓库 | — | — | — | — |
 
 ## 被护栏拒绝（21）
 
 | 仓库 | Stars | 拒绝原因 |
 |---|---|---|
-| czg86389-hub/muse2api | 2,949 | 命中排除词「逆向」 |
-| vipeak/vipeak-ai-intro | 453 | 命中排除词「nsfw」 |
-| lemomo-ai/lemo-opuscar | 34,954 | 命中排除词「claude code」 |
-| Noniv/abyssal-garden | 3,447 | 未命中生图 / 生视频关键词 |
-| cloveric/claude-drawing-skill | 850 | 命中排除词「skill for」 |
+| czg86389-hub/muse2api | 2,963 | 命中排除词「逆向」 |
+| vipeak/vipeak-ai-intro | 454 | 命中排除词「nsfw」 |
+| lemomo-ai/lemo-opuscar | 35,171 | 命中排除词「claude code」 |
+| Noniv/abyssal-garden | 3,448 | 未命中生图 / 生视频关键词 |
+| cloveric/claude-drawing-skill | 857 | 命中排除词「skill for」 |
 | code-video-model/CodeVideoModel | 830 | 简介过短（30 < 45 字），信息不足 |
 | nihui/h3image-ncnn-vulkan | 228 | Stars 228 低于阈值 300 |
-| iamyoki/qwen-image-2.1-skill | 226 | Stars 226 低于阈值 300 |
+| iamyoki/qwen-image-2.1-skill | 227 | Stars 227 低于阈值 300 |
 | keen9955/AINFTGenerator | 219 | Stars 219 低于阈值 300 |
-| blendi-remade/prompt2rig | 651 | 命中排除词「rigged」 |
-| qianshuixia/shrimpreel | 520 | 命中排除词「saas」 |
-| destacalestari56/wan-motion-review | 996 | 命中排除词「porn」 |
-| glincker/awesome-selfhosted-ai | 363 | 命中排除词「awesome-」 |
-| blixvip/html-anime | 307 | 命中排除词「no video model」 |
+| blendi-remade/prompt2rig | 653 | 命中排除词「rigged」 |
+| qianshuixia/shrimpreel | 522 | 命中排除词「saas」 |
+| destacalestari56/wan-motion-review | 979 | 命中排除词「porn」 |
+| glincker/awesome-selfhosted-ai | 364 | 命中排除词「awesome-」 |
+| blixvip/html-anime | 310 | 命中排除词「no video model」 |
 | patch-gg/trompe | 270 | Stars 270 低于阈值 300 |
-| silverdugongenhance/PromptReel | 209 | Stars 209 低于阈值 300 |
+| silverdugongenhance/PromptReel | 210 | Stars 210 低于阈值 300 |
 | fujc683/cheap-video-api | 434 | 命中排除词「-api」 |
 | fujc683/seedance-2-5-flash-api | 432 | 命中排除词「-api」 |
-| kanaworksai-hue/effekseer-vfx-skill | 342 | 未命中生图 / 生视频关键词 |
-| codesiddhant/3d-animator-lite | 238 | Stars 238 低于阈值 300 |
+| kanaworksai-hue/effekseer-vfx-skill | 350 | 未命中生图 / 生视频关键词 |
+| codesiddhant/3d-animator-lite | 262 | Stars 262 低于阈值 300 |
 | GenRender-Hub/Awesome-Generative-Renderers | 207 | Stars 207 低于阈值 300 |
 
 ## 自动收录层当前条目
